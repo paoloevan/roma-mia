@@ -421,12 +421,12 @@ const jsonLd = [
     .monograph-header { padding: 24px 0 22px; }
     .monograph-header h1 { font-size: 1.75rem; }
     .subtitle { font-size: 1rem; margin-bottom: 20px; }
-    .facts-bar { grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+    .facts-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
     .monograph-body { padding-top: 26px; }
     .lead-intro { font-size: 1.12rem; margin-bottom: 28px; padding-bottom: 24px; }
     .stops-sequence { gap: 28px; }
     .stop-entry { padding-bottom: 26px; }
-    .stop-top { grid-template-columns: 34px 1fr; gap: 10px; }
+    .stop-top { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
     .stop-index { font-size: 1.25rem; }
     .stop-head-inner { flex-direction: column; align-items: flex-start; gap: 10px; }
     .stop-head-inner h2 { font-size: 1.3rem; }

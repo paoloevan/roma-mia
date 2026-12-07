@@ -23,6 +23,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -34,6 +35,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 a {
@@ -413,7 +415,7 @@ h1, h2, h3 {
     align-items: stretch;
     gap: 0;
     min-height: auto;
-    padding: 10px 0 0;
+    padding: 8px 0 0;
   }
 
   /* Top row: Brand left, IT/EN right */
@@ -421,11 +423,17 @@ h1, h2, h3 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-bottom: 10px;
+    width: 100%;
+    padding-bottom: 8px;
+  }
+
+  .header-right {
+    display: block;
+    width: 100%;
   }
 
   .brand {
-    font-size: 1.28rem;
+    font-size: 1.22rem;
   }
 
   .lang-switch {
@@ -438,21 +446,24 @@ h1, h2, h3 {
     font-size: 0.82rem;
   }
 
-  /* Bottom row inside header: clean 2x2 grid or scrollable pills for 4 volumes */
+  /* Clean 2x2 grid strictly bounded to 100% width */
   .main-nav {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
     gap: 0;
+    margin: 0;
     border-top: 1px solid var(--rule);
-    margin: 0 -18px;
   }
 
   .nav-link {
-    padding: 11px 16px;
-    min-height: 42px;
+    padding: 9px 10px;
+    min-height: 40px;
     display: flex;
     align-items: center;
-    font-size: 0.76rem;
+    font-size: 0.72rem;
+    line-height: 1.25;
+    white-space: normal;
     border-bottom: 1px solid var(--rule);
     border-right: 1px solid var(--rule);
     background: rgba(255, 255, 255, 0.35);
@@ -476,11 +487,11 @@ h1, h2, h3 {
   /* Compact, scannable mobile index rows */
   .index-row {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto minmax(0, 1fr);
     grid-template-areas:
-      "num meta meta"
-      "main main main"
-      "action action action";
+      "num meta"
+      "main main"
+      "action action";
     gap: 6px 10px;
     padding: 16px 0;
   }

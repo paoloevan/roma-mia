@@ -73,7 +73,8 @@ a {
   justify-content: space-between;
   gap: 28px;
   min-height: 68px;
-  padding: 8px 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
 
 .brand {
@@ -405,7 +406,8 @@ h1, h2, h3 {
     align-items: stretch;
     gap: 0;
     min-height: auto;
-    padding: 0;
+    padding-top: 0;
+    padding-bottom: 0;
   }
 
   /* Top row: Brand left, Search + IT/EN right with generous breathing room */

@@ -13,9 +13,18 @@ const homeHref = lang === 'en' ? '/en/' : '/';
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href={homeHref} class="brand">
-      <span>{SITE.name}</span>
-    </a>
+    <div class="header-top-row">
+      <a href={homeHref} class="brand">
+        <span class="brand-crest" aria-hidden="true"></span>
+        <span>{SITE.name}</span>
+      </a>
+
+      <div class="lang-switch mobile-only" aria-label="Language switcher">
+        <a href={alts.it} class:list={[{ current: lang === 'it' }]} hreflang="it">IT</a>
+        <span>/</span>
+        <a href={alts.en} class:list={[{ current: lang === 'en' }]} hreflang="en">EN</a>
+      </div>
+    </div>
 
     <div class="header-right">
       <nav class="main-nav" aria-label={lang === 'en' ? 'Volumes navigation' : 'Navigazione volumi'}>
@@ -30,7 +39,7 @@ const homeHref = lang === 'en' ? '/en/' : '/';
         ))}
       </nav>
 
-      <div class="lang-switch" aria-label="Language switcher">
+      <div class="lang-switch desktop-only" aria-label="Language switcher">
         <a href={alts.it} class:list={[{ current: lang === 'it' }]} hreflang="it">IT</a>
         <span>/</span>
         <a href={alts.en} class:list={[{ current: lang === 'en' }]} hreflang="en">EN</a>
@@ -38,3 +47,22 @@ const homeHref = lang === 'en' ? '/en/' : '/';
     </div>
   </div>
 </header>
+
+<style>
+  .header-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .mobile-only {
+    display: none;
+  }
+  @media (max-width: 820px) {
+    .mobile-only {
+      display: inline-flex;
+    }
+    .desktop-only {
+      display: none;
+    }
+  }
+</style>

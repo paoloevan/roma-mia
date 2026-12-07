@@ -164,10 +164,12 @@ const isEn = lang === 'en';
       openDrawer(false);
     }
 
-    // Smart Sticky Header: sparisce scrollando in basso, riappare appena scrolli in alto
+    // Smart Sticky Header: sparisce scrollando in basso, riappare appena scrolli in alto (anche lentamente)
     const headerEl = document.querySelector('.site-header');
     if (headerEl) {
-      let lastY = window.scrollY || 0;
+      let lastY = Math.max(0, window.scrollY || 0);
+      let downAccum = 0;
+      let upAccum = 0;
       let ticking = false;
 
       window.addEventListener(
@@ -176,18 +178,26 @@ const isEn = lang === 'en';
           if (ticking) return;
           ticking = true;
           window.requestAnimationFrame(() => {
-            const currentY = window.scrollY || 0;
+            const currentY = Math.max(0, window.scrollY || 0);
+            const delta = currentY - lastY;
             const searchOpen = !drawer.hidden;
 
             if (searchOpen || currentY <= 60) {
               headerEl.classList.remove('is-hidden');
-              document.body.classList.remove('header-is-hidden');
-            } else if (currentY > lastY + 6 && currentY > 110) {
-              headerEl.classList.add('is-hidden');
-              document.body.classList.add('header-is-hidden');
-            } else if (currentY < lastY - 4) {
-              headerEl.classList.remove('is-hidden');
-              document.body.classList.remove('header-is-hidden');
+              downAccum = 0;
+              upAccum = 0;
+            } else if (delta > 0) {
+              upAccum = 0;
+              downAccum += delta;
+              if (downAccum > 18 && currentY > 120) {
+                headerEl.classList.add('is-hidden');
+              }
+            } else if (delta < 0) {
+              downAccum = 0;
+              upAccum += -delta;
+              if (upAccum > 10) {
+                headerEl.classList.remove('is-hidden');
+              }
             }
 
             lastY = currentY;

@@ -488,30 +488,22 @@ h1, h2, h3 {
 
   .row-num {
     grid-area: num;
-    font-size: 0.86rem;
-    align-self: center;
+    font-size: 0.88rem;
+    align-self: baseline;
   }
 
   .row-meta {
     grid-area: meta;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 10px;
+    display: block;
     font-size: 0.78rem;
+    line-height: 1.4;
   }
 
   .row-meta strong {
-    display: inline;
-    color: var(--ink-muted);
+    display: block;
+    color: var(--ink);
     font-weight: 600;
-  }
-
-  .row-meta strong::after {
-    content: "·";
-    margin-left: 8px;
-    color: var(--rule-strong);
-    opacity: 0.4;
+    margin-bottom: 1px;
   }
 
   .row-main {

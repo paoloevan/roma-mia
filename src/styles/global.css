@@ -56,7 +56,7 @@ a {
   padding: 0 24px;
 }
 
-/* Institutional Header with Rome Crimson top bar */
+/* Institutional Header with Rome Crimson top bar & smart auto-hide on scroll */
 .site-header {
   position: sticky;
   top: 0;
@@ -65,6 +65,12 @@ a {
   backdrop-filter: blur(8px);
   border-top: 4px solid var(--accent);
   border-bottom: 1px solid var(--rule-strong);
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+
+.site-header.is-hidden {
+  transform: translateY(-105%);
 }
 
 .header-inner {
@@ -394,11 +400,6 @@ h1, h2, h3 {
   .container,
   .container-reading {
     padding: 0 20px;
-  }
-
-  /* Un-stick header on mobile so reading space is 100% free */
-  .site-header {
-    position: static;
   }
 
   .header-inner {

@@ -124,6 +124,11 @@ const isEn = lang === 'en';
     function closeDrawer() {
       drawer.hidden = true;
       toggles.forEach((b) => b.setAttribute('aria-expanded', 'false'));
+      if (window.location.search.includes('q=') && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('q');
+        window.history.replaceState({}, '', url.toString());
+      }
       if (input.value) {
         input.value = '';
         input.dispatchEvent(new Event('input', { bubbles: true }));
@@ -157,6 +162,40 @@ const isEn = lang === 'en';
     if (qParam) {
       input.value = qParam;
       openDrawer(false);
+    }
+
+    // Smart Sticky Header: sparisce scrollando in basso, riappare appena scrolli in alto
+    const headerEl = document.querySelector('.site-header');
+    if (headerEl) {
+      let lastY = window.scrollY || 0;
+      let ticking = false;
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(() => {
+            const currentY = window.scrollY || 0;
+            const searchOpen = !drawer.hidden;
+
+            if (searchOpen || currentY <= 60) {
+              headerEl.classList.remove('is-hidden');
+              document.body.classList.remove('header-is-hidden');
+            } else if (currentY > lastY + 6 && currentY > 110) {
+              headerEl.classList.add('is-hidden');
+              document.body.classList.add('header-is-hidden');
+            } else if (currentY < lastY - 4) {
+              headerEl.classList.remove('is-hidden');
+              document.body.classList.remove('header-is-hidden');
+            }
+
+            lastY = currentY;
+            ticking = false;
+          });
+        },
+        { passive: true }
+      );
     }
   })();
 </script>

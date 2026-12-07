@@ -80,18 +80,6 @@ const defaultVol = COLLECTIONS[0];
     <CoffeeBox lang={lang} />
   </section>
 
-  <!-- Frecce flottanti in basso per cambiare volume quando l'header sparisce -->
-  <div class="floating-vol-pager" id="floating-vol-pager" aria-label={isEn ? 'Volume navigation' : 'Cambio volume'}>
-    <button type="button" id="vol-pager-prev" class="pager-btn pager-left">
-      <span aria-hidden="true">←</span>
-      <span id="vol-prev-label">IV. Novecento</span>
-    </button>
-    <button type="button" id="vol-pager-next" class="pager-btn pager-right">
-      <span id="vol-next-label">II. Roma Segreta</span>
-      <span aria-hidden="true">→</span>
-    </button>
-  </div>
-
   <script
     is:inline
     define:vars={{
@@ -117,23 +105,12 @@ const defaultVol = COLLECTIONS[0];
       const headingEl = document.getElementById('volume-heading');
       const descEl = document.getElementById('volume-desc');
 
-      const prevBtn = document.getElementById('vol-pager-prev');
-      const nextBtn = document.getElementById('vol-pager-next');
-      const prevLabel = document.getElementById('vol-prev-label');
-      const nextLabel = document.getElementById('vol-next-label');
-      const pagerWrap = document.getElementById('floating-vol-pager');
-
       const allTitle = isEn ? 'All Itineraries' : 'Tutti gli Itinerari';
       const allDesc = isEn
         ? `${totalCount} walking itineraries across all four volumes.`
         : `${totalCount} itinerari a piedi tra tutti e quattro i volumi.`;
 
       let activeFilter = collectionsMeta[0].id; // Parte sempre da I. Classici!
-
-      function getCurrentVolIndex() {
-        const idx = collectionsMeta.findIndex((c) => c.id === activeFilter);
-        return idx >= 0 ? idx : 0;
-      }
 
       function syncUI() {
         const hasSearch = Boolean(searchInput && searchInput.value.trim());
@@ -163,22 +140,6 @@ const defaultVol = COLLECTIONS[0];
 
         if (resetBtn) {
           resetBtn.style.display = hasSearch ? 'inline-block' : 'none';
-        }
-
-        // Aggiorna le frecce flottanti in basso per il volume precedente e successivo
-        if (pagerWrap && prevLabel && nextLabel) {
-          if (hasSearch) {
-            pagerWrap.classList.add('pager-disabled');
-          } else {
-            pagerWrap.classList.remove('pager-disabled');
-            const currIdx = getCurrentVolIndex();
-            const prevIdx = (currIdx - 1 + collectionsMeta.length) % collectionsMeta.length;
-            const nextIdx = (currIdx + 1) % collectionsMeta.length;
-            prevLabel.textContent = `${collectionsMeta[prevIdx].roman}. ${collectionsMeta[prevIdx].shortName}`;
-            nextLabel.textContent = `${collectionsMeta[nextIdx].roman}. ${collectionsMeta[nextIdx].shortName}`;
-            prevBtn.dataset.targetCol = collectionsMeta[prevIdx].id;
-            nextBtn.dataset.targetCol = collectionsMeta[nextIdx].id;
-          }
         }
       }
 
@@ -232,17 +193,6 @@ const defaultVol = COLLECTIONS[0];
           if (searchInput) searchInput.value = '';
           setFilter(link.dataset.navCol, true);
           window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      });
-
-      [prevBtn, nextBtn].forEach((btn) => {
-        if (!btn) return;
-        btn.addEventListener('click', () => {
-          const target = btn.dataset.targetCol;
-          if (target) {
-            setFilter(target, true);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
         });
       });
 
@@ -341,55 +291,6 @@ const defaultVol = COLLECTIONS[0];
     border-bottom: 1px solid var(--rule);
   }
 
-  /* Frecce flottanti in basso a sinistra e destra quando l'header sparisce */
-  .floating-vol-pager {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 18px;
-    z-index: 90;
-    pointer-events: none;
-    display: flex;
-    justify-content: space-between;
-    padding: 0 20px;
-    opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 0.25s ease, transform 0.25s ease;
-  }
-  :global(body.header-is-hidden) .floating-vol-pager:not(.pager-disabled) {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  .pager-btn {
-    pointer-events: auto;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    min-height: 42px;
-    padding: 9px 14px;
-    background: rgba(255, 255, 255, 0.96);
-    backdrop-filter: blur(8px);
-    border: 1px solid var(--accent);
-    color: var(--accent);
-    font-family: inherit;
-    font-size: 0.76rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    cursor: pointer;
-    box-shadow: 0 6px 20px rgba(20, 19, 18, 0.14);
-    transition: background 0.15s, color 0.15s;
-    max-width: 44vw;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .pager-btn:hover,
-  .pager-btn:active {
-    background: var(--accent);
-    color: #FFFFFF;
-  }
-
   @media (max-width: 860px) {
     .cat-header {
       padding: 22px 0 18px;
@@ -400,14 +301,6 @@ const defaultVol = COLLECTIONS[0];
     }
     .tabs-bar {
       display: none;
-    }
-    .floating-vol-pager {
-      bottom: 14px;
-      padding: 0 14px;
-    }
-    .pager-btn {
-      padding: 8px 11px;
-      font-size: 0.72rem;
     }
   }
 </style>

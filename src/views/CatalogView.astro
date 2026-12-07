@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TourRow from '../components/TourRow.astro';
+import CoffeeBox from '../components/CoffeeBox.astro';
+import { SITE, COLLECTIONS, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+  itineraries: any[];
+  canonicalPath?: string;
+}
+
+const { lang, itineraries, canonicalPath } = Astro.props;
+const isEn = lang === 'en';
+const resolvedCanonical = canonicalPath ?? (isEn ? '/en/' : '/');
+const isHome = resolvedCanonical === '/' || resolvedCanonical === '/en/';
+---
+
+<BaseLayout
+  lang={lang}
+  title={isHome ? undefined : isEn ? `All ${itineraries.length} Itineraries` : `Tutti i ${itineraries.length} Itinerari`}
+  description={SITE[lang].description}
+  canonicalPath={resolvedCanonical}
+>
+  <section class="cat-header">
+    <div class="container">
+      <div class="cat-top-row">
+        <div>
+          <h1 id="volume-heading">
+            {isEn ? `Rome in Four Volumes` : `Roma in Quattro Volumi`}
+          </h1>
+          <p class="cat-lead" id="volume-desc">
+            {isEn
+              ? `${itineraries.length} walking itineraries across historic landmarks, lesser-known rioni, villas and 20th-century architecture.`
+              : `${itineraries.length} itinerari a piedi tra grandi classici, rioni meno noti, ville storiche e architetture del Novecento.`}
+          </p>
+        </div>
+      </div>
+
+      <div class="filter-controls">
+        <input
+          type="search"
+          id="search-input"
+          class="search-field"
+          placeholder={isEn ? 'Search monument, district or artist...' : 'Cerca monumento, rione o artista...'}
+          aria-label={isEn ? 'Search itineraries' : 'Cerca itinerari'}
+        />
+
+        <div class="tabs-bar" id="collection-filters">
+          <button class="tab-btn active" data-filter="all">
+            {isEn ? `All (${itineraries.length})` : `Tutti (${itineraries.length})`}
+          </button>
+          {COLLECTIONS.map((col) => (
+            <button class="tab-btn" data-filter={col.id}>
+              {col.roman}. {col[lang].shortName}
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top: 24px;">
+    <div class="list-meta-bar">
+      <span id="results-count">
+        {isEn ? `Showing ${itineraries.length} itineraries` : `Visualizzati ${itineraries.length} itinerari`}
+      </span>
+    </div>
+
+    <div class="index-list" id="tours-list">
+      {itineraries.map((tour, idx) => (
+        <TourRow lang={lang} indexNum={idx + 1} tour={tour} />
+      ))}
+    </div>
+
+    <div id="empty-state" class="empty-msg" style="display: none;">
+      {isEn
+        ? 'No itineraries match your current filter. Try another keyword or volume.'
+        : 'Nessun itinerario corrisponde ai filtri attuali. Prova con un’altra parola chiave.'}
+    </div>
+
+    <CoffeeBox lang={lang} />
+  </section>
+
+  <script is:inline define:vars={{ isEn, totalCount: itineraries.length, collectionsMeta: COLLECTIONS.map((c) => ({ id: c.id, title: `${c.roman}. ${c[lang].name}`, desc: c[lang].description })) }}>
+    (function initCatalog() {
+      const searchInput = document.getElementById('search-input');
+      const tabs = document.querySelectorAll('#collection-filters .tab-btn');
+      const navLinks = document.querySelectorAll('[data-nav-col]');
+      const rows = Array.from(document.querySelectorAll('#tours-list .index-row'));
+      const countEl = document.getElementById('results-count');
+      const emptyEl = document.getElementById('empty-state');
+      const headingEl = document.getElementById('volume-heading');
+      const descEl = document.getElementById('volume-desc');
+
+      const defaultHeading = isEn ? 'Rome in Four Volumes' : 'Roma in Quattro Volumi';
+      const defaultDesc = isEn
+        ? `${totalCount} walking itineraries across historic landmarks, lesser-known rioni, villas and 20th-century architecture.`
+        : `${totalCount} itinerari a piedi tra grandi classici, rioni meno noti, ville storiche e architetture del Novecento.`;
+
+      let activeFilter = 'all';
+
+      function syncHeaderAndHeading() {
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.dataset.navCol === activeFilter);
+        });
+        const colInfo = collectionsMeta.find((c) => c.id === activeFilter);
+        if (colInfo) {
+          headingEl.textContent = colInfo.title;
+          descEl.textContent = colInfo.desc;
+        } else {
+          headingEl.textContent = defaultHeading;
+          descEl.textContent = defaultDesc;
+        }
+      }
+
+      function setFilter(nextFilter, pushUrl) {
+        activeFilter = nextFilter;
+        tabs.forEach((t) => t.classList.toggle('active', t.dataset.filter === nextFilter));
+        syncHeaderAndHeading();
+        applyFilters();
+
+        if (pushUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          if (collectionsMeta.some((c) => c.id === nextFilter)) {
+            url.searchParams.set('col', nextFilter);
+          } else {
+            url.searchParams.delete('col');
+            url.searchParams.delete('collezione');
+          }
+          window.history.replaceState({}, '', url.toString());
+        }
+      }
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let visible = 0;
+
+        rows.forEach((row) => {
+          const col = row.dataset.collection;
+          const searchStr = row.dataset.search || '';
+
+          const matchFilter = activeFilter === 'all' || col === activeFilter;
+
+          const matchQuery = !q || searchStr.includes(q);
+          const show = matchFilter && matchQuery;
+          row.style.display = show ? 'grid' : 'none';
+          if (show) visible++;
+        });
+
+        countEl.textContent = isEn
+          ? `Showing ${visible} itineraries`
+          : `Visualizzati ${visible} itinerari`;
+        emptyEl.style.display = visible === 0 ? 'block' : 'none';
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          setFilter(tab.dataset.filter, true);
+        });
+      });
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetCol = link.dataset.navCol;
+          setFilter(activeFilter === targetCol ? 'all' : targetCol, true);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      const params = new URLSearchParams(window.location.search);
+      const colParam = params.get('col') || params.get('collezione');
+      const validCol = colParam && Array.from(tabs).some((t) => t.dataset.filter === colParam);
+
+      setFilter(validCol ? colParam : 'all', false);
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .cat-header {
+    padding: 32px 0 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .cat-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+  .cat-header h1 {
+    font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+    margin: 0 0 8px;
+  }
+  .cat-lead {
+    color: var(--ink-muted);
+    max-width: 640px;
+    margin: 0;
+    font-size: 0.96rem;
+  }
+  .filter-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .search-field {
+    width: 100%;
+    max-width: 460px;
+    border: none;
+    border-bottom: 1.5px solid var(--ink);
+    background: transparent;
+    padding: 9px 4px;
+    font-family: inherit;
+    font-size: 0.98rem;
+    color: var(--ink);
+  }
+  .search-field:focus {
+    outline: none;
+    border-bottom-color: var(--accent);
+  }
+  .tabs-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+  }
+  .tab-btn {
+    border: none;
+    background: transparent;
+    padding: 6px 0;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .tab-btn:hover {
+    color: var(--ink);
+  }
+  .tab-btn.active {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+  .list-meta-bar {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 10px;
+  }
+  .empty-msg {
+    padding: 40px 0;
+    color: var(--ink-muted);
+    border-bottom: 1px solid var(--rule);
+  }
+</style>

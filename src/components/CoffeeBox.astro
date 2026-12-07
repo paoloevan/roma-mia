@@ -1,0 +1,27 @@
+---
+import { SITE, type Lang } from '../config/site';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'it' } = Astro.props;
+const cfg = SITE[lang];
+---
+
+{SITE.showSupport && (
+  <aside class="coffee-strip" aria-label={cfg.coffeeTitle}>
+    <div>
+      <h3>{cfg.coffeeTitle}</h3>
+      <p>{cfg.coffeeText}</p>
+    </div>
+    <a
+      href={SITE.paypalUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-primary"
+    >
+      {cfg.coffeeBtn} →
+    </a>
+  </aside>
+)}

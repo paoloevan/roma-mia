@@ -1,0 +1,54 @@
+---
+import { COLLECTIONS, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+  indexNum: number;
+  tour: {
+    id: string;
+    slug: string;
+    collection: string;
+    zone: string;
+    transit: string;
+    budget: string;
+    duration: string;
+    title: string;
+    subtitle: string;
+  };
+}
+
+const { lang, indexNum, tour } = Astro.props;
+const col = COLLECTIONS.find((c) => c.id === tour.collection);
+const href = lang === 'en' ? `/en/itineraries/${tour.slug}/` : `/itinerari/${tour.slug}/`;
+const numLabel = String(indexNum).padStart(2, '0');
+---
+
+<a
+  href={href}
+  class="index-row"
+  data-tour-id={tour.id}
+  data-collection={tour.collection}
+  data-budget={tour.budget}
+  data-search={`${tour.title} ${tour.subtitle} ${tour.zone} ${tour.transit}`.toLowerCase()}
+>
+  <span class="row-num">
+    {col ? `${col.roman}.${numLabel}` : numLabel}
+  </span>
+
+  <div class="row-main">
+    <h3>
+      {tour.title}
+      <span class="row-status">{lang === 'en' ? 'Visited' : 'Visitato'}</span>
+    </h3>
+    <p class="row-sub">{tour.subtitle}</p>
+  </div>
+
+  <div class="row-meta">
+    <strong>{tour.zone}</strong>
+    <span>{tour.duration} · {tour.budget}</span>
+  </div>
+
+  <div class="row-right">
+    {lang === 'en' ? 'Read →' : 'Apri →'}
+  </div>
+</a>

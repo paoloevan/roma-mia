@@ -1,0 +1,65 @@
+---
+import { SITE, COLLECTIONS, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const cfg = SITE[lang];
+const homeBase = lang === 'en' ? '/en/' : '/';
+const freeHref = lang === 'en' ? '/en/guides/free-museums/' : '/guide/musei-gratis/';
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">{SITE.name}</p>
+        <p style="margin: 0 0 18px; font-size: 0.88rem; max-width: 440px; line-height: 1.6;">
+          {cfg.description}
+        </p>
+        {SITE.showSupport && (
+          <a
+            href={SITE.paypalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+            style="border-color: #D2CCC2; color: #F7F5F0; font-size: 0.78rem; padding: 9px 16px;"
+          >
+            {cfg.coffeeBtn} →
+          </a>
+        )}
+      </div>
+
+      <div>
+        <h4 class="footer-heading">{lang === 'en' ? 'Volumes' : 'I Quattro Volumi'}</h4>
+        <ul class="footer-links">
+          {COLLECTIONS.map((col) => (
+            <li>
+              <a href={`${homeBase}?col=${col.id}`}>{col.roman}. {col[lang].name}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">{lang === 'en' ? 'Reference' : 'Riferimenti'}</h4>
+        <ul class="footer-links">
+          <li><a href={homeBase}>{lang === 'en' ? 'All 48 itineraries' : 'Tutti i 48 itinerari'}</a></li>
+          <li><a href={freeHref}>{lang === 'en' ? 'Free Museums & 1st Sundays' : 'Musei Gratuiti e Prime Domeniche'}</a></li>
+          <li><a href="/llms.txt">AI Index (llms.txt)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {new Date().getFullYear()} {SITE.name} — {lang === 'en' ? 'Independent cultural guide to Rome.' : 'Guida culturale indipendente di Roma.'}</span>
+      <span>
+        {lang === 'en'
+          ? 'Opening hours and museum fees may change; always verify on official portals before visiting.'
+          : 'Orari e tariffe dei musei possono variare: verificare sempre sui portali ufficiali prima della visita.'}
+      </span>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,414 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CoffeeBox from '../components/CoffeeBox.astro';
+import TourRow from '../components/TourRow.astro';
+import { SITE, COLLECTIONS, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+  tour: any;
+  related: any[];
+}
+
+const { lang, tour, related } = Astro.props;
+const isEn = lang === 'en';
+const col = COLLECTIONS.find((c) => c.id === tour.collection);
+const homeHref = isEn ? '/en/' : '/';
+const canonicalPath = isEn ? `/en/itineraries/${tour.slug}/` : `/itinerari/${tour.slug}/`;
+
+const cleanDesc = isEn
+  ? `${tour.subtitle}. Curated walking itinerary in Rome (${tour.zone}, ${tour.duration}, ${tour.budget}). History, overlooked details and maps for every stop.`
+  : `${tour.subtitle}. Itinerario a piedi a Roma (${tour.zone}, ${tour.duration}, ${tour.budget}). Storia, dettagli da osservare e mappe di ogni tappa.`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TouristTrip',
+    name: tour.title,
+    description: cleanDesc,
+    inLanguage: SITE[lang].inLanguage,
+    itinerary: {
+      '@type': 'ItemList',
+      numberOfItems: tour.stops.length,
+      itemListElement: tour.stops.map((stop: any, idx: number) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        item: {
+          '@type': 'TouristAttraction',
+          name: stop.title.replace(/^\d+\.\s*/, ''),
+          url: stop.mapUrl,
+        },
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE.name, item: new URL(homeHref, SITE.url).toString() },
+      ...(col
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: `${col.roman}. ${col[lang].name}`,
+              item: new URL(`${homeHref}?col=${col.id}`, SITE.url).toString(),
+            },
+            { '@type': 'ListItem', position: 3, name: tour.title, item: new URL(canonicalPath, SITE.url).toString() },
+          ]
+        : [{ '@type': 'ListItem', position: 2, name: tour.title, item: new URL(canonicalPath, SITE.url).toString() }]),
+    ],
+  },
+];
+---
+
+<BaseLayout
+  lang={lang}
+  title={tour.title}
+  description={cleanDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={jsonLd}
+>
+  <article class="monograph" data-tour-id={tour.id}>
+    <header class="monograph-header">
+      <div class="container-reading">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={homeHref}>{SITE.name}</a>
+          {col && (
+            <>
+              <span>/</span>
+              <a href={`${homeHref}?col=${col.id}`}>{col.roman}. {col[lang].shortName}</a>
+            </>
+          )}
+        </nav>
+
+        <span class="kicker">
+          {col ? `${col.roman} · ${col[lang].name}` : ''}
+          <span class="row-status">{isEn ? 'Visited' : 'Visitato'}</span>
+        </span>
+
+        <h1>{tour.title}</h1>
+        <p class="subtitle">{tour.subtitle}</p>
+
+        <dl class="facts-bar">
+          <div>
+            <dt>{isEn ? 'District' : 'Zona'}</dt>
+            <dd>{tour.zone}</dd>
+          </div>
+          <div>
+            <dt>{isEn ? 'Transit' : 'Come arrivare'}</dt>
+            <dd>{tour.transit}</dd>
+          </div>
+          <div>
+            <dt>{isEn ? 'Duration' : 'Durata'}</dt>
+            <dd>{tour.duration}</dd>
+          </div>
+          <div>
+            <dt>{isEn ? 'Admission' : 'Accesso'}</dt>
+            <dd>{tour.budget}</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="container-reading monograph-body">
+      <p class="lead-intro" set:html={tour.intro} />
+
+      <div class="stops-sequence">
+        {tour.stops.map((stop: any, idx: number) => (
+          <section class="stop-entry">
+            <div class="stop-top">
+              <span class="stop-index">{String(idx + 1).padStart(2, '0')}</span>
+              <div class="stop-head-inner">
+                <h2>{stop.title.replace(/^\d+\.\s*/, '')}</h2>
+                {stop.mapUrl && (
+                  <a
+                    href={stop.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-text-link"
+                  >
+                    {isEn ? 'Google Maps ↗' : 'Apri su Google Maps ↗'}
+                  </a>
+                )}
+              </div>
+            </div>
+
+            <div class="stop-body">
+              <p set:html={stop.story} />
+
+              {stop.highlights && stop.highlights.length > 0 && (
+                <div class="observe-note">
+                  <h3>{isEn ? 'What to look for' : 'Da osservare da vicino'}</h3>
+                  <ul>
+                    {stop.highlights.map((item: string) => (
+                      <li set:html={item} />
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      {tour.tip && (
+        <aside class="practical-note">
+          <span class="note-label">{isEn ? 'Practical Note' : 'Nota Pratica'}</span>
+          <div set:html={tour.tip} />
+        </aside>
+      )}
+
+      <div class="complete-bar">
+        <button id="complete-toggle-btn" class="btn" data-id={tour.id}>
+          {isEn ? 'Mark itinerary as visited' : 'Segna itinerario come visitato'}
+        </button>
+        <span class="complete-caption">
+          {isEn
+            ? 'Saved locally in your browser — no account required.'
+            : 'Salvato localmente nel tuo browser — nessuna registrazione richiesta.'}
+        </span>
+      </div>
+
+      <CoffeeBox lang={lang} />
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="related-block">
+      <div class="container">
+        <span class="kicker">{isEn ? 'Continue Reading' : 'Continua il Percorso'}</span>
+        <h2 style="font-size: 1.75rem; margin-bottom: 20px;">
+          {isEn ? 'Related itineraries' : 'Altri itinerari nella stessa collezione'}
+        </h2>
+        <div class="index-list">
+          {related.map((r, i) => (
+            <TourRow lang={lang} indexNum={i + 1} tour={r} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <script is:inline define:vars={{ isEn }}>
+    (function initTourComplete() {
+      const btn = document.getElementById('complete-toggle-btn');
+      const article = document.querySelector('.monograph');
+      if (!btn || !article) return;
+      const tourId = btn.getAttribute('data-id');
+
+      function renderState() {
+        const done = JSON.parse(localStorage.getItem('romamia_done') || '[]');
+        const isDone = done.includes(tourId);
+        article.classList.toggle('is-completed', isDone);
+        btn.classList.toggle('is-done-btn', isDone);
+        btn.textContent = isDone
+          ? isEn
+            ? 'Visited ✓ (Click to undo)'
+            : 'Visitato ✓ (Clicca per annullare)'
+          : isEn
+            ? 'Mark itinerary as visited'
+            : 'Segna itinerario come visitato';
+      }
+
+      btn.addEventListener('click', () => {
+        let done = JSON.parse(localStorage.getItem('romamia_done') || '[]');
+        if (done.includes(tourId)) {
+          done = done.filter((id) => id !== tourId);
+        } else {
+          done.push(tourId);
+        }
+        localStorage.setItem('romamia_done', JSON.stringify(done));
+        renderState();
+      });
+
+      renderState();
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .monograph-header {
+    padding: 36px 0 32px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 22px;
+  }
+  .breadcrumb a { text-decoration: none; }
+  .breadcrumb a:hover { color: var(--ink); text-decoration: underline; }
+  .monograph-header h1 {
+    font-size: clamp(2rem, 4.4vw, 3.1rem);
+    margin: 0 0 12px;
+  }
+  .subtitle {
+    font-size: 1.08rem;
+    color: var(--ink-muted);
+    margin: 0 0 28px;
+    font-family: var(--font-serif);
+    font-style: italic;
+  }
+  .facts-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    border-top: 1px solid var(--ink);
+    padding-top: 16px;
+    margin: 0;
+  }
+  .facts-bar dt {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .facts-bar dd {
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .monograph-body {
+    padding-top: 40px;
+  }
+  .lead-intro {
+    font-family: var(--font-serif);
+    font-size: 1.24rem;
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0 0 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .stops-sequence {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .stop-entry {
+    padding-bottom: 36px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .stop-top {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 16px;
+    align-items: baseline;
+    margin-bottom: 14px;
+  }
+  .stop-index {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--accent);
+    font-style: italic;
+  }
+  .stop-head-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .stop-head-inner h2 {
+    font-size: 1.5rem;
+    margin: 0;
+  }
+  .map-text-link {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+    white-space: nowrap;
+  }
+  .stop-body {
+    padding-left: 68px;
+  }
+  .stop-body p {
+    margin: 0;
+    font-size: 0.99rem;
+    color: var(--ink);
+  }
+  .observe-note {
+    margin-top: 20px;
+    padding-left: 18px;
+    border-left: 2px solid var(--rule-strong);
+  }
+  .observe-note h3 {
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin: 0 0 10px;
+  }
+  .observe-note ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 0.93rem;
+    color: var(--ink);
+  }
+  .observe-note li {
+    margin-bottom: 8px;
+  }
+
+  .practical-note {
+    margin-top: 36px;
+    padding: 20px 22px;
+    background: var(--surface-subtle);
+    border-left: 3px solid var(--ink);
+    font-size: 0.93rem;
+  }
+  .note-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .complete-bar {
+    margin-top: 36px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .is-done-btn {
+    background: var(--done) !important;
+    border-color: var(--done) !important;
+    color: #FFFFFF !important;
+  }
+  .complete-caption {
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+
+  .related-block {
+    border-top: 1px solid var(--rule);
+    padding: 56px 0 0;
+    margin-top: 32px;
+  }
+
+  @media (max-width: 720px) {
+    .facts-bar { grid-template-columns: repeat(2, 1fr); }
+    .stop-top { grid-template-columns: 36px 1fr; gap: 10px; }
+    .stop-body { padding-left: 0; }
+  }
+</style>

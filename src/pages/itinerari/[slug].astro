@@ -1,0 +1,18 @@
+---
+import TourDetailView from '../../views/TourDetailView.astro';
+import itineraries from '../../data/itineraries.json';
+
+export function getStaticPaths() {
+  return itineraries.map((tour) => ({
+    params: { slug: tour.slug },
+    props: { tour },
+  }));
+}
+
+const { tour } = Astro.props;
+const related = itineraries
+  .filter((t) => t.collection === tour.collection && t.slug !== tour.slug)
+  .slice(0, 3);
+---
+
+<TourDetailView lang="it" tour={tour} related={related} />

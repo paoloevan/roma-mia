@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CoffeeBox from '../components/CoffeeBox.astro';
+import { SITE, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const isEn = lang === 'en';
+const canonicalPath = isEn ? '/en/guides/free-museums/' : '/guide/musei-gratis/';
+const baseItin = isEn ? '/en/itineraries/' : '/itinerari/';
+const homeHref = isEn ? '/en/' : '/';
+
+const faqs = isEn
+  ? [
+      {
+        q: 'Which museums in Rome are permanently free all year round?',
+        a: 'Eight small civic museums of Roma Capitale are always free for everyone, with no card required: Museo Barracco, Museo delle Mura, Villa of Maxentius, Napoleonic Museum, Museo Carlo Bilotti, Museo Pietro Canonica, Museum of the Roman Republic and Museo di Casal de’ Pazzi.',
+      },
+      {
+        q: 'When are the Colosseum and State museums free?',
+        a: 'On the first Sunday of every month (Domenica al Museo), Italian State museums and archaeological parks are free to all visitors, including the Colosseum, Roman Forum, Palatine Hill, Baths of Caracalla, Castel Sant’Angelo, Ostia Antica and Villa Giulia. Borghese Gallery still requires advance booking.',
+      },
+      {
+        q: 'Where can I see Caravaggio paintings for free in Rome?',
+        a: 'Six Caravaggio masterpieces are free to view inside three churches: San Luigi dei Francesi (St. Matthew cycle, 3 canvases), Santa Maria del Popolo (2 canvases) and Sant’Agostino (Madonna of Loreto).',
+      },
+    ]
+  : [
+      {
+        q: 'Quali musei a Roma sono sempre gratuiti tutto l’anno?',
+        a: 'Gli 8 piccoli musei del Sistema Musei di Roma Capitale sono sempre gratuiti per tutti, senza tessere: Museo Barracco, Museo delle Mura, Villa di Massenzio, Museo Napoleonico, Museo Carlo Bilotti, Museo Pietro Canonica, Museo della Repubblica Romana e Museo di Casal de’ Pazzi.',
+      },
+      {
+        q: 'Quando sono gratis il Colosseo e i musei statali?',
+        a: 'La prima domenica di ogni mese l’iniziativa Domenica al Museo consente l’ingresso gratuito nei musei e parchi archeologici statali (Colosseo, Foro Romano, Palatino, Terme di Caracalla, Castel Sant’Angelo, Ostia Antica, Villa Giulia). Per la Galleria Borghese resta obbligatoria la prenotazione.',
+      },
+      {
+        q: 'Dove vedere gratuitamente i quadri di Caravaggio a Roma?',
+        a: 'Sei tele di Caravaggio sono visibili gratuitamente in tre chiese: San Luigi dei Francesi (Ciclo di San Matteo, 3 tele), Santa Maria del Popolo (2 tele) e Sant’Agostino (Madonna dei Pellegrini).',
+      },
+    ];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: SITE[lang].inLanguage,
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  lang={lang}
+  title={isEn ? 'Permanently Free Museums in Rome, Free Art Churches & First Sundays' : 'Musei sempre gratuiti a Roma, Chiese d’arte e Prime Domeniche'}
+  description={isEn
+    ? 'Complete list of the 8 permanently free civic museums in Rome, churches with free Caravaggio and Michelangelo masterpieces, and first-Sunday free admission rules.'
+    : 'Elenco degli 8 musei civici sempre gratuiti a Roma, le chiese con capolavori di Caravaggio e Michelangelo e le regole della prima domenica gratuita del mese.'}
+  canonicalPath={canonicalPath}
+  jsonLd={faqJsonLd}
+>
+  <section class="doc-header">
+    <div class="container-reading">
+      <span class="kicker">{isEn ? 'Reference Guide' : 'Scheda di Riferimento'}</span>
+      <h1>{isEn ? 'Permanently Free Museums & First Sundays' : 'Musei sempre gratuiti e Prime Domeniche'}</h1>
+      <p class="doc-lead">
+        {isEn
+          ? 'In Rome, some of the world’s greatest art and archaeology requires no ticket at all. Here is the essential reference list.'
+          : 'A Roma gran parte del patrimonio artistico e archeologico è accessibile gratuitamente tutto l’anno. Ecco il repertorio essenziale.'}
+      </p>
+    </div>
+  </section>
+
+  <div class="container-reading doc-body">
+    <h2>{isEn ? '1. The 8 Permanently Free Civic Museums' : '1. Gli 8 Musei Civici sempre gratuiti per tutti'}</h2>
+    <ul class="ref-list">
+      <li><a href={`${baseItin}via-giulia-campo-de-fiori-museo-barracco/`}><strong>Museo Giovanni Barracco</strong></a> — {isEn ? 'Egyptian, Assyrian and Greek sculpture on Corso Vittorio.' : 'Sculture egizie, assire e greche su Corso Vittorio.'}</li>
+      <li><a href={`${baseItin}appia-antica-museo-delle-mura-parco-acquedotti/`}><strong>Museo delle Mura</strong></a> — {isEn ? 'Walk atop the Aurelian Walls at Porta San Sebastiano.' : 'Camminamento sulle Mura Aureliane a Porta San Sebastiano.'}</li>
+      <li><a href={`${baseItin}appia-antica-museo-delle-mura-parco-acquedotti/`}><strong>Villa di Massenzio</strong></a> — {isEn ? 'The best-preserved Roman circus on the Appian Way.' : 'Il circo romano meglio conservato sull’Appia Antica.'}</li>
+      <li><a href={`${baseItin}museo-napoleonico-via-dei-coronari-ponte-sant-angelo/`}><strong>Museo Napoleonico</strong></a> — {isEn ? 'Bonaparte family collections at Palazzo Primoli.' : 'Cimeli della famiglia Bonaparte a Palazzo Primoli.'}</li>
+      <li><a href={`${baseItin}villa-borghese-musei-gratuiti-bilotti-canonica/`}><strong>Museo Carlo Bilotti</strong></a> — {isEn ? 'De Chirico and Andy Warhol in Villa Borghese.' : 'De Chirico e Andy Warhol nell’Aranciera di Villa Borghese.'}</li>
+      <li><a href={`${baseItin}villa-borghese-musei-gratuiti-bilotti-canonica/`}><strong>Museo Pietro Canonica</strong></a> — {isEn ? 'Sculptor’s house-studio in Villa Borghese.' : 'Casa-studio dello scultore nella Fortezzuola di Villa Borghese.'}</li>
+      <li><a href={`${baseItin}villa-doria-pamphilj-casino-bel-respiro-porta-san-pancrazio/`}><strong>Museo della Repubblica Romana</strong></a> — {isEn ? 'Inside Porta San Pancrazio on the Janiculum.' : 'A Porta San Pancrazio sul Gianicolo.'}</li>
+      <li><strong>Museo di Casal de’ Pazzi</strong> — {isEn ? '200,000-year-old Pleistocene riverbed with ancient elephant tusks.' : 'Letto fossile di 200.000 anni fa con zanne di elefanti antichi.'}</li>
+    </ul>
+
+    <h2>{isEn ? '2. Free Masterpieces Inside Roman Churches' : '2. Capolavori gratuiti nelle Chiese di Roma'}</h2>
+    <ul class="ref-list">
+      <li><strong>Caravaggio:</strong> <a href={`${baseItin}borromini-contro-bernini-caravaggio-gratis/`}>San Luigi dei Francesi & Sant’Agostino</a> · <a href={`${baseItin}santa-maria-del-popolo-pincio-orologio-acqua/`}>Santa Maria del Popolo</a></li>
+      <li><strong>Michelangelo:</strong> <a href={`${baseItin}san-pietro-piazza-colonnato-castel-sant-angelo/`}>San Pietro (Pietà)</a> · <a href={`${baseItin}santa-prassede-mose-colle-oppio/`}>San Pietro in Vincoli (Moses)</a> · <a href={`${baseItin}santa-maria-sopra-minerva-elefantino-bernini-gatta/`}>Santa Maria sopra Minerva</a></li>
+      <li><strong>Bernini:</strong> <a href={`${baseItin}porta-alchemica-estasi-santa-teresa-terme-diocleziano/`}>Santa Maria della Vittoria</a> · <a href={`${baseItin}trastevere-segreta-tempietto-bramante-gianicolo/`}>San Francesco a Ripa</a> · <a href={`${baseItin}porta-maggiore-eurisace-santa-bibiana/`}>Santa Bibiana</a></li>
+      <li><strong>Raffaello:</strong> <a href={`${baseItin}santa-maria-della-pace-pasquino-sant-ivo-sapienza/`}>Santa Maria della Pace</a> · Santa Maria del Popolo · Sant’Agostino</li>
+    </ul>
+
+    <h2>{isEn ? '3. First Sunday of the Month' : '3. La Prima Domenica del Mese'}</h2>
+    <p>
+      {isEn
+        ? 'On the first Sunday of every month, all Italian State sites (Colosseum, Roman Forum, Baths of Caracalla, Castel Sant’Angelo, Pantheon, Ostia Antica, Villa Giulia) and Rome Civic Museums offer free admission. Advance booking remains mandatory for the Borghese Gallery.'
+        : 'Ogni prima domenica del mese l’ingresso è gratuito nei siti statali (Colosseo, Foro Romano, Terme di Caracalla, Castel Sant’Angelo, Pantheon, Ostia Antica, Villa Giulia) e nei Musei Civici di Roma Capitale. Per la Galleria Borghese resta obbligatoria la prenotazione anticipata.'}
+    </p>
+
+    <h2>{isEn ? '4. Frequently Asked Questions' : '4. Domande Frequenti'}</h2>
+    <div class="faq-block">
+      {faqs.map((f) => (
+        <details class="faq-row">
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+
+    <div style="margin-top: 32px;">
+      <a href={homeHref} class="btn btn-primary">
+        {isEn ? 'Browse all 48 itineraries →' : 'Esplora tutti i 48 itinerari →'}
+      </a>
+    </div>
+
+    <CoffeeBox lang={lang} />
+  </div>
+</BaseLayout>
+
+<style>
+  .doc-header { padding: 40px 0 32px; border-bottom: 1px solid var(--rule); }
+  .doc-header h1 { font-size: clamp(2rem, 4.2vw, 3rem); margin: 0 0 14px; }
+  .doc-lead { font-family: var(--font-serif); font-size: 1.18rem; color: var(--ink-muted); margin: 0; }
+  .doc-body { padding: 36px 24px 24px; }
+  .doc-body h2 { font-size: 1.55rem; margin: 36px 0 14px; }
+  .ref-list { padding-left: 20px; border-left: 2px solid var(--rule); }
+  .ref-list li { margin-bottom: 9px; font-size: 0.96rem; }
+  .ref-list a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(122,31,27,0.3); }
+  .ref-list a:hover { border-bottom-color: var(--accent); }
+  .faq-block { border-top: 1px solid var(--ink); }
+  .faq-row { border-bottom: 1px solid var(--rule); padding: 14px 0; }
+  .faq-row summary { font-weight: 600; cursor: pointer; font-size: 0.98rem; }
+  .faq-row p { margin: 10px 0 0; color: var(--ink-muted); font-size: 0.94rem; }
+</style>

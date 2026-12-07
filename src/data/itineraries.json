@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "classic-1",
+    "slug": "colosseo-foro-romano-palatino",
+    "collection": "classici",
+    "zone": "Colosseo & Fori",
+    "transit": "Metro B Colosseo · Tram 3",
+    "budget": "Biglietto Statale (Gratis 1ª domenica)",
+    "duration": "3 ore",
+    "featured": true,
+    "title": "Il cuore dell'Impero: Colosseo, Foro Romano e Colle Palatino",
+    "subtitle": "Anfiteatro Flavio, Arco di Costantino, Via Sacra, Tempio di Giulio Cesare e Terrazze del Palatino",
+    "intro": "Il percorso simbolo di Roma, ma letto con attenzione ai dettagli che la maggior parte dei visitatori salta: i buchi misteriosi nel travertino del Colosseo, il punto in cui fu cremato Giulio Cesare e i giardini farnesiani sospesi sui palazzi degli imperatori.",
+    "stops": [
+      {
+        "title": "1. Il Colosseo e l'Arco di Costantino",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colosseo+Roma",
+        "story": "Inaugurato dall'imperatore Tito nell'80 d.C. sopra il lago prosciugato della Domus Aurea di Nerone, l'Anfiteatro Flavio poteva ospitare oltre 50.000 spettatori che uscivano tutti in meno di 15 minuti grazie ai 76 ingressi numerati (<em>vomitoria</em>).",
+        "highlights": [
+          "<strong>I fori nel travertino:</strong> Quei migliaia di buchi sulla facciata non sono colpi di cannone: nel Medioevo i romani scalpellarono la pietra per rubare le grappe di ferro e piombo che tenevano uniti i blocchi!",
+          "<strong>Il riciclo sull'Arco di Costantino:</strong> Costruito in fretta nel 315 d.C., riutilizza splendidi rilievi staccati da monumenti più antichi di Traiano, Adriano e Marco Aurelio — con i volti degli imperatori riscolpiti per assomigliare a Costantino!"
+        ]
+      },
+      {
+        "title": "2. Il Foro Romano e il Tempio di Giulio Cesare",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Foro+Romano+Roma",
+        "story": "Cammina lungo la Via Sacra, la strada dei trionfi militari romani, tra la Basilica di Massenzio, l'Arco di Tito e la Casa delle Vestali.",
+        "highlights": [
+          "<strong>L'altare di Giulio Cesare:</strong> Sotto una piccola tettoia moderna nel Tempio del Divo Giulio c'è ancora il cumulo di pietre dove il corpo di Cesare fu cremato nel 44 a.C.: ancora oggi vi vengono lasciati fiori freschi ogni giorno!",
+          "<strong>La Curia Iulia:</strong> L'edificio in mattoni perfettamente conservato era la sede del Senato Romano (le porte originali in bronzo oggi si trovano a San Giovanni in Laterano)."
+        ]
+      },
+      {
+        "title": "3. Il Colle Palatino e gli Orti Farnesiani",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colle+Palatino+Roma",
+        "story": "È il colle dove secondo la leggenda Romolo fondò Roma nel 753 a.C. e dove Augusto e i suoi successori costruirono le loro residenze (da <em>Palatium</em> deriva la parola moderna «palazzo»!).",
+        "highlights": [
+          "<strong>La Terrazza degli Orti Farnesiani:</strong> Uno dei panorami più spettacolari sul Foro Romano, circondati da uno dei primi giardini botanici del Rinascimento."
+        ]
+      }
+    ],
+    "tip": "<strong>Biglietti e risparmio:</strong> Prenota sempre sul sito ufficiale <em>ticketing.colosseo.it</em> (diffida dai bagarini; il biglietto 24h include Colosseo + Foro + Palatino). La <strong>prima domenica del mese</strong> l'ingresso è gratuito per tutti (arriva molto presto!)."
+  },
+  {
+    "id": "classic-2",
+    "slug": "pantheon-piazza-della-rotonda",
+    "collection": "classici",
+    "zone": "Pigna & Campo Marzio",
+    "transit": "Bus Largo Argentina · Piazza Venezia",
+    "budget": "5€ (Gratis residenti Roma & 1ª domenica)",
+    "duration": "1.5 ore",
+    "featured": true,
+    "title": "La cupola perfetta: il Pantheon e la Roma di Agrippa",
+    "subtitle": "Piazza della Rotonda, l'Oculo aperto sul cielo, la Tomba di Raffaello e le Terme di Agrippa",
+    "intro": "Quasi 1.900 anni e resta ancora la più grande cupola in calcestruzzo non armato mai costruita al mondo. Un capolavoro matematico in cui una sfera perfetta di 43,3 metri di diametro tocca esattamente il pavimento e la cima della volta.",
+    "stops": [
+      {
+        "title": "1. Il Pronao di Agrippa e le colonne egizie",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pantheon+Piazza+della+Rotonda+Roma",
+        "story": "Ricostruito interamente dall'imperatore Adriano intorno al 125 d.C., conserva sulla facciata la dedica originale al generale Marco Vipsanio Agrippa per umiltà dell'imperatore.",
+        "highlights": [
+          "<strong>Le 16 colonne monolitiche:</strong> Alte 12 metri e pesanti 60 tonnellate ciascuna, furono estratte nel deserto egiziano e portate via mare fino al Tevere. Guarda le 3 colonne sul lato sinistro: sono leggermente diverse perché furono sostituite nel '600 da Papa Urbano VIII e Alessandro VII (ci trovi scolpite le api Barberini!)."
+        ]
+      },
+      {
+        "title": "2. L'interno, l'Oculo e la Tomba di Raffaello",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pantheon+Roma",
+        "story": "L'unica fonte di luce è il grande foro aperto di 9 metri in cima alla cupola (l'<em>Oculo</em>). Quando piove, l'acqua entra davvero, ma il pavimento antico è leggermente convesso con 22 minuscoli fori di drenaggio invisibili che la fanno defluire subito!",
+        "highlights": [
+          "<strong>La tomba di Raffaello Sanzio:</strong> Sulla sinistra, sotto la statua della Madonna del Sasso. Sulla lapide è inciso il celebre epitaffio latino di Pietro Bembo: <em>«Qui giace Raffaello: da lui, quando visse, la natura temette d'essere vinta, ora che egli è morto, teme di morire»</em>.",
+          "<strong>Il 21 aprile a mezzogiorno:</strong> Nel giorno del Natale di Roma, il fascio di luce dell'Oculo colpisce esattamente il portale d'ingresso mentre vi entrava l'imperatore!"
+        ]
+      },
+      {
+        "title": "3. Il retro del Pantheon (Arco della Ciambella)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+dell'Arco+della+Ciambella+Roma",
+        "story": "Fai il giro dietro l'edificio: vedrai le grandi arcate in mattoni di scarico che reggono la cupola e, a pochi passi in Via dell'Arco della Ciambella, i resti curvi delle antiche Terme di Agrippa (le prime terme pubbliche di Roma)."
+      }
+    ],
+    "tip": "<strong>Ingresso:</strong> Dal 2023 l'ingresso costa 5€ (gratuito per i residenti a Roma Capitale, per gli under 18 e la prima domenica del mese). L'orario migliore per la luce radente sull'oculo è tra le 11:00 e le 13:00."
+  },
+  {
+    "id": "classic-3",
+    "slug": "fontana-di-trevi-piazza-di-spagna-trinita-dei-monti",
+    "collection": "classici",
+    "zone": "Trevi & Campo Marzio",
+    "transit": "Metro A Barberini o Spagna",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": true,
+    "title": "L'acqua di Roma: Fontana di Trevi, l'Asso di Coppe e Piazza di Spagna",
+    "subtitle": "Fontana di Trevi, Chiesa dei SS. Vincenzo e Anastasio, Via dei Condotti, Barcaccia e Trinità dei Monti",
+    "intro": "Due tra le piazze più famose del pianeta collegate da una passeggiata piacevolissima, andando a caccia di piccoli dispetti barocchi, fontanelle degli innamorati e storie nascoste in bella vista.",
+    "stops": [
+      {
+        "title": "1. Fontana di Trevi: l'Asso di Coppe e la Fontanella degli Innamorati",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+di+Trevi+Roma",
+        "story": "È la mostra terminale dell'unico acquedotto romano rimasto in funzione ininterrottamente dal 19 a.C. a oggi: l'<em>Acqua Vergine</em>! Fu completata nel 1762 su progetto di Nicola Salvi.",
+        "highlights": [
+          "<strong>L'Asso di Coppe (il dispetto al barbiere):</strong> Guarda il grande vaso di travertino sul bordo destro della fontana: Salvi lo fece mettere lì apposta per coprire la vista a un barbiere molesto che dalla sua bottega criticava ogni giorno i lavori!",
+          "<strong>La Fontanella degli Innamorati:</strong> Proprio sul fianco destro della fontana c'è una piccola vaschetta con due cannelli d'acqua incrociati: la tradizione dice che le coppie che ne bevono insieme resteranno fedeli per sempre.",
+          "<strong>I cuori dei Papi:</strong> Di fronte alla fontana, nella chiesa dei Santi Vincenzo e Anastasio, sono conservati in urne i precordi (i cuori imbalsamati) di ben 22 Papi!"
+        ]
+      },
+      {
+        "title": "2. Piazza di Spagna, la Barcaccia e la Casa di Keats",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+Spagna+Roma",
+        "story": "Al centro della piazza c'è la Fontana della Barcaccia (1629), scolpita da Pietro Bernini insieme al figlio Gian Lorenzo: ha la forma di una barca che affonda perché qui la pressione dell'Acqua Vergine era troppo bassa per fare zampilli alti, e ricorda una barca portata fin qui dalla grande alluvione del Tevere del 1598.",
+        "highlights": [
+          "<strong>La Scalinata di Trinità dei Monti (135 gradini):</strong> Progettata nel 1725 da Francesco De Sanctis per collegare l'ambasciata di Spagna in basso alla chiesa francese di Trinità dei Monti in alto.",
+          "<strong>Al civico 26 (a destra della scalinata):</strong> La palazzina rosa dove visse e morì a 25 anni il poeta inglese John Keats (oggi museo dedicato ai poeti romantici)."
+        ]
+      }
+    ],
+    "tip": "<strong>Consiglio anti-folla:</strong> Fontana di Trevi è magica e quasi deserta solo la mattina presto (prima delle 8:30) oppure la sera tardi dopo le 22:30. Ricorda che sedersi sui gradini della Scalinata di Trinità dei Monti è vietato."
+  },
+  {
+    "id": "classic-4",
+    "slug": "san-pietro-piazza-colonnato-castel-sant-angelo",
+    "collection": "classici",
+    "zone": "Vaticano & Borgo",
+    "transit": "Metro A Ottaviano · Bus 40 / 64",
+    "budget": "Gratis (Basilica) / Biglietto per Cupola e Castello",
+    "duration": "2.5 - 3 ore",
+    "featured": true,
+    "title": "L'abbraccio del Bernini: Piazza San Pietro, la Basilica e Castel Sant'Angelo",
+    "subtitle": "Il punto cieco del colonnato, la Pietà di Michelangelo, il Baldacchino e il Mausoleo di Adriano",
+    "intro": "Un percorso monumentale lungo Via della Conciliazione che unisce il cuore della Cristianità al castello-fortezza più scenografico di Roma, svelando i trucchi prospettici di Gian Lorenzo Bernini.",
+    "stops": [
+      {
+        "title": "1. Piazza San Pietro e il trucco ottico del Colonnato",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+San+Pietro+Citta+del+Vaticano",
+        "story": "284 colonne doriche disposte su quattro file parallele a formare due grandi braccia aperte: è il capolavoro urbanistico di Gian Lorenzo Bernini (1656-1667).",
+        "highlights": [
+          "<strong>Il disco del «Centro del Colonnato»:</strong> Cerca sul selciato tra l'obelisco e una delle due fontane un piccolo disco di marmo bianco con la scritta <em>Centro del Colonnato</em>. Salici sopra e guarda le colonne: le 4 file si allineano con precisione matematica e sembrano diventare una sola fila!"
+        ]
+      },
+      {
+        "title": "2. La Basilica di San Pietro (Ingresso gratuito)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Pietro+Vaticano",
+        "story": "Costruita in 120 anni sopra la tomba dell'apostolo Pietro grazie a Bramante, Raffaello, Michelangelo, Maderno e Bernini.",
+        "highlights": [
+          "<strong>La Pietà di Michelangelo:</strong> Prima cappella a destra, scolpita a soli 24 anni e unica opera che Michelangelo abbia mai firmato (guarda la fascia sul petto della Vergine!).",
+          "<strong>Le stelle di bronzo sul pavimento:</strong> Camminando lungo la navata centrale trovi segnate sul marmo le lunghezze delle altre grandi cattedrali del mondo (Duomo di Milano, Notre-Dame, St. Paul): stanno tutte comodamente dentro San Pietro!",
+          "<strong>Il Baldacchino in bronzo di Bernini:</strong> Alto quasi 29 metri (quanto un palazzo di 9 piani!), fuso usando anche il bronzo strappato dal portico del Pantheon."
+        ]
+      },
+      {
+        "title": "3. Castel Sant'Angelo (Il Mausoleo dell'Imperatore Adriano)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Castel+Sant'Angelo+Roma",
+        "story": "Percorri Via della Conciliazione fino al Tevere. Nato nel 139 d.C. come tomba cilindrica per l'imperatore Adriano, diventò poi fortezza, prigione (ci furono rinchiusi Giordano Bruno e Benvenuto Cellini) e residenza segreta dei Papi. Prende il nome dalla visione dell'Arcangelo Michele che nel 590 d.C. rinfoderò la spada in cima al castello annunciando la fine della peste."
+      }
+    ],
+    "tip": "<strong>Consiglio pratico:</strong> Per la Basilica di San Pietro (gratuita, ma con controllo sicurezza) conviene arrivare entro le 8:30 del mattino per evitare file lunghe. Ricorda abbigliamento con spalle e ginocchia coperte. Castel Sant'Angelo è gratis la prima domenica del mese."
+  },
+  {
+    "id": "classic-5",
+    "slug": "piazza-navona-quattro-fiumi-stadio-domiziano",
+    "collection": "classici",
+    "zone": "Parione & Navona",
+    "transit": "Bus Corso Vittorio · Corso del Rinascimento",
+    "budget": "Gratis",
+    "duration": "1.5 ore",
+    "featured": false,
+    "title": "Lo stadio diventato salotto: Piazza Navona e la rivalità del Barocco",
+    "subtitle": "Fontana dei Quattro Fiumi, Sant'Agnese in Agone, Fontana del Moro e i resti dello Stadio di Domiziano",
+    "intro": "Perché Piazza Navona ha questa forma allungata e curva in cima? Perché i palazzi barocchi poggiano esattamente sopra le gradinate dello Stadio dell'imperatore Domiziano (86 d.C.), dove si tenevano le gare di atletica greca!",
+    "stops": [
+      {
+        "title": "1. Fontana dei Quattro Fiumi e la leggenda Bernini vs Borromini",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+dei+Quattro+Fiumi+Piazza+Navona+Roma",
+        "story": "Al centro della piazza, Bernini scolpì nel 1651 quattro giganti che rappresentano i grandi fiumi dei quattro continenti allora conosciuti: Danubio (Europa), Nilo (Africa), Gange (Asia) e Rio della Plata (America).",
+        "highlights": [
+          "<strong>Il falso mito del «crollo»:</strong> Una celebre leggenda romana racconta che la statua del Rio della Plata alzi la mano per paura che crolli la facciata di Sant'Agnese progettata dal rivale Borromini, e il Nilo si copra gli occhi per non vederla. In realtà è una bufala geniale: Bernini finì la fontana nel 1651, due anni <em>prima</em> che Borromini iniziasse la chiesa! Il Nilo ha il volto velato semplicemente perché nel '600 non si conoscevano ancora le sue sorgenti."
+        ]
+      },
+      {
+        "title": "2. Chiesa di Sant'Agnese in Agone",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sant'Agnese+in+Agone+Piazza+Navona+Roma",
+        "story": "Entra gratuitamente nella chiesa progettata da Francesco Borromini: sorge nel punto esatto dei fornici dello stadio dove fu martirizzata la giovanissima Sant'Agnese (nel '600 e '700 d'estate la piazza veniva chiusa e allagata apposta per fare il «Lago di Piazza Navona» dove i nobili sfilavano in carrozza nell'acqua!)."
+      },
+      {
+        "title": "3. L'Arco dello Stadio di Domiziano (Piazza di Tor Sanguigna)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+Tor+Sanguigna+Roma",
+        "story": "Esci dal lato nord della piazza (Piazza di Tor Sanguigna): proprio sotto il livello stradale, visibili gratuitamente dalla balconata, ci sono le arcate originali in travertino dell'ingresso dello Stadio romano del I secolo d.C.!"
+      }
+    ],
+    "tip": "<strong>Vista dall'alto:</strong> Sul lato sud della piazza sorge Palazzo Braschi (Museo di Roma), dalle cui finestre del piano nobile si gode una veduta spettacolare sull'intera Piazza Navona."
+  },
+  {
+    "id": "classic-6",
+    "slug": "terme-di-caracalla-ingegneria-imperiale",
+    "collection": "classici",
+    "zone": "Aventino & Caracalla",
+    "transit": "Metro B Circo Massimo · Bus 628",
+    "budget": "Biglietto Statale (Gratis 1ª domenica)",
+    "duration": "1.5 - 2 ore",
+    "featured": false,
+    "title": "Il colosso del benessere antico: le Terme di Caracalla",
+    "subtitle": "Natatio, Frigidarium, Calidarium, mosaici policromi e i giardini del complesso imperiale",
+    "intro": "Inaugurate nel 216 d.C., non erano semplici bagni ma un gigantesco centro benessere, sportivo e culturale pubblico capace di accogliere 1.600 persone alla volta tra piscine olimpioniche, palestre, biblioteche e giardini.",
+    "stops": [
+      {
+        "title": "1. Le Palestre e i grandi Mosaici a pavimento",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Caracalla+Roma",
+        "story": "Cammina tra pareti alte quasi 40 metri che ispirarono la Stazione Termini e la vecchia Penn Station di New York. I pavimenti originali conservano ancora grandi tappeti a mosaico bianco, nero e policromo con motivi geometrici e marini.",
+        "highlights": [
+          "<strong>Il riscaldamento a pavimento romano:</strong> Guarda le aperture nei muri e sotto i pavimenti del <em>Calidarium</em>: 50 forni sotterranei bruciavano tonnellate di legna ogni giorno scaldando l'acqua e facendo circolare aria calda dentro le pareti cave!",
+          "<strong>Lo Specchio d'Acqua contemporaneo:</strong> Nei giardini esterni è stata installata una grande vasca d'acqua riflettente che restituisce l'effetto monumentale dell'acqua dentro le rovine."
+        ]
+      },
+      {
+        "title": "2. Il Frigidarium e la Natatio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Caracalla+Viale+delle+Terme+di+Caracalla+Roma",
+        "story": "Al centro del complesso la monumentale sala fredda e la piscina scoperta (<em>Natatio</em>) lunga 50 metri, un tempo rivestita di marmi colorati e statue colossali (tra cui il celebre <em>Toro Farnese</em> e l'<em>Ercole Farnese</em> oggi a Napoli)."
+      }
+    ],
+    "tip": "<strong>Prima domenica del mese:</strong> Le Terme di Caracalla sono statali e quindi <strong>gratuite la prima domenica di ogni mese</strong>. Da qui in 5 minuti a piedi puoi proseguire verso il Parco degli Scipioni o la Basilica di San Saba."
+  },
+  {
+    "id": "classic-7",
+    "slug": "galleria-borghese-bernini-caravaggio",
+    "collection": "classici",
+    "zone": "Villa Borghese & Pinciano",
+    "transit": "Bus 910 / 52 / 53 · Tram 3/19",
+    "budget": "Biglietto Statale (Prenotazione obbligatoria)",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La «Regina delle Collezioni»: Galleria Borghese",
+    "subtitle": "Apollo e Dafne, il Ratto di Proserpina, sei capolavori di Caravaggio e Paolina Borghese di Canova",
+    "intro": "Nella villa del Cardinale Scipione Borghese (1613) è concentrata la più straordinaria collezione al mondo di sculture del giovane Bernini e tele di Caravaggio.",
+    "stops": [
+      {
+        "title": "1. Piano Terra: i miracoli di marmo di Gian Lorenzo Bernini",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Borghese+Piazzale+Scipione+Borghese+Roma",
+        "story": "Scipione Borghese scoprì un Bernini appena ventenne e gli commissionò quattro gruppi scultorei che rivoluzionarono la storia dell'arte.",
+        "highlights": [
+          "<strong>Il Ratto di Proserpina:</strong> Avvicinati alla coscia di Proserpina: le dita di Plutone affondano letteralmente nel marmo di Carrara come se fosse carne viva!",
+          "<strong>Apollo e Dafne:</strong> Gira intorno alla statua per vedere la trasformazione in tempo reale della ninfa in albero di alloro, con foglie di marmo sottili come carta velina.",
+          "<strong>Paolina Bonaparte di Antonio Canova</strong> e la sala con ben <strong>6 dipinti di Caravaggio</strong> (tra cui il <em>Ragazzo con canestro di frutta</em> e il drammatico <em>Davide con la testa di Golia</em>, autoritratto del pittore)."
+        ]
+      },
+      {
+        "title": "2. Primo Piano: la Pinacoteca (Raffaello, Tiziano, Correggio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Borghese+Roma",
+        "story": "Al piano superiore non perdere la <em>Deposizione Baglioni</em> di Raffaello (che Scipione Borghese fece trafugare di notte da Perugia!), l'<em>Amor Sacro e Amor Profano</em> di Tiziano e la <em>Danae</em> di Correggio."
+      }
+    ],
+    "tip": "<strong>Prenotazione SEMPRE obbligatoria:</strong> La visita dura esattamente 2 ore a ingressi contingentati; prenota con 1-2 settimane di anticipo sul sito ufficiale <em>galleriaborghese.beniculturali.it</em> (anche per la prima domenica gratuita del mese la prenotazione è obbligatoria!)."
+  },
+  {
+    "id": "tour-1",
+    "slug": "porta-maggiore-eurisace-santa-bibiana",
+    "collection": "segreta",
+    "zone": "Esquilino & Porta Maggiore",
+    "transit": "Tram 5/14/19 Porta Maggiore · Metro C Lodi",
+    "budget": "Gratis",
+    "duration": "1.5 - 2 ore",
+    "featured": false,
+    "title": "Il confine dell'acqua, il fornaio milionario e il giovane Bernini",
+    "subtitle": "Porta Maggiore, Sepolcro di Eurisace, Minerva Medica e Santa Bibiana",
+    "intro": "A Porta Maggiore c'è uno snodo che oggi sembra solo traffico e rotaie, ma nell'antica Roma era il cuore tecnologico degli acquedotti, il luogo scelto da un ex-schiavo arricchito per sfidare l'eternità e il cantiere dove un venticinquenne Gian Lorenzo Bernini diventò per la prima volta architetto.",
+    "stops": [
+      {
+        "title": "1. Porta Maggiore (L'autostrada dell'acqua)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Porta+Maggiore+Roma",
+        "story": "Non è nata come porta della città, ma come un colossale cavalcavia idraulico fatto costruire dall'imperatore Claudio nel 52 d.C. Qui arrivavano 8 degli 11 acquedotti di Roma. Solo nel 271 d.C. l'imperatore Aureliano la \"riciclò\" inglobandola nelle Mura Aureliane per difendersi dai barbari.",
+        "highlights": [
+          "<strong>I due canali sovrapposti:</strong> Guarda l'attico in alto con le tre grandi iscrizioni (di Claudio, Vespasiano e Tito). Dentro quel muro scorrevano due fiumi d'acqua uno sopra l'altro: l'<em>Aqua Claudia</em> sotto e l'<em>Anio Novus</em> sopra.",
+          "<strong>Il \"non-finito\" di Claudio:</strong> Le colonne sembrano grezze, non finite. Era una scelta stilistica precisa dell'imperatore Claudio (il bugnato rustico) per simboleggiare la natura selvaggia domata da Roma."
+        ]
+      },
+      {
+        "title": "2. Il Sepolcro di Eurisace (Il fornaio megalomane)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sepolcro+di+Eurisace+Roma",
+        "story": "Costruito intorno al 30 a.C. da Marco Virgilio Eurisace, un ex-schiavo liberato (liberto) diventato milionario producendo pane per l'esercito e lo Stato romano. Si fece costruire una tomba a forma di forno/impastatrice industriale.",
+        "highlights": [
+          "<strong>I cilindri cavi:</strong> I buchi rotondi sono le vere forme dei cilindri usati per impastare la farina (con le pale mosse dai muli) e misurare il grano.",
+          "<strong>Il fumetto scolpito in alto:</strong> Sotto il cornicione c'è un fregio continuo che mostra tutto il processo: pesatura del grano, macinatura, impasto sui tavoli, cottura nel forno e consegna del pane alle autorità."
+        ]
+      },
+      {
+        "title": "3. Tempio di Minerva Medica",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Minerva+Medica+Via+Giolitti+Roma",
+        "story": "Cammina lungo Via Giolitti. Questo gigante a 10 lati del IV secolo d.C. non era un tempio, ma la sala per banchetti e giochi d'acqua (ninfeo) della lussuosa villa dell'imperatore Gallieno (gli <em>Horti Liciniani</em>).",
+        "highlights": [
+          "<strong>L'ispirazione di Brunelleschi:</strong> È la terza cupola antica più grande di Roma dopo Pantheon e Caracalla. Nel '400 Filippo Brunelleschi venne qui a studiarne le nervature prima di costruire la cupola del Duomo di Firenze. Rimase intatta fino al 1828!"
+        ]
+      },
+      {
+        "title": "4. Chiesa di Santa Bibiana (L'esordio del Bernini)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Bibiana+Roma",
+        "story": "Stretta tra i binari di Termini e il sottopasso per San Lorenzo. Nel 1624 Papa Urbano VIII commissionò a un Bernini di soli 25 anni il rifacimento della chiesa: fu la sua prima opera architettonica in assoluto.",
+        "highlights": [
+          "<strong>La statua sull'altare:</strong> Scolpita da Bernini, illuminata da una finestra nascosta in alto studiata per creare un effetto teatrale.",
+          "<strong>La colonna del martirio:</strong> Appena entri a sinistra, dietro una grata, c'è la colonna in marmo rosso a cui fu legata Santa Bibiana nel IV secolo.",
+          "<strong>Gli affreschi sulle pareti:</strong> Quelli di sinistra sono di Pietro da Cortona, il grande rivale barocco di Bernini."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Mattina (9:30 - 12:00) o pomeriggio (16:00 - 18:00) per trovare aperta la chiesa di Santa Bibiana. Se hai ancora mezz'ora, prolunga la passeggiata fino al silenzioso chiostro medievale della Basilica di San Lorenzo fuori le Mura."
+  },
+  {
+    "id": "tour-2",
+    "slug": "santa-prassede-mose-colle-oppio",
+    "collection": "segreta",
+    "zone": "Esquilino & Monti",
+    "transit": "Metro B Cavour · Metro A Vittorio Emanuele",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": true,
+    "title": "Oro bizantino, le \"corna\" di Mosè e la villa di Nerone",
+    "subtitle": "Santa Prassede, San Pietro in Vincoli e Parco del Colle Oppio",
+    "intro": "Un viaggio sull'Esquilino tra il Medioevo più scintillante di Roma, il dramma tormentato di Michelangelo e le colossali rovine sopra la Domus Aurea.",
+    "stops": [
+      {
+        "title": "1. Basilica di Santa Prassede (Il gioiello d'oro nascosto)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Prassede+Roma",
+        "story": "A due passi da Santa Maria Maggiore, ha un ingresso laterale quasi invisibile. Fu costruita nell'817 d.C. da Papa Pasquale I ed è il più straordinario esempio di arte bizantina a Roma.",
+        "highlights": [
+          "<strong>Il Sacello di San Zenone:</strong> A destra nella navata. È una cappella completamente ricoperta d'oro del IX secolo (chiamata nel Medioevo \"Il Giardino del Paradiso\") che Papa Pasquale I costruì come tomba per sua madre Teodora.",
+          "<strong>Il ritratto con l'aureola quadrata:</strong> Nel mosaico dell'abside e nel sacello vedrai la madre del Papa e il Papa stesso con un'aureola <em>quadrata</em> azzurra dietro la testa: nel Medioevo significava che la persona era ancora viva quando il mosaico fu realizzato!",
+          "<strong>Il disco di porfido sul pavimento:</strong> Al centro della navata, indica il pozzo in cui Santa Prassede raccoglieva il sangue dei martiri cristiani."
+        ]
+      },
+      {
+        "title": "2. San Pietro in Vincoli (Il Mosè di Michelangelo)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Pietro+in+Vincoli+Roma",
+        "story": "Qui Michelangelo lavorò per 40 anni a quella che lui stesso definì \"la tragedia della sepoltura\": la tomba di Papa Giulio II, che doveva avere 40 statue in San Pietro e finì ridimensionata qui.",
+        "highlights": [
+          "<strong>Perché Mosè ha le corna?</strong> È colpa di un antico errore di traduzione dall'ebraico al latino di San Girolamo: la parola ebraica <em>Karan</em> significa sia \"raggi di luce\" che \"corna\".",
+          "<strong>Il piede sollevato e la barba:</strong> Guarda la tensione del muscolo del braccio e il piede sinistro tirato indietro: Mosè si sta alzando furioso perché ha appena visto il suo popolo adorare il Vitello d'oro.",
+          "<strong>Le catene fuse miracolosamente:</strong> Sotto l'altare ci sono le due catene di San Pietro (quella di Gerusalemme e quella del Carcere Mamertino di Roma) che, secondo la leggenda, avvicinate si fusero insieme da sole."
+        ]
+      },
+      {
+        "title": "3. Parco del Colle Oppio e Terme di Traiano",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Traiano+Colle+Oppio+Roma",
+        "story": "Sali nel parco. Stai letteralmente camminando sul tetto della <em>Domus Aurea</em> di Nerone! Dopo la morte di Nerone, l'imperatore Traiano riempì di terra le stanze del palazzo odiato dal popolo e le usò come fondamenta per le sue gigantesche Terme pubbliche progettate da Apollodoro di Damasco.",
+        "highlights": [
+          "<strong>Le grandi esedre in mattoni:</strong> Erano le biblioteche e le sale di lettura delle terme.",
+          "<strong>Gli \"oculi\" nel prato:</strong> Camminando vedrai delle cupolette o lucernari: sotto i tuoi piedi ci sono le sale affrescate di Nerone!"
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Santa Prassede e San Pietro in Vincoli chiudono nella pausa pranzo (12:30 - 15:00 circa). Portati una moneta da 1€ o 2€ per accendere i faretti del Mosè e del Sacello di San Zenone!"
+  },
+  {
+    "id": "tour-3",
+    "slug": "aventino-santa-sabina-piramide-cimitero-acattolico",
+    "collection": "segreta",
+    "zone": "Aventino & Testaccio",
+    "transit": "Metro B Circo Massimo o Piramide",
+    "budget": "Gratis",
+    "duration": "2 - 3 ore",
+    "featured": true,
+    "title": "Il colle dei segreti: l'Aventino, la Piramide e i Poeti",
+    "subtitle": "Santa Sabina, Giardino degli Aranci, Buco della Serratura e Cimitero Acattolico",
+    "intro": "L'Aventino è il colle più silenzioso, elegante e mistico di Roma. Nessun negozio, nessun bar rumoroso: solo basiliche del V secolo, cavalieri medievali e ai piedi del colle una piramide egizia accanto al cimitero più romantico del mondo.",
+    "stops": [
+      {
+        "title": "1. Basilica di Santa Sabina (La porta di 1.600 anni fa)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Sabina+all'Aventino+Roma",
+        "story": "Costruita nel 422 d.C., è rimasta pura e luminosa come appariva alla fine dell'Impero Romano, con 24 colonne corinzie perfette recuperate da un antico tempio di Giunone.",
+        "highlights": [
+          "<strong>La porta di legno del 430 d.C.:</strong> Nel portico d'ingresso (a sinistra prima di entrare in chiesa), guarda il portale in legno di cipresso scolpito. In alto a sinistra c'è la <strong>più antica rappresentazione della Crocifissione di Cristo della storia dell'arte mondiale</strong>!",
+          "<strong>La \"Pietra del Diavolo\":</strong> In fondo alla navata sinistra c'è una pietra nera rotonda posata su una colonnina. La leggenda dice che il Diavolo la scagliò contro San Domenico in preghiera, mancando il colpo ma spaccando la lastra tombale sottostante.",
+          "<strong>Le finestre di selenite:</strong> Non c'è vetro alle finestre, ma sottili lastre di gesso cristallino (selenite) che diffondono una luce color miele."
+        ]
+      },
+      {
+        "title": "2. Giardino degli Aranci e Piazza dei Cavalieri di Malta",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+dei+Cavalieri+di+Malta+Roma",
+        "story": "Affacciati dalla terrazza del Parco Savello (Giardino degli Aranci) e poi prosegui per 100 metri fino a Piazza dei Cavalieri di Malta, disegnata nel 1765 dal visionario incisore Giovan Battista Piranesi come un tempio esoterico a cielo aperto.",
+        "highlights": [
+          "<strong>Il Buco della Serratura:</strong> Avvicinati al portone verde del Priorato di Malta e guarda nel buco della serratura: vedrai tre Stati contemporaneamente (il Sovrano Ordine di Malta, l'Italia e la Cupola di San Pietro in Vaticano perfettamente incorniciata dalle siepi!).",
+          "<strong>Gli obelischi e i simboli militari:</strong> Guarda i muri della piazza decorati da Piranesi con trofei, simboli massonici ed egizi."
+        ]
+      },
+      {
+        "title": "3. Piramide Cestia e Cimitero Acattolico",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cimitero+Acattolico+Via+Caio+Cestio+Roma",
+        "story": "Scendi a Testaccio/Piramide. Nel 12 a.C., dopo la conquista dell'Egitto, a Roma scoppiò l'egittomania e il magistrato Caio Cestio ordinò per testamento di essere sepolto in una vera piramide rivestita di marmo di Carrara (costruita in soli 330 giorni!). Proprio alle sue spalle c'è il Cimitero Acattolico (ingresso a offerta libera).",
+        "highlights": [
+          "<strong>La tomba di John Keats:</strong> Appena entri a sinistra nel \"vecchio cimitero\". Il poeta inglese morì a 25 anni a Piazza di Spagna e chiese che sulla lapide non fosse scritto il suo nome, ma solo: <em>\"Qui giace uno il cui nome fu scritto sull'acqua\"</em>.",
+          "<strong>Le tombe di Percy Bysshe Shelley, Antonio Gramsci e Andrea Camilleri:</strong> Passeggia all'ombra dei pini e dei gatti della colonia felina fino alla parte alta a ridosso delle Mura Aureliane.",
+          "<strong>L'Angelo del Dolore (Angel of Grief):</strong> Scolpito da William Wetmore Story per la moglie, è una delle sculture funerarie più commoventi e copiate al mondo."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Mattina (il Cimitero Acattolico è aperto solitamente 9:00 - 16:30 dal lunedì al sabato). Dall'Aventino si scende comodamente a piedi in 10 minuti fino a Piramide e al Cimitero Acattolico!"
+  },
+  {
+    "id": "tour-4",
+    "slug": "porta-alchemica-estasi-santa-teresa-terme-diocleziano",
+    "collection": "segreta",
+    "zone": "Esquilino & Repubblica",
+    "transit": "Metro A Vittorio Emanuele · Repubblica",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": true,
+    "title": "La porta magica degli alchimisti, il Bernini scandaloso e le Terme di Michelangelo",
+    "subtitle": "Piazza Vittorio, Santa Maria della Vittoria e Santa Maria degli Angeli",
+    "intro": "Dall'Esquilino a Piazza della Repubblica: partiamo dall'unico monumento alchemico rimasto in Europa per arrivare al capolavoro più sensuale di Bernini e all'immensa aula delle Terme di Diocleziano trasformata in chiesa da un Michelangelo quasi novantenne.",
+    "stops": [
+      {
+        "title": "1. La Porta Alchemica (o Porta Magica) a Piazza Vittorio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Porta+Alchemica+Piazza+Vittorio+Roma",
+        "story": "Dentro i giardini rinnovati di Piazza Vittorio c'è una strana porta di pietra murata, affiancata da due statue mostruose del dio egizio Bes. Nel '600 qui sorgeva Villa Palombara, il cui marchese ospitava alchimisti da tutta Europa alla ricerca della Pietra Filosofale per trasformare i metalli in oro.",
+        "highlights": [
+          "<strong>Le formule segrete in latino ed ebraico:</strong> Secondo la leggenda, l'alchimista Francesco Giuseppe Borri scomparve misteriosamente attraverso questa porta lasciando solo pagliuzze d'oro e gli appunti con la ricetta segreta: il Marchese li fece incidere sulla pietra sperando che qualche passante futuro riuscisse a decifrarli!",
+          "<strong>Il palindromo sul gradino:</strong> <em>\"SI SEDES NON IS\"</em> (Se siedi non vai, se non siedi vai: si legge uguale nei due sensi)."
+        ]
+      },
+      {
+        "title": "2. Santa Maria della Vittoria (L'Estasi di Santa Teresa)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+della+Vittoria+Roma",
+        "story": "Cammina fino a Via XX Settembre. In questa chiesa c'è la Cappella Cornaro, dove Bernini trasformò il marmo in puro teatro (con i membri della famiglia Cornaro scolpiti ai lati dentro veri e propri palchetti teatrali che chiacchierano assistendo alla scena!).",
+        "highlights": [
+          "<strong>L'angelo e Santa Teresa:</strong> L'angelo con un sorriso malizioso sta per trafiggere il cuore di Teresa con un dardo d'oro, mentre lei è abbandonata su una nuvola con gli occhi socchiusi e la bocca semiaperta. Un capolavoro sul confine sottilissimo tra estasi mistica e piacere terreno."
+        ]
+      },
+      {
+        "title": "3. Basilica di Santa Maria degli Angeli e dei Martiri",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santa+Maria+degli+Angeli+e+dei+Martiri+Roma",
+        "story": "Da fuori sembra il muro semicircolare di un rudere antico in Piazza della Repubblica. Ed è proprio così: nel 1561 Michelangelo decise di non toccare la facciata in mattoni delle antiche Terme di Diocleziano, ma di ricavare la chiesa direttamente dentro il gigantesco <em>Frigidarium</em> (la sala delle piscine fredde)!",
+        "highlights": [
+          "<strong>Le 8 colonne monolitiche di granito rosso egiziano:</strong> Sono ancora quelle originali del 306 d.C.",
+          "<strong>La Grande Meridiana sul pavimento:</strong> Tracciata nel 1702 dall'astronomo Bianchini per calcolare con precisione l'equinozio e la data della Pasqua. A mezzogiorno solare un raggio di sole entra da un foro in alto e colpisce il segno zodiacale del mese!"
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Se arrivi a Santa Maria degli Angeli intorno alle 12:00 (con il sole), vedrai il raggio luminoso muoversi in tempo reale sulla meridiana del pavimento!"
+  },
+  {
+    "id": "tour-5",
+    "slug": "santo-stefano-rotondo-clivo-di-scauro-celio",
+    "collection": "segreta",
+    "zone": "Celio",
+    "transit": "Metro B Colosseo · Metro A/C San Giovanni",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": false,
+    "title": "La chiesa \"splatter\" circolare e il vicolo romano intatto",
+    "subtitle": "Santo Stefano Rotondo, Clivo di Scauro, Villa Celimontana e la Navicella",
+    "intro": "Il Colle Celio, proprio dietro il Colosseo, è un'oasi fuori dal tempo dove camminerai in una strada romana rimasta identica a 1.700 anni fa ed entrerai nella chiesa più impressionante e insolita di Roma.",
+    "stops": [
+      {
+        "title": "1. Basilica di Santo Stefano Rotondo al Celio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santo+Stefano+Rotondo+al+Celio+Roma",
+        "story": "Costruita nel V secolo d.C., è la prima chiesa a pianta circolare di Roma (ispirata al Santo Sepolcro di Gerusalemme). Ma la sua fama è legata al ciclo di 34 grandi affreschi dipinti nel '500 dal Pomarancio lungo tutto il muro perimetrale.",
+        "highlights": [
+          "<strong>Il \"catalogo degli orrori\":</strong> Questa chiesa apparteneva al Collegio Germanico-Ungarico, che formava i giovani sacerdoti gesuiti destinati ad andare in missione nelle terre protestanti dove rischiavano la vita. Per prepararli psicologicamente al peggio, il Papa fece dipingere con crudo realismo (e didascalie dettagliate!) ogni singolo supplizio subito dai primi martiri: bolliti, scuoiati, schiacciati, tenagliati. Il Marchese De Sade e Charles Dickens rimasero scioccati visitandola!",
+          "<strong>La sedia episcopale marmorea:</strong> Vicino all'ingresso, è un antico sedile romano su cui predicava Papa Gregorio Magno nel 590 d.C."
+        ]
+      },
+      {
+        "title": "2. Fontana della Navicella e Villa Celimontana",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+Celimontana+Roma",
+        "story": "Davanti all'ingresso di Villa Celimontana c'è una fontana a forma di nave romana (copia cinquecentesca di un ex-voto lasciato dai marinai antichi della flotta di Miseno che avevano la caserma qui vicino).",
+        "highlights": [
+          "Entra gratuitamente nei giardini di <strong>Villa Celimontana</strong>: cerca l'<strong>Obelisco di Ramsete II</strong> in fondo al parco (sotto il globo della punta, nel '500, furono murate le mani amputate di uno sfortunato operaio rimasto schiacciato durante il posizionamento!)."
+        ]
+      },
+      {
+        "title": "3. Clivo di Scauro e Santi Giovanni e Paolo",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Clivo+di+Scauro+Roma",
+        "story": "Scendi da Piazza dei Santi Giovanni e Paolo lungo il <strong>Clivo di Scauro</strong>: è una vera strada dell'antica Roma con gli archi di contrasto medievali e le facciate dei palazzi romani del III secolo d.C. ancora in piedi ai lati!",
+        "highlights": [
+          "<strong>L'interno \"da sala da ballo\" della chiesa:</strong> Entra nella Basilica dei Santi Giovanni e Paolo; è l'unica chiesa di Roma illuminata da splendidi lampadari di cristallo settecenteschi!",
+          "<strong>Il campanile tempestato di piatti:</strong> Fuori dalla chiesa, guarda il campanile medievale: ci sono veri piatti di ceramica islamica colorata del XII secolo murati nella torre."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Martedì - Domenica mattina (10:00 - 13:00) o pomeriggio (14:00 - 17:00) per trovare aperta Santo Stefano Rotondo (chiusa il lunedì)."
+  },
+  {
+    "id": "tour-6",
+    "slug": "borromini-contro-bernini-caravaggio-gratis",
+    "collection": "segreta",
+    "zone": "Quirinale & Centro Storico",
+    "transit": "Metro A Barberini o Repubblica",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": true,
+    "title": "La sfida dei giganti: Borromini contro Bernini e il Caravaggio gratis",
+    "subtitle": "San Carlino alle Quattro Fontane, Sant'Andrea al Quirinale e San Luigi dei Francesi",
+    "intro": "Sulla stessa strada (Via del Quirinale) a 150 metri di distanza, i due geni nemici del Barocco romano — l'introverso e tormentato Borromini e il ricco e teatrale Bernini — costruirono le loro chiese preferite. Poi scendiamo a vedere 3 capolavori assoluti di Caravaggio gratuitamente.",
+    "stops": [
+      {
+        "title": "1. San Carlo alle Quattro Fontane (\"San Carlino\" di Borromini)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Carlo+alle+Quattro+Fontane+Roma",
+        "story": "All'incrocio delle Quattro Fontane. Questa chiesa è così piccola che tutta intera entrerebbe dentro uno solo dei 4 pilastri che reggono la cupola di San Pietro! Borromini non volle un centesimo per progettarla: voleva che fosse il suo biglietto da visita immortale.",
+        "highlights": [
+          "<strong>La cupola ipnotica tutta bianca:</strong> Alza gli occhi: croci, ottagoni ed esagoni che si rimpiccioliscono verso la lanterna creando l'illusione ottica che la cupola sia altissima.",
+          "<strong>Il Chiostro in miniatura:</strong> Entra nella porticina a fianco dell'altare: un chiostro geometrico perfetto senza angoli retti, ma solo curve convesse."
+        ]
+      },
+      {
+        "title": "2. Sant'Andrea al Quirinale (La risposta di Bernini)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sant'Andrea+al+Quirinale+Roma",
+        "story": "Cammina 2 minuti verso il Quirinale. Se Borromini aveva usato lo stucco bianco perché l'ordine religioso era povero, Bernini qui usò marmi rosa, oro e decine di angeli scolpiti. Quando era vecchio, Bernini veniva a sedersi qui dentro in silenzio perché la considerava la sua unica opera architettonica \"perfetta\".",
+        "highlights": [
+          "<strong>Sant'Andrea che vola fuori dal quadro:</strong> Guarda il dipinto sull'altare (il martirio del santo) e poi alza gli occhi sul timpano spezzato sopra l'altare: c'è la statua bianca di Sant'Andrea che sta letteralmente salendo in cielo verso la cupola dorata!"
+        ]
+      },
+      {
+        "title": "3. San Luigi dei Francesi e Sant'Agostino (4 Caravaggio gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Luigi+dei+Francesi+Roma",
+        "story": "Prosegui a piedi o con un breve tratto in bus verso Piazza Navona. In due chiese vicine ci sono 4 tele di Caravaggio rimaste esattamente nel posto per cui furono dipinte.",
+        "highlights": [
+          "<strong>Cappella Contarelli (San Luigi dei Francesi):</strong> L'ultima cappella a sinistra. Tre quadri su San Matteo: la <em>Vocazione</em> (con il raggio di luce che taglia il buio della taverna), il <em>Martirio</em> (nel personaggio in fondo che scappa con la barba c'è l'autoritratto di Caravaggio!) e l'<em>Ispirazione</em>.",
+          "<strong>La Madonna dei Pellegrini (Chiesa di Sant'Agostino, a 200m):</strong> Prima cappella a sinistra. Fece scandalo nel 1605 perché Caravaggio usò come modella per la Vergine Maria una nota prostituta romana (Lena) e dipinse in primo piano i piedi nudi e sporchi di fango di due mendicanti."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Mattina (10:00 - 12:30) dal martedì al sabato (San Carlino ha orari ridotti e chiude la domenica mattina)."
+  },
+  {
+    "id": "tour-7",
+    "slug": "quartiere-coppede-mausoleo-santa-costanza",
+    "collection": "moderna",
+    "zone": "Trieste & Nomentano",
+    "transit": "Tram 3/19 Buenos Aires · Metro B1 Sant'Agnese",
+    "budget": "Gratis",
+    "duration": "1.5 - 2 ore",
+    "featured": true,
+    "title": "La Roma fiabesca ed esoterica: Quartiere Coppedè e il Mausoleo di Costanza",
+    "subtitle": "Piazza Mincio (Coppedè), Santa Costanza e il rudere circolare di Sant'Agnese",
+    "intro": "Tra il quartiere Trieste e la Via Nomentana: prima entriamo in un quartiere degli anni '20 che sembra uscito dal Signore degli Anelli, poi proseguiamo per 5 minuti sulla Nomentana per entrare nel mausoleo intatto della figlia dell'Imperatore Costantino.",
+    "stops": [
+      {
+        "title": "1. Il Quartiere Coppedè (Via Tagliamento / Piazza Mincio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Mincio+Quartiere+Coppede+Roma",
+        "story": "Progettato tra il 1915 e il 1927 dall'eccentrico architetto fiorentino Gino Coppedè, mescola Liberty, Art Déco, arte gotica, greca e medievale. Dario Argento ci ha girato i suoi film thriller più famosi (<em>Inferno</em> e <em>L'uccello dalle piume di cristallo</em>).",
+        "highlights": [
+          "<strong>Il grande Arco su Via Tagliamento:</strong> Alza gli occhi proprio sotto l'arco d'ingresso: c'è un enorme lampadario in ferro battuto appeso in mezzo alla strada!",
+          "<strong>La Fontana delle Rane e i Villini delle Fate:</strong> Al centro di Piazza Mincio (dove i Beatles fecero il bagno vestiti dopo un concerto al Piper lì vicino nel 1965). Guarda le facciate dei palazzi: troverai una ragnatela sul portone (Palazzo del Ragno), il biscione di Milano, il leone di Venezia e la lupa di Roma."
+        ]
+      },
+      {
+        "title": "2. Mausoleo di Santa Costanza e Basilica \"a rudere\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mausoleo+di+Santa+Costanza+Via+Nomentana+Roma",
+        "story": "Prendi Via Nomentana fino al complesso di Sant'Agnese fuori le Mura. Qui nel 350 d.C. Costantina (figlia dell'imperatore Costantino) si fece costruire un mausoleo circolare accanto a una colossale basilica imperiale a forma di circo.",
+        "highlights": [
+          "<strong>Il grande rudere nel prato:</strong> Appena entri nel cortile vedi le altissime mura spoglie della Basilica Costantiniana del IV secolo rimaste a cielo aperto.",
+          "<strong>I mosaici della vendemmia (350 d.C.):</strong> Entra nel Mausoleo rotondo di Santa Costanza (gratuito). Alza lo sguardo sulle volte dell'anello circolare: sono i più antichi mosaici cristiani di Roma, ma hanno ancora i temi allegri dei banchetti romani (putti che pigiano l'uva, carri di buoi, pavoni, anfore e rami di frutta!)."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Mattina (9:30 - 12:00) o pomeriggio (16:00 - 18:00). Fermati a prendere un caffè in una delle pasticcerie storiche intorno a Corso Trieste!"
+  },
+  {
+    "id": "tour-8",
+    "slug": "sant-ignazio-ghetto-ebraico-isola-tiberina",
+    "collection": "segreta",
+    "zone": "Campo Marzio & Ghetto",
+    "transit": "Tram 8 Arenula · Bus Piazza Venezia",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": true,
+    "title": "Illusioni ottiche, la tartaruga di Giacomo Della Porta e l'Isola a forma di nave",
+    "subtitle": "Sant'Ignazio, Galleria Spada (da fuori), Piazza Mattei, Portico d'Ottavia e Isola Tiberina",
+    "intro": "Dal Campo Marzio al Ghetto Ebraico fino all'Isola Tiberina: un percorso pieno di trucchi prospettici barocchi, fontane segrete e templi romani incastonati nelle case medievali.",
+    "stops": [
+      {
+        "title": "1. Chiesa di Sant'Ignazio di Loyola (La finta cupola!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Ignazio+di+Loyola+Roma",
+        "story": "Nel '600 i Gesuiti finirono i soldi per costruire la cupola (e i frati domenicani del vicino convento protestarono perché avrebbe tolto luce alla loro biblioteca). Così chiamarono il pittore e matematico Andrea Pozzo, che nel 1685 risolse il problema con un trucco geniale.",
+        "highlights": [
+          "<strong>Il disco dorato sul pavimento:</strong> Posizionati sul cerchio giallo a metà navata e guarda il soffitto vertiginoso che sembra sfondare il cielo.",
+          "<strong>Cammina in avanti verso l'altare tenendo gli occhi sulla cupola:</strong> Ti accorgerai che la cupola... non esiste! È dipinta su una gigantesca tela piatta di 17 metri di diametro!"
+        ]
+      },
+      {
+        "title": "2. Fontana delle Tartarughe e Portico d'Ottavia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+delle+Tartarughe+Piazza+Mattei+Roma",
+        "story": "Scendi verso il Ghetto fino alla piccola Piazza Mattei. La leggenda racconta che il Duca Mattei, avendo perso tutto al gioco in una notte, fece costruire questa fontana in una sola notte sotto la finestra del futuro suocero per dimostrargli quanto fosse ancora potente (e poi fece murare la finestra per far sì che nessun altro godesse di quella vista!).",
+        "highlights": [
+          "<strong>Le 4 tartarughe sul bordo del catino superiore:</strong> Furono aggiunte quasi 70 anni dopo (nel 1658) da Gian Lorenzo Bernini!",
+          "<strong>La lastra del pescivendolo al Portico d'Ottavia:</strong> Cammina 2 minuti fino al monumentale Portico d'Ottavia (dove per secoli ci fu il mercato del pesce). Sulla colonna a destra dell'arco c'è una targa in marmo del Medioevo con una misura incisa: se uno storione pescato nel Tevere superava quella lunghezza, la testa (la parte più pregiata) andava consegnata gratis ai Conservatori del Campidoglio!"
+        ]
+      },
+      {
+        "title": "3. L'Isola Tiberina e il Ponte Fabricio (62 a.C.)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Fabricio+Isola+Tiberina+Roma",
+        "story": "Attraversa il Ponte Fabricio: è il ponte romano più antico di Roma rimasto completamente intatto dal 62 a.C. (chiamato \"Ponte dei Quattro Capi\" per le due stele a quattro teste di Giano sul parapetto).",
+        "highlights": [
+          "<strong>La prua della nave di pietra:</strong> Nel 293 a.C., durante una pestilenza, i Romani portarono dalla Grecia un serpente sacro al dio della medicina Esculapio. Il serpente saltò giù dalla nave e nuotò sull'isola: i Romani rivestirono allora l'intera isola di travertino dandole la forma di una nave (e da 2.300 anni sull'isola c'è ininterrottamente un ospedale!). Scendendo sulla banchina verso Ponte Rotto puoi ancora vedere il serpente scolpito nel travertino antico sulla punta dell'isola!"
+        ]
+      }
+    ],
+    "tip": "<strong>Bonus Goloso:</strong> Al Portico d'Ottavia sei davanti al celebre \"Boccione\" (il forno storico ebraico): se c'è poca fila, un pezzo di crostata ricotta e visciole è quasi obbligatorio!"
+  },
+  {
+    "id": "tour-9",
+    "slug": "appia-antica-museo-delle-mura-parco-acquedotti",
+    "collection": "ville-natura",
+    "zone": "Appia Antica & Acquedotti",
+    "transit": "Bus 118 Appia Antica · Metro A Giulio Agricola",
+    "budget": "Gratis",
+    "duration": "2.5 - 3 ore",
+    "featured": true,
+    "title": "La regina delle strade e i giganti dell'acqua nella campagna dentro Roma",
+    "subtitle": "Museo delle Mura (Porta San Sebastiano), Villa di Massenzio e Parco degli Acquedotti",
+    "intro": "Un itinerario straordinario lungo la Regina Viarum. Vedrai due musei civici <strong>100% gratuiti per tutti</strong> sull'Appia Antica (camminando persino in cima alle Mura Aureliane!) e concluderai sotto gli archi colossali del Parco degli Acquedotti.",
+    "stops": [
+      {
+        "title": "1. Museo delle Mura a Porta San Sebastiano (Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+delle+Mura+Porta+San+Sebastiano+Roma",
+        "story": "È la porta più grande e meglio conservata delle Mura Aureliane, dove inizia la Via Appia Antica. Fa parte degli 8 piccoli musei del Comune di Roma ad accesso sempre gratuito.",
+        "highlights": [
+          "<strong>Il camminamento di ronda:</strong> Puoi salire gratuitamente fino in cima alle torri e camminare per 350 metri dentro la galleria coperta originale delle mura romane!",
+          "<strong>L'Arco di Druso e il graffito dell'Arcangelo Michele:</strong> Sotto il fornice d'ingresso della porta, sullo stipite destro, un soldato bizantino incise nel marmo la figura dell'Arcangelo Michele con un'iscrizione per celebrare una vittoria contro i mercenari francesi nel 1327!"
+        ]
+      },
+      {
+        "title": "2. Complesso della Villa e Circo di Massenzio (Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+di+Massenzio+Via+Appia+Antica+Roma",
+        "story": "Prosegui lungo Via Appia Antica per circa 2 km (a piedi, in bici o col bus 118). L'imperatore Massenzio (lo sconfitto da Costantino a Ponte Milvio nel 312 d.C.) costruì qui la sua residenza imperiale con il mausoleo per il figlioletto Romolo morto annegato nel Tevere e uno stadio per le corse dei carri.",
+        "highlights": [
+          "<strong>Il Circo romano meglio conservato al mondo:</strong> A differenza del Circo Massimo (dove è rimasto solo il prato), qui vedi ancora le torri di partenza dei cavalli (i <em>carceres</em>), la spina centrale (dove un tempo svettava l'obelisco che oggi Bernini ha messo in mezzo a Piazza Navona!) e le tribune dell'imperatore. E l'ingresso è completamente gratuito!"
+        ]
+      },
+      {
+        "title": "3. Parco degli Acquedotti (Via Lemonia)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parco+degli+Acquedotti+Via+Lemonia+Roma",
+        "story": "Raggiungi poi Via Lemonia (anche comodamente con Metro A fino a Giulio Agricola o Subaugusta). Ti ritroverai nel punto in cui l'Acquedotto Claudio (proprio quello che arriva fino a Porta Maggiore!) corre intatto con arcate alte quasi 30 metri in mezzo ai pini marittimi.",
+        "highlights": [
+          "Cammina sotto le arcate dell'<strong>Aqua Claudia</strong> e dell'<strong>Acquedotto Felice</strong> (costruito da Papa Sisto V nel '500 demolendo parte degli archi romani). È il set dell'inizio de <em>La Grande Bellezza</em> di Sorrentino."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Dal martedì alla domenica (Museo delle Mura e Villa di Massenzio sono chiusi il lunedì; il Museo delle Mura è aperto 9:00 - 14:00)."
+  },
+  {
+    "id": "tour-10",
+    "slug": "trastevere-segreta-tempietto-bramante-gianicolo",
+    "collection": "segreta",
+    "zone": "Trastevere & Gianicolo",
+    "transit": "Tram 8 Mastai · Bus 115 Gianicolo",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": false,
+    "title": "Il Gianicolo segreto: il tempietto perfetto, l'Acqua Paola e l'ultima estasi di Bernini",
+    "subtitle": "Santa Cecilia in Trastevere, San Francesco a Ripa, Tempietto del Bramante e Fontanone",
+    "intro": "Partiamo dalla parte più autentica e silenziosa di Trastevere per salire sul Gianicolo: vedremo l'ultima grande scultura di Bernini (fatta a 76 anni), una statua commovente del '500 e l'edificio circolare che diede inizio al Rinascimento maturo a Roma.",
+    "stops": [
+      {
+        "title": "1. Santa Cecilia e San Francesco a Ripa (Trastevere segreta)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Cecilia+in+Trastevere+Roma",
+        "story": "Lontano dai pub turistici, in Piazza di Santa Cecilia c'è una basilica con un cortile fiorito e un antico cratere romano. Sotto l'altare c'è il capolavoro di Stefano Maderno (1600).",
+        "highlights": [
+          "<strong>La statua di Santa Cecilia:</strong> Nel 1599 aprirono il sarcofago della santa e trovarono il corpo incredibilmente intatto. Il giovane scultore Stefano Maderno fu chiamato d'urgenza e la scolpì nel marmo bianco nella stessa identica posizione in cui fu trovata, col volto girato e tre dita di una mano e un dito dell'altra protesi a indicare la Trinità e l'Unicità di Dio.",
+          "<strong>La Beata Ludovica Albertoni (a 300 metri, nella chiesa di San Francesco a Ripa):</strong> In fondo alla navata sinistra, Bernini a 76 anni scolpì questa donna sul letto di morte in un drappo di diaspro rosso che sembra muoversi davvero, illuminata da due finestre laterali invisibili."
+        ]
+      },
+      {
+        "title": "2. Il Tempietto di San Pietro in Montorio (Bramante)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempietto+del+Bramante+Roma",
+        "story": "Sali i tornanti del Gianicolo fino a San Pietro in Montorio. Entra nel cortile a destra della chiesa (ingresso gratuito): ti troverai davanti al celebre Tempietto progettato da Donato Bramante nel 1502.",
+        "highlights": [
+          "<strong>La perfezione assoluta:</strong> È costruito nel punto in cui all'epoca si credeva fosse stato crocifisso a testa in giù San Pietro (c'è un foro nel pavimento della cripta che mostra la roccia). È considerato il manifesto dell'architettura rinascimentale per l'armonia matematica delle sue 16 colonne di granito antico."
+        ]
+      },
+      {
+        "title": "3. Il \"Fontanone\" del Gianicolo e il Faro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+dell'Acqua+Paola+Roma",
+        "story": "A 100 metri dal Tempietto c'è la mostra dell'Acqua Paola (il Fontanone), costruita nel 1612 da Papa Paolo V Borghese smontando i marmi bianchi dal Foro di Nerva ai Fori Imperiali!",
+        "highlights": [
+          "<strong>L'errore inciso nel marmo:</strong> Nella gigantesca iscrizione in cima, Papa Paolo V fece scrivere di aver restaurato l'acquedotto \"ALS<strong>E</strong>TINUM\" confondendo l'antico acquedotto Alsietino (che aveva acqua imbevibile per le battaglie navali di Augusto) con l'Acquedotto Traiano!",
+          "<strong>Il Colpo di Cannone delle 12:00:</strong> Se arrivi sotto la statua di Garibaldi in cima al Gianicolo alle 11:55, alle 12:00 in punto i soldati sparano a salve con l'obice per sincronizzare tutte le campane di Roma (tradizione iniziata da Papa Pio IX nel 1847!)."
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Parti alle 10:00 da Trastevere così arrivi in cima al Gianicolo giusto in tempo per lo sparo del cannone di mezzogiorno!"
+  },
+  {
+    "id": "tour-11",
+    "slug": "testaccio-monte-dei-cocci-mattatoio-gazometro",
+    "collection": "moderna",
+    "zone": "Testaccio & Ostiense",
+    "transit": "Metro B Piramide · Stazione Ostiense",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La collina dei cocci, il ponte di ferro e la Roma post-industriale",
+    "subtitle": "Monte dei Cocci (Testaccio), Mattatoio, Ponte di Ferro e Gazometro",
+    "intro": "Una Roma completamente diversa: archeologia industriale antica e moderna. Scoprirai come una collina alta 36 metri non sia naturale ma fatta da 53 milioni di anfore d'olio spaccate dagli antichi romani, per poi esplorare la riconversione industriale tra Testaccio e Ostiense.",
+    "stops": [
+      {
+        "title": "1. Il Monte Testaccio (\"Monte dei Cocci\") e il Mercato",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monte+Testaccio+Via+Nicola+Zabaglia+Roma",
+        "story": "Qui sul Tevere sorgeva l'<em>Emporium</em>, il porto fluviale dell'antica Roma dove arrivavano le navi cariche di grano, vino e olio d'oliva dalla Spagna e dall'Africa. Poiché le anfore d'olio in terracotta si impregnavano di grasso e irrancidivano, non potevano essere riutilizzate: venivano spaccate e accatastate ordinatamente in strati cosparsi di calce, creando in 300 anni una collina artificiale di cocci alta 36 metri!",
+        "highlights": [
+          "<strong>Le pareti di cocci:</strong> Cammina lungo Via Nicola Zabaglia: attraverso le vetrate e le grate dei locali scavati dentro la collina (le antiche <em>grotte</em> usate nel Medioevo come cantine per il vino perché i cocci mantengono una temperatura costante di 10°C tutto l'anno!) puoi vedere a occhio nudo gli strati infiniti di anfore romane del II secolo d.C.",
+          "<strong>I sotterranei gratuiti del Nuovo Mercato di Testaccio:</strong> Entra nel mercato lì di fronte (aperto fino alle 15:00): oltre ai banchi di street food romano, guarda come l'architettura moderna si affaccia sugli scavi dei magazzini portuali romani."
+        ]
+      },
+      {
+        "title": "2. Ex Mattatoio di Testaccio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mattatoio+Piazza+Orazio+Giustiniani+Roma",
+        "story": "Costruito nel 1888 dall'architetto Gioacchino Ersoch, all'epoca era il mattatoio più moderno e avanguardistico d'Europa, con padiglioni in ferro e ghisa. Oggi è un grande polo culturale universitario e artistico dove puoi passeggiare liberamente nei grandi piazzali interni.",
+        "highlights": [
+          "<strong>Il toro alato sull'ingresso e le rotaie aeree in ferro:</strong> Guarda come i vecchi binari metallici industriali convivono con le gallerie d'arte contemporanea e la Città dell'Altra Economia."
+        ]
+      },
+      {
+        "title": "3. Ponte dell'Industria (\"Ponte di Ferro\") e Gazometro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+dell'Industria+Roma",
+        "story": "Attraversa a piedi la passerella del Ponte di Ferro (costruito in Belgio e montato sul Tevere nel 1863 sotto Papa Pio IX per far passare la ferrovia, e da poco restaurato).",
+        "highlights": [
+          "<strong>Lo skyline del Gazometro (\"Il Colosseo Industriale\"):</strong> Dal centro del ponte hai la vista più iconica sul gigante d'acciaio alto 92 metri costruito nel 1937, diventato il simbolo del cinema di Ferzan Özpetek e della Roma contemporanea."
+        ]
+      }
+    ],
+    "tip": "<strong>Bonus Street Food:</strong> Se ci vai verso l'ora di pranzo (11:30 - 14:00), fermati al Mercato di Testaccio per un panino con l'allesso di scottona da <em>Mordi e Vai</em> (box 15) o una pizza bianca calda!"
+  },
+  {
+    "id": "tour-12",
+    "slug": "rione-monti-suburra-muro-di-augusto",
+    "collection": "segreta",
+    "zone": "Rione Monti",
+    "transit": "Metro B Cavour",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Suburra degli assassini, il muro tagliafuoco di Augusto e le torri medievali",
+    "subtitle": "Rione Monti: Santa Pudenziana, Scalinata dei Borgia, Piazza della Suburra e Tor de' Conti",
+    "intro": "Il Rione Monti (il Rione I di Roma) oggi è pieno di botteghe artigiane, ma nell'antica Roma era la <em>Suburra</em>: il quartiere più malfamato, sovraffollato e pericoloso dell'Impero, dove Giulio Cesare crebbe da ragazzo prima di diventare dittatore.",
+    "stops": [
+      {
+        "title": "1. Basilica di Santa Pudenziana (Il mosaico più antico)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Pudenziana+Roma",
+        "story": "Scendendo due rampe di scale sotto il livello stradale di Via Urbana entri in una chiesa costruita sopra le terme del senatore Pudente (che secondo la tradizione ospitò San Pietro in persona).",
+        "highlights": [
+          "<strong>Il mosaico dell'abside (390 d.C.):</strong> È il più antico mosaico absidale di Roma! Guarda Gesù sul trono vestito come un imperatore romano con la toga dorata e, dietro di lui, i palazzi reali della Gerusalemme del IV secolo."
+        ]
+      },
+      {
+        "title": "2. Scalinata dei Borgia e Vicolo Scanderbeg",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salita+dei+Borgia+Roma",
+        "story": "Scendi da San Pietro in Vincoli sotto gli archi cupi della <strong>Salita dei Borgia</strong>. Qui si affaccia il balcone del palazzo di Vannozza Cattanei, l'amante storica di Papa Alessandro VI Borgia e madre di Lucrezia e Cesare Borgia.",
+        "highlights": [
+          "<strong>Il delitto perfetto:</strong> In questa ripida scalinata buia, nel 535 a.C., la spietata Tullia fece assassinare suo padre, il re di Roma Servio Tullio, e poi ci passò sopra con le ruote del suo carro (da allora i romani la chiamarono <em>Vicus Sceleratus</em>, il Vicolo Scellerato!)."
+        ]
+      },
+      {
+        "title": "3. Il \"Muro del Fuoco\" della Suburra e Piazza degli Zingari",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Tor+de+Conti+Foro+di+Augusto+Roma",
+        "story": "Passeggia per Piazza della Madonna dei Monti fino a Via Tor de' Conti. Ti troverai davanti a una muraglia colossale in blocchi scuri di pietra gabina alta 33 metri.",
+        "highlights": [
+          "<strong>Perché Augusto alzò questo muro?</strong> Nella Suburra i palazzi popolari in legno di 6 piani prendevano fuoco continuamente. L'imperatore Augusto fece innalzare questo muro gigantesco in pietra ignifuga per proteggere i marmi preziosi del suo Foro dalle fiamme (e per nascondere alla vista dei senatori le baracche dei poveri!)."
+        ]
+      }
+    ],
+    "tip": "<strong>Pausa consigliata:</strong> Fermati seduto sui gradini della fontana cinquecentesca di Piazza della Madonna dei Monti, il vero salotto del rione."
+  },
+  {
+    "id": "tour-13",
+    "slug": "santa-croce-in-gerusalemme-san-giovanni-laterano",
+    "collection": "segreta",
+    "zone": "Laterano & Esquilino",
+    "transit": "Metro A/C San Giovanni",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": false,
+    "title": "La Vera Croce, le porte di bronzo della Curia di Cesare e la Scala Santa",
+    "subtitle": "Santa Croce in Gerusalemme, San Giovanni in Laterano, Chiostro e Battistero",
+    "intro": "Tra Porta Maggiore e il Laterano c'è la culla della Roma cristiana e imperiale: il palazzo dove viveva la madre di Costantino e la vera Cattedrale di Roma (che non è San Pietro, ma San Giovanni!).",
+    "stops": [
+      {
+        "title": "1. Santa Croce in Gerusalemme e l'Anfiteatro Castrense",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Croce+in+Gerusalemme+Roma",
+        "story": "Elena, madre dell'imperatore Costantino, nel 326 d.C. andò a Gerusalemme e portò a Roma le reliquie della Passione trasformando una grande sala del suo palazzo imperiale (il <em>Sessorium</em>) in cappella, spargendo sul pavimento vera terra santa portata dal Monte Calvario.",
+        "highlights": [
+          "<strong>La Cappella delle Reliquie:</strong> Sali la rampa a sinistra dell'altare: custodisce tre frammenti della Croce, un chiodo, due spine della corona e soprattutto il <strong>Titulus Crucis</strong> (la tavoletta di legno originale con la scritta \"Gesù Nazareno Re dei Giudei\" in ebraico, greco e latino scritta da destra a sinistra!).",
+          "<strong>L'Anfiteatro Castrense:</strong> Uscendo dalla chiesa, vai a sinistra lungo il muro esterno: c'è un intero Colosseo in miniatura fatto tutto di mattoni rossi del III secolo d.C., murato dentro le Mura Aureliane!"
+        ]
+      },
+      {
+        "title": "2. San Giovanni in Laterano (Le porte di Giulio Cesare!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arcibasilica+di+San+Giovanni+in+Laterano+Roma",
+        "story": "Cammina lungo il parco di Viale Carlo Felice fino a San Giovanni. È la prima basilica pubblica del mondo cristiano (314 d.C.), ristrutturata nell'interno da Francesco Borromini.",
+        "highlights": [
+          "<strong>Il portone centrale di bronzo verde:</strong> Prima di entrare, tocca il gigantesco portone centrale della chiesa. Non è barocco: è la <strong>porta originale di bronzo della Curia Iulia (il Senato Romano nel Foro)</strong> del I secolo a.C., fatta staccare dal Foro Romano da Borromini nel 1660 e portata qui! Cicerone e gli imperatori romani passavano attraverso quei battenti!"
+        ]
+      },
+      {
+        "title": "3. Il Battistero Ottagonale e la Scala Santa",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Battistero+Lateranense+Roma",
+        "story": "Alle spalle della basilica entra nel Battistero ottagonale del IV secolo (gratuito) e poi attraversa la piazza per affacciarti nella Scala Santa (anche questa gratuita per guardare dal basso).",
+        "highlights": [
+          "<strong>Le porte che \"cantano\":</strong> Nel Battistero (Cappella di San Giovanni Battista a destra), le antiche porte in lega di bronzo e argento del 1196 quando ruotano sui cardini emettono un suono musicale simile a un organo!",
+          "<strong>I 28 gradini della Scala Santa:</strong> Secondo la tradizione è la scala del palazzo di Ponzio Pilato a Gerusalemme, che i fedeli salgono esclusivamente in ginocchio."
+        ]
+      }
+    ],
+    "tip": "<strong>Percorso pianeggiante:</strong> Da Porta Maggiore a Santa Croce in Gerusalemme fino a San Giovanni in Laterano il percorso è tutto in piano e si percorre comodamente a piedi lungo il parco di Viale Carlo Felice!"
+  },
+  {
+    "id": "tour-14",
+    "slug": "santa-maria-del-popolo-pincio-orologio-acqua",
+    "collection": "segreta",
+    "zone": "Flaminio & Pincio",
+    "transit": "Metro A Flaminio",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il fantasma di Nerone, il telefono senza fili del Pincio e Raffaello architetto",
+    "subtitle": "Santa Maria del Popolo (Caravaggio, Raffaello, Bernini), Piazza del Popolo e Pincio",
+    "intro": "Molti attraversano Piazza del Popolo senza sapere che la chiesa accanto alla porta custodisce una concentrazione di capolavori degna degli Uffizi, nata per scacciare il fantasma maledetto dell'imperatore Nerone!",
+    "stops": [
+      {
+        "title": "1. Santa Maria del Popolo (La tomba maledetta di Nerone)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+del+Popolo+Roma",
+        "story": "Qui sorgeva la tomba di famiglia di Nerone, su cui era cresciuto un gigantesco albero di noce infestato dai corvi neri. Nel 1099 i romani erano terrorizzati dal fantasma di Nerone: Papa Pasquale II fece abbattere il noce, buttò le ceneri di Nerone nel Tevere e costruì questa chiesa (sull'altare maggiore un rilievo mostra il Papa che taglia l'albero!).",
+        "highlights": [
+          "<strong>Cappella Cerasi (a sinistra dell'altare):</strong> Due capolavori assoluti di <strong>Caravaggio</strong> del 1601: la <em>Crocifissione di San Pietro</em> e la <em>Conversione di San Paolo</em> (dove il protagonista vero è il grande cavallo pezzato!).",
+          "<strong>Cappella Chigi (seconda a sinistra):</strong> Progettata da <strong>Raffaello</strong> per il banchiere più ricco del mondo, Agostino Chigi, e completata da <strong>Bernini</strong> (che scolpì i due profeti e lo scheletro di marmo che esce dal pavimento con lo stemma Chigi!). Se hai letto <em>Angeli e Demoni</em> di Dan Brown, inizia tutto qui."
+        ]
+      },
+      {
+        "title": "2. Il \"Telefono senza fili\" di Piazza del Popolo",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+del+Popolo+Roma",
+        "story": "Progettata da Giuseppe Valadier in forma ellittica all'inizio dell'Ottocento, la piazza nasconde un fenomeno acustico straordinario.",
+        "highlights": [
+          "<strong>Il trucco acustico del muro curvo:</strong> Vai dietro la fontana della Dea Roma (sotto la terrazza del Pincio). Se una persona parla a bassa voce rivolgendosi al muro curvo in travertino da un lato dell'emiciclo, una persona dall'altro lato (a 30 metri di distanza) sentirà la voce nitida come se le parlasse nell'orecchio!"
+        ]
+      },
+      {
+        "title": "3. La Terrazza del Pincio e l'Orologio ad Acqua (Idrocronometro)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orologio+ad+Acqua+del+Pincio+Roma",
+        "story": "Sali le rampe del Pincio. Oltre al panorama classico, cerca nel laghetto vicino al viale dell'Orologio una torretta in legno e ghisa in mezzo all'acqua.",
+        "highlights": [
+          "<strong>L'Idrocronometro del 1867:</strong> Inventato dal frate domenicano Giovan Battista Embriaco, funziona interamente grazie alla forza dell'acqua che riempie alternativamente due vaschette a forma di foglia facendo oscillare il pendolo!"
+        ]
+      }
+    ],
+    "tip": "<strong>Bonus:</strong> Scendendo dal Pincio passa davanti a Villa Medici fino alla scalinata di Trinità dei Monti (in Piazza di Spagna cerca al civico 23 la casa di Keats e la Fontana della Barcaccia scolpita dal padre di Bernini)."
+  },
+  {
+    "id": "tour-15",
+    "slug": "via-giulia-campo-de-fiori-museo-barracco",
+    "collection": "segreta",
+    "zone": "Centro Storico & Regola",
+    "transit": "Bus Corso Vittorio Emanuele II · Tram 8",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": false,
+    "title": "La strada dei teschi, i sofà di pietra e il Museo Barracco (Gratis!)",
+    "subtitle": "Via Giulia, Santa Maria dell'Orazione e Morte, Piazza Farnese, Campo de' Fiori e Museo Barracco",
+    "intro": "Percorriamo Via Giulia — la prima strada dritta di un chilometro tracciata nel Rinascimento da Bramante per Papa Giulio II — fino a scoprire un piccolo gioiello museale gratuito con reperti egizi, assiri e greci.",
+    "stops": [
+      {
+        "title": "1. Via Giulia: I \"Sofà\", l'Arco Farnese e la Chiesa della Morte",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+dell'Orazione+e+Morte+Via+Giulia+Roma",
+        "story": "Inizia da Ponte Sisto e imbocca Via Giulia. Vedrai la Fontana del Mascherone, l'Arco rivestito di edera che Michelangelo progettò per collegare Palazzo Farnese a Villa Farnesina oltre il Tevere (mai completato) e una chiesa bizzarra.",
+        "highlights": [
+          "<strong>Gli scheletri sulla facciata e la buca dell'elemosina:</strong> Davanti a <em>Santa Maria dell'Orazione e Morte</em> guarda le due cassette delle elemosine in pietra ai lati della porta: ci sono due scheletri alati che tengono un cartiglio con scritto: <em>\"Hodie mihi, cras tibi\"</em> (Oggi a me, domani a te!). La confraternita raccoglieva i corpi degli annegati nel Tevere per dare loro degna sepoltura.",
+          "<strong>I \"Sofà di Via Giulia\":</strong> Più avanti, all'altezza dei civici 16-25, vedrai enormi blocchi di travertino rustico: sono le fondamenta abbandonate del colossale Palazzo dei Tribunali di Bramante, che i romani chiamano \"i sofà\"."
+        ]
+      },
+      {
+        "title": "2. Piazza Farnese e Campo de' Fiori",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Farnese+Roma",
+        "story": "Passa per Piazza Farnese (le due grandi vasche delle fontane in granito provengono dalle Terme di Caracalla!) e raggiungi Campo de' Fiori, l'unica grande piazza storica di Roma dove non c'è nemmeno una chiesa.",
+        "highlights": [
+          "<strong>Lo sguardo di Giordano Bruno:</strong> Al centro della piazza, la statua in bronzo del filosofo arso vivo sul rogo dall'Inquisizione nel 1600 guarda severamente in direzione del Vaticano."
+        ]
+      },
+      {
+        "title": "3. Museo di Scultura Antica Giovanni Barracco (100% Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+di+Scultura+Antica+Giovanni+Barracco+Roma",
+        "story": "Su Corso Vittorio Emanuele II (a 2 minuti a piedi da Campo de' Fiori), dentro l' incantevole <em>Piccola Farnesina ai Baullari</em> del '500, c'è uno degli 8 Musei Civici sempre gratuiti di Roma.",
+        "highlights": [
+          "<strong>La collezione del Barone Barracco:</strong> Sculture egizie delle piramidi, bassorilievi assiri di Ninive, statue greche e cipriote e, nei sotterranei del palazzo, una domus romana del IV secolo d.C. con pavimento in marmo e colonne!"
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Il Museo Barracco è aperto da martedì a domenica (10:00 - 16:00, ingresso libero)."
+  },
+  {
+    "id": "tour-16",
+    "slug": "campidoglio-segreto-insula-aracoeli-rupe-tarpea",
+    "collection": "segreta",
+    "zone": "Campidoglio",
+    "transit": "Bus Piazza Venezia · Metro B Colosseo",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il grattacielo romano, la rupe dei traditori e la vista più bella sui Fori",
+    "subtitle": "Insula dell'Ara Coeli, Santa Maria in Aracoeli, Piazza del Campidoglio e Rupe Tarpea",
+    "intro": "Il Campidoglio lo hanno visto tutti da davanti, ma quasi nessuno esplora il \"condominio popolare\" romano di 5 piani incastrato nella roccia, la chiesa medievale della vincita della lotteria e il balcone gratuito segreto dietro il palazzo del Sindaco.",
+    "stops": [
+      {
+        "title": "1. L'Insula dell'Ara Coeli e la Scalinata della Lotteria",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Insula+dell'Ara+Coeli+Roma",
+        "story": "Ai piedi della ripida scalinata a sinistra del Vittoriano (dietro una cancellata ben visibile dalla strada) c'è l'unico \"grattacielo\" popolare (<em>Insula</em>) del II secolo d.C. rimasto a Roma: al piano terra c'erano i negozi, sopra gli appartamenti dei ricchi e in cima le soffitte dei poveri.",
+        "highlights": [
+          "<strong>I 124 gradini di marmo di Cola di Rienzo:</strong> Costruiti nel 1348 come ex-voto per la fine della Peste Nera. Nella tradizione romana, chi li sale in ginocchio ottiene in sogno i numeri vincenti del Lotto!",
+          "<strong>Dentro la Basilica di Santa Maria in Aracoeli:</strong> Guarda le 22 colonne: sono tutte diverse perché rubate da vari edifici antichi (sulla terza colonna di sinistra c'è inciso <em>\"A CUBICULO AUGUSTORUM\"</em>: veniva direttamente dalla camera da letto dei Cesari sul Palatino!). Non perderti gli affreschi di Pinturicchio nella Cappella Bufalini (prima a destra)."
+        ]
+      },
+      {
+        "title": "2. Piazza del Campidoglio e la Lupa sul fianco del Palazzo",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+del+Campidoglio+Roma",
+        "story": "Scendi nella piazza trapezoidale disegnata da Michelangelo, con la copia del Marco Aurelio (che si salvò nel Medioevo perché i cristiani credevano fosse l'imperatore Costantino!).",
+        "highlights": [
+          "<strong>Via di San Pietro in Carcere (a sinistra del Palazzo Senatorio):</strong> Scendi lungo il fianco sinistro del Municipio: c'è il balcone gratuito più spettacolare di tutta Roma che domina dall'alto l'intero Foro Romano dal Tempio di Saturno al Colosseo!"
+        ]
+      },
+      {
+        "title": "3. Via di Monte Tarpeo e la Rupe Tarpea",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+di+Monte+Tarpeo+Roma",
+        "story": "Prendi invece la stradina a destra del Palazzo Senatorio (Via di Monte Tarpeo). Oltre a un'altra vista mozzafiato sul Foro, arriverai sopra il precipizio di tufo da cui nell'antica Roma venivano buttati giù i traditori della patria e gli spergiuri.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Approfondimento:</strong> Proprio qui in Piazza del Campidoglio si trovano i Musei Capitolini, che consentono di accedere anche alla galleria sotterranea del <em>Tabularium</em> affacciata sul Foro Romano."
+  },
+  {
+    "id": "tour-17",
+    "slug": "santa-maria-della-pace-pasquino-sant-ivo-sapienza",
+    "collection": "segreta",
+    "zone": "Parione & Sant'Eustachio",
+    "transit": "Bus Corso del Rinascimento · Piazza Navona",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Le Sibille di Raffaello, le Statue Parlanti e il falso Borromini",
+    "subtitle": "Santa Maria della Pace, Chiostro del Bramante, Pasquino, Sant'Ivo alla Sapienza e Sant'Eustachio",
+    "intro": "Un labirinto di vicoli rinascimentali dietro Piazza Navona (Rione Parione e Sant'Eustachio) dove scoprirai un affresco di Raffaello gratis, la statua dove i romani appendevano le satire contro i Papi e le due spirali più ardite del cielo di Roma.",
+    "stops": [
+      {
+        "title": "1. Santa Maria della Pace e il Chiostro del Bramante",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+della+Pace+Roma",
+        "story": "Nascosta in una piazzetta intima che sembra un palcoscenico teatrale (disegnata da Pietro da Cortona nel '600 per permettere alle carrozze dei nobili di fare manovra!).",
+        "highlights": [
+          "<strong>Le Sibille di Raffaello:</strong> Dentro la chiesa (sopra il primo arco a destra) c'è un capolavoro dipinto da Raffaello nel 1514 dopo aver visto la Cappella Sistina di Michelangelo!",
+          "<strong>Il Chiostro del Bramante:</strong> Entra gratuitamente nel chiostro adiacente (1500), la prima opera romana di Donato Bramante."
+        ]
+      },
+      {
+        "title": "2. La Statua Parlante di Pasquino",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Statua+di+Pasquino+Roma",
+        "story": "Attraversa Piazza Navona fino a Piazza di Pasquino. Questo busto di marmo mutilato (forse il gruppo ellenistico di Menelao che regge il corpo di Patroclo) fu dissotterrato nel 1501.",
+        "highlights": [
+          "<strong>La nascita delle \"Pasquinate\":</strong> Nella Roma dei Papi c'era la pena di morte per chi criticava il potere. Di notte i romani venivano ad incollare sul piedistallo di Pasquino feroci poesie satiriche anonime (ancora oggi nella bacheca a fianco ci trovi biglietti in romanesco!)."
+        ]
+      },
+      {
+        "title": "3. Cortile di Sant'Ivo alla Sapienza e il Cervo di Sant'Eustachio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Ivo+alla+Sapienza+Corso+del+Rinascimento+Roma",
+        "story": "Entra dal portone di Corso del Rinascimento 40: è l'antica sede dell'Università La Sapienza. In fondo al cortile porticato si innalza il capolavoro più visionario di Francesco Borromini: la cupola a spirale elicoidale di Sant'Ivo (1642).",
+        "highlights": [
+          "<strong>La pianta a Stella di Davide / Ape Barberini:</strong> La chiesa nasce dall'incastro di due triangoli equilateri.",
+          "<strong>La testa di cervo d'oro:</strong> Uscendo, fai 50 metri fino a Piazza di Sant'Eustachio e alza lo sguardo sul tetto della chiesa: c'è la scultura di una testa di cervo con la croce tra le corna (e sotto c'è lo storico Caffè Sant'Eustachio del 1938!)."
+        ]
+      }
+    ],
+    "tip": "<strong>Nota:</strong> Il cortile di Sant'Ivo alla Sapienza è aperto gratuitamente dal lunedì al venerdì (9:00 - 18:00), mentre l'interno della chiesa apre solo la domenica mattina (9:00 - 12:00)."
+  },
+  {
+    "id": "tour-18",
+    "slug": "garbatella-storica-lotti-fontana-di-carlotta",
+    "collection": "moderna",
+    "zone": "Garbatella",
+    "transit": "Metro B Garbatella",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": true,
+    "title": "La Città-Giardino dei Lotti, gli Alberghi Rossi e i mosaici di Caro Diario",
+    "subtitle": "Garbatella storica: Piazza Brin, i Lotti popolari, Piazza Biffi e la Fontana di Carlotta",
+    "intro": "Un salto nel '900 più poetico di Roma: nata nel 1920 sul modello delle <em>Garden Cities</em> inglesi in uno stile architettonico unico chiamato \"Barocchetto Romano\", la Garbatella è un labirinto di cortili verdi, lavatoi comuni, archi, motti incisi sui muri e scale cinematografiche.",
+    "stops": [
+      {
+        "title": "1. Piazza Benedetto Brin e i primi \"Lotti\" (1-5)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Benedetto+Brin+Garbatella+Roma",
+        "story": "Inizia la passeggiata da Piazza Brin. Qui il 18 febbraio 1920 Re Vittorio Emanuele III posò la prima pietra del quartiere operaio progettato da Gustavo Giovannoni. Invece di costruire palazzoni grigi, costruirono villini fiabeschi con orti comuni per ogni famiglia.",
+        "highlights": [
+          "<strong>Perditi dentro i cortili interni dei Lotti 1, 2 e 6:</strong> Sono passaggi pubblici pedonali! Guarda i comignoli tutti diversi, gli stenditoi e i dettagli in stucco del Barocchetto Romano."
+        ]
+      },
+      {
+        "title": "2. Fontana di Carlotta, la Scala degli Innamorati e Chiodo Fisso",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+di+Carlotta+Piazza+Ricoldo+da+Montecroce+Roma",
+        "story": "Sali la scalinata monumentale di Piazza Ricoldo da Montecroce (la \"Scala degli Innamorati\"). Alla base c'è la Fontana di Carlotta (1930): il volto scolpito da cui sgorga l'acqua ritrae la leggendaria ostessa \"garbata e bella\" da cui prese nome l'intero quartiere!",
+        "highlights": []
+      },
+      {
+        "title": "3. Piazza Damiano Sauli, il Teatro Palladium e gli Alberghi Suburbani",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Michele+da+Carbonara+Garbatella+Roma",
+        "story": "Prosegui fino a Piazza Bartolomeo Romano (con il Teatro Palladium del 1927), i famosi Lotti 28 e 29 (immortalati da Nanni Moretti sulla Vespa in <em>Caro Diario</em>) e infine Piazza Michele da Carbonara.",
+        "highlights": [
+          "<strong>L'Albergo Rosso con la Torre dell'Orologio:</strong> Costruito da Innocenzo Sabbatini nel 1928 per ospitare le famiglie sfollate dagli sventramenti del centro storico (Fori Imperiali e Teatro di Marcello)."
+        ]
+      }
+    ],
+    "tip": "<strong>Perfetta a ogni ora:</strong> Essendo tutta all'aperto tra piazze e cortili, puoi farla a qualsiasi ora del giorno (bellissima nel primo pomeriggio col sole caldo)."
+  },
+  {
+    "id": "tour-19",
+    "slug": "santa-maria-sopra-minerva-elefantino-bernini-gatta",
+    "collection": "segreta",
+    "zone": "Pigna & Campo Marzio",
+    "transit": "Bus Largo Argentina · Piazza Venezia",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Cappella Sistina del '700, l'Obelisco di Iside e il Gatto di marmo",
+    "subtitle": "Galleria Doria Pamphilj (cortile/Via del Corso), Sant'Antonio dei Portoghesi, Minerva e il Gatto",
+    "intro": "Tra il Pantheon e Via del Corso si nascondono l'unica chiesa autenticamente gotica di Roma, l'elefantino del Bernini, un gatto di marmo egizio sui cornicioni e la chiesa più sfarzosa della comunità portoghese.",
+    "stops": [
+      {
+        "title": "1. Santa Maria sopra Minerva e il Pulcino della Minerva",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+sopra+Minerva+Roma",
+        "story": "Proprio dietro il Pantheon. Fuori c'è l'elefantino scolpito su disegno di Bernini nel 1667 per reggere un obelisco egizio. Dentro, le volte stellate blu oltremare ti portano nell'unica chiesa gotica di Roma (dove nel convento a fianco fu processato Galileo Galilei!).",
+        "highlights": [
+          "<strong>Il \"dispetto\" dell'elefantino di Bernini:</strong> Guarda il retro dell'elefante: ha la coda spostata e il sedere rivolto dritto verso le finestre del convento dei frati domenicani (gli inquisitori che avevano imposto a Bernini di mettere un cubo di pietra sotto la pancia dell'elefante rovinando il suo progetto leggero!).",
+          "<strong>Il Cristo della Minerva di Michelangelo:</strong> A sinistra dell'altare maggiore c'è la statua di Cristo risorto scolpita da Michelangelo nel 1521!",
+          "<strong>Cappella Carafa e Tomba di Santa Caterina e Beato Angelico:</strong> A destra del transetto gli affreschi quattrocenteschi di Filippino Lippi."
+        ]
+      },
+      {
+        "title": "2. La Gatta di Palazzo Grazioli e il \"Piè di Marmo\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+di+Santo+Stefano+del+Cacco+Roma",
+        "story": "Dietro la chiesa (dove sorgeva l'immenso Tempio Egizio di Iside e Serapide in epoca romana) si trovano tre reperti curiosi lasciati per strada.",
+        "highlights": [
+          "<strong>Il piede gigante:</strong> In Via di Santo Stefano del Cacco c'è il <em>Piè di Marmo</em>, il piede colossale calzato da un sandalo di una statua della dea Iside alta 8 metri!",
+          "<strong>La Gatta sul cornicione:</strong> Poco più avanti, in Piazza Grazioli (angolo Via della Gatta), alza gli occhi sul primo cornicione di Palazzo Grazioli: c'è una gatta di marmo antico trovata nel tempio egizio!"
+        ]
+      },
+      {
+        "title": "3. Sant'Antonio dei Portoghesi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Antonio+dei+Portoghesi+Roma",
+        "story": "Risali verso Via della Scrofa fino a questa chiesa nazionale del Portogallo: è uno scrigno barocco rivestito dal pavimento al soffitto di marmi policromi, oro e lapislazzuli (con la tomba scolpita da Antonio Canova).",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Curiosità sul muro della chiesa della Minerva:</strong> Sulla facciata esterna a destra dei portoni guarda le targhe incise nel muro: segnano l'altezza incredibile raggiunta dall'acqua durante le grandi alluvioni del Tevere nel '400 e nel '500 (quasi 4 metri sopra la tua testa!)."
+  },
+  {
+    "id": "tour-20",
+    "slug": "foro-boario-san-nicola-in-carcere-velabro",
+    "collection": "segreta",
+    "zone": "Foro Boario & Velabro",
+    "transit": "Metro B Circo Massimo · Bus Bocca della Verità",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La chiesa sotterranea dei mercanti, il Foro Boario e la Bocca della Verità da fuori",
+    "subtitle": "San Nicola in Carcere, Tempio di Ercole Vincitore, Tempio di Portuno, Arco di Giano e San Giorgio",
+    "intro": "Al Foro Olitorio e al Foro Boario (gli antichi mercati della verdura e del bestiame lungo il Tevere) i templi repubblicani sono rimasti in piedi, o letteralmente \"mangiati\" dai muri di una chiesa medievale.",
+    "stops": [
+      {
+        "title": "1. San Nicola in Carcere (1 chiesa costruita con 3 templi!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+San+Nicola+in+Carcere+Roma",
+        "story": "Accanto al Teatro di Marcello. Questa chiesa medievale fu costruita esattamente a cavallo di <strong>tre templi romani repubblicani del III secolo a.C.</strong> (di Giunone Sospita, Giano e Spes)!",
+        "highlights": [
+          "<strong>Le colonne nel muro esterno:</strong> Guarda la parete sinistra esterna della chiesa: ci sono 6 colonne doriche del Tempio della Speranza ancora inglobate nei mattoni!",
+          "<strong>L'altare dentro una vasca da bagno di porfido verde:</strong> Entra in chiesa e guarda sotto il baldacchino."
+        ]
+      },
+      {
+        "title": "2. I due Templi intatti del Foro Boario",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Ercole+Vincitore+Roma",
+        "story": "Attraversa la strada fino a Piazza della Bocca della Verità. I due templi davanti a te sono del II secolo a.C. e si sono salvati intatti perché nel Medioevo furono trasformati in chiese!",
+        "highlights": [
+          "<strong>Il Tempio rotondo di Ercole Vincitore (120 a.C.):</strong> È il <strong>più antico edificio in marmo greco conservato a Roma</strong>!",
+          "<strong>Il Tempio rettangolare di Portuno:</strong> Dedicato al dio dei porti fluviali."
+        ]
+      },
+      {
+        "title": "3. Arco di Giano, Arco degli Argentari e San Giorgio in Velabro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Giorgio+in+Velabro+Roma",
+        "story": "Fai 50 metri dietro la Bocca della Verità fino alla valletta del Velabro (dove secondo il mito si arenò la cesta con Romolo e Remo).",
+        "highlights": [
+          "<strong>La \"cancellatura\" (Damnatio Memoriae) sull'Arco degli Argentari:</strong> Appoggiato al fianco della chiesa di San Giorgio c'è un arco scolpito del 204 d.C. L'imperatore Caracalla fece assassinare suo fratello Geta e sua moglie Plautilla, e poi ordinò di scalpellare via le loro figure e i loro nomi dal marmo: puoi vedere chiaramente il vuoto dove c'erano i loro corpi accanto a Settimio Severo!"
+        ]
+      }
+    ],
+    "tip": "<strong>Dritta per evitare la fila:</strong> La Bocca della Verità (l'antico chiusino fognario col volto del dio Oceano nel portico di Santa Maria in Cosmedin) si vede benissimo anche attraverso la cancellata esterna senza fare la fila dei turisti!"
+  },
+  {
+    "id": "tour-21",
+    "slug": "eur-monumentale-colosseo-quadrato-laghetto",
+    "collection": "moderna",
+    "zone": "EUR",
+    "transit": "Metro B EUR Palasport o EUR Magliana",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La città metafisica di De Chirico: l'EUR monumentale e il Laghetto",
+    "subtitle": "Colosseo Quadrato, Palazzo dei Congressi, Basilica dei SS. Pietro e Paolo e Giardino delle Cascate",
+    "intro": "Progettato nel 1938 dal grande urbanista Marcello Piacentini per l'Esposizione Universale di Roma del 1942 (mai tenutasi a causa della Seconda Guerra Mondiale) e completato per le Olimpiadi del 1960, l'EUR è un museo a cielo aperto di architettura Razionalista e Metafisica in travertino bianco, amatissimo da Fellini.",
+    "stops": [
+      {
+        "title": "1. Il Palazzo della Civiltà Italiana (\"Colosseo Quadrato\")",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+della+Civilta+Italiana+EUR+Roma",
+        "story": "Sali la grande scalinata fino alla base del palazzo icona dell'architettura del '900 (oggi quartier generale di Fendi, con il piano terra spesso aperto a mostre gratuite).",
+        "highlights": [
+          "<strong>Il codice numerico degli archi:</strong> Conta gli archi della facciata: sono <strong>6 piani verticali</strong> (come le 6 lettere della parola <em>B-E-N-I-T-O</em>) e <strong>9 archi orizzontali</strong> per fila (come le 9 lettere di <em>M-U-S-S-O-L-I-N-I</em>)!",
+          "<strong>Le 28 statue sotto le arcate del piano terra:</strong> Rappresentano tutte le arti e i mestieri del popolo italiano (dall'Eroismo alla Filosofia, dall'Architettura alla Navigazione)."
+        ]
+      },
+      {
+        "title": "2. Piazza Guglielmo Marconi, Palazzo dei Congressi e la Nuvola",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+dei+Congressi+Piazza+John+Kennedy+Roma",
+        "story": "Attraversa Piazza Marconi (con la stele alta 45 metri scolpita da Arturo Dazzi) fino al candido Palazzo dei Congressi progettato da Adalberto Libera e, a pochi passi, guarda il dialogo con l'architettura contemporanea della \"Nuvola\" di Massimiliano Fuksas.",
+        "highlights": []
+      },
+      {
+        "title": "3. Il Laghetto dell'EUR e il Giardino delle Cascate",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Giardino+delle+Cascate+EUR+Roma",
+        "story": "Concludi con una passeggiata rilassante lungo il Laghetto dell'EUR fino al Giardino delle Cascate disegnato dal grande paesaggista Raffaele De Vico nel 1961 (ingresso gratuito): giochi d'acqua simmetrici, pietre naturali e il ponte pedonale Hashi sopra la cascata centrale.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Nel pomeriggio fino all'ora del tramonto, quando il travertino bianco del Colosseo Quadrato si tinge di rosa e si riflette nel laghetto!"
+  },
+  {
+    "id": "tour-22",
+    "slug": "villa-torlonia-parco-falsi-ruderi-civette",
+    "collection": "ville-natura",
+    "zone": "Nomentano",
+    "transit": "Metro B Policlinico o Bologna · Bus 60/62",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La capanna delle Civette, i falsi ruderi e la Serra Moresca",
+    "subtitle": "Villa Torlonia: Casina delle Civette, Tempio di Saturno, Obelischi e Campo dei Tornei",
+    "intro": "Lungo la Via Nomentana c'è la villa più eccentrica di Roma: appartenuta ai banchieri Torlonia (e residenza di Mussolini negli anni '20-'40), il suo parco gratuito è pieno di finti templi antichi, obelischi e uno chalet svizzero trasformato in reggia esoterica delle civette.",
+    "stops": [
+      {
+        "title": "1. La Casina delle Civette (Il rifugio del Principe solitario)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casina+delle+Civette+Villa+Torlonia+Roma",
+        "story": "Nata nell'800 come \"Capanna Svizzera\", fu trasformata dal Principe Giovanni Torlonia Jr. (un uomo solitario, appassionato di esoterismo e simboli notturni) nella sua bizzarra abitazione privata piena di vetrate colorate con civette, pipistrelli, fate e cigni.",
+        "highlights": [
+          "Anche solo girando gratuitamente intorno all'edificio nel parco vedrai i tetti smaltati, le logge liberty, le maioliche e le civette scolpite sui capitelli! (l'accesso agli interni richiede il biglietto del museo)."
+        ]
+      },
+      {
+        "title": "2. I \"Falsi Ruderi\", il Tempio di Saturno e gli Obelischi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Saturno+Villa+Torlonia+Roma",
+        "story": "Nell'800 andava di moda avere delle rovine antiche in giardino. Poiché a Villa Torlonia non ce n'erano abbastanza, l'architetto Jappelli costruì dei <strong>falsi ruderi già mezzi crollati</strong> fin dal primo giorno!",
+        "highlights": [
+          "<strong>I due Obelischi di granito rosa di Baveno:</strong> Fatti arrivare dal Lago Maggiore nel 1842 e tirati su davanti a Re Luigi Filippo di Francia con una festa memorabile."
+        ]
+      },
+      {
+        "title": "3. Serra Moresca e Teatro di Villa Torlonia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Serra+Moresca+Villa+Torlonia+Roma",
+        "story": "Nella parte bassa del parco ammira i vetri policromi della Serra Moresca ispirata all'Alhambra di Granada e la grotta artificiale dove il Principe faceva credere agli ospiti di essere nella caverna di Polifemo.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Bonus rientro:</strong> Uscendo dal lato sud puoi attraversare a piedi il campus monumentale della <strong>Città Universitaria La Sapienza</strong> (1935), con la statua della Minerva di Arturo Martini davanti al Rettorato!"
+  },
+  {
+    "id": "tour-23",
+    "slug": "sedia-del-diavolo-ponte-nomentano-montesacro",
+    "collection": "ville-natura",
+    "zone": "Trieste & Montesacro",
+    "transit": "Metro B1 Libia · Conca d'Oro",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il ponte-castello sull'Aniene, la Sedia del Diavolo e la Città Giardino",
+    "subtitle": "Sedia del Diavolo, Ponte Nomentano e Piazza Sempione (Montesacro)",
+    "intro": "Proseguendo lungo la Via Nomentana oltre Santa Costanza, scoprirai un sepolcro romano spaccato a metà che nel Medioevo divenne il rifugio di stregoni e alchimisti, e uno dei ponti fortificati più pittoreschi d'Italia.",
+    "stops": [
+      {
+        "title": "1. La \"Sedia del Diavolo\" (Sepolcro di Elio Callistio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Elio+Callistio+Roma",
+        "story": "In mezzo ai palazzi anni '50 di Piazza Elio Callistio (quartiere Africano) spunta un grande monumento funebre del II secolo d.C. Nel Medioevo la facciata crollò e i tre muri rimasti con la semicupola presero l'aspetto di una gigantesca poltrona reale.",
+        "highlights": [
+          "<strong>Perché \"del Diavolo\"?</strong> Di notte i pastori e i vagabondi accendevano fuochi dentro il rudere; vista da lontano nella campagna buia, quella grande poltrona illuminata di rosso sembrava il trono infuocato di Satana! Inoltre nel '500 i malati grattavano la polvere dei suoi mattoni credendo che fosse miracolosa."
+        ]
+      },
+      {
+        "title": "2. Ponte Nomentano e il Monte Sacro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Nomentano+Roma",
+        "story": "Scendi al fiume Aniene. Ti troverai davanti a un ponte romano antico sormontato da una vera fortezza medievale con merli ghibellini! Qui nell'800 d.C. Papa Leone III andò incontro a Carlo Magno, e proprio sulla collinetta accanto (il <em>Monte Sacro</em>) nel 494 a.C. i plebei romani fecero il primo sciopero generale della storia (la Secessione della Plebe, risolta dall'apologo di Menenio Agrippa).",
+        "highlights": []
+      },
+      {
+        "title": "3. Piazza Sempione e la \"Città Giardino Aniene\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Sempione+Roma",
+        "story": "Attraversa a piedi il ponte pedonale ed entra in Piazza Sempione, progettata da Gustavo Giovannoni (lo stesso architetto della Garbatella!) negli anni '20 come borgo medievale moderno.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Passeggiata nel verde:</strong> Da Ponte Nomentano parte un sentiero pedonale lungo il Parco dell'Aniene molto suggestivo."
+  },
+  {
+    "id": "tour-24",
+    "slug": "villa-borghese-musei-gratuiti-bilotti-canonica",
+    "collection": "ville-natura",
+    "zone": "Villa Borghese & Parioli",
+    "transit": "Metro A Flaminio o Spagna · Tram 3/19",
+    "budget": "Gratis",
+    "duration": "2.5 ore",
+    "featured": false,
+    "title": "Due Musei Gratuiti nel verde, De Chirico e il Tempio sul lago",
+    "subtitle": "Villa Borghese segreta: Museo Carlo Bilotti (Gratis), Museo Pietro Canonica (Gratis) e Giardino del Lago",
+    "intro": "Dentro Villa Borghese ci sono due splendidi musei del Comune di Roma che sono <strong>sempre gratuiti per tutti</strong> (senza biglietto né prenotazione), circondati da fontane barocche segrete e templi neoclassici che si specchiano nell'acqua.",
+    "stops": [
+      {
+        "title": "1. Museo Carlo Bilotti all'Aranciera (100% Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Carlo+Bilotti+Villa+Borghese+Roma",
+        "story": "Nell'antica Aranciera dei Principi Borghese (dove nel '700 si tenevano le feste più mondane di Roma) c'è la collezione donata dal mecenate Carlo Bilotti alla città.",
+        "highlights": [
+          "<strong>18 opere di Giorgio de Chirico:</strong> Tra cui i celebri <em>Cavalli in riva al mare</em>, <em>Ettore e Andromaca</em> e la grande scultura <em>Archeologi misteriosi</em> nel cortile! Ci sono anche ritratti firmati da <strong>Andy Warhol</strong>, Gino Severini e Giacomo Manzù."
+        ]
+      },
+      {
+        "title": "2. Giardino del Lago e Tempio di Esculapio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Esculapio+Villa+Borghese+Roma",
+        "story": "A 2 minuti a piedi dall'Aranciera scendi nel Giardino del Lago: nel 1786 l'architetto Antonio Asprucci creò questo laghetto romantico con al centro un tempio ionico su un isolotto raggiungibile con le barchette a remi.",
+        "highlights": []
+      },
+      {
+        "title": "3. Museo Pietro Canonica alla \"Fortezzuola\" (100% Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Pietro+Canonica+Villa+Borghese+Roma",
+        "story": "A Piazza di Siena c'è un piccolo castello merlato (la <em>Fortezzuola</em>, dove nel '600 i Borghese allevavano struzzi, pavoni e leoni!). Nel 1926 il Comune lo concesse come casa-studio a vita al grande scultore Pietro Canonica.",
+        "highlights": [
+          "<strong>L'appartamento privato al primo piano:</strong> Rimasto intatto con i mobili antichi piemontesi, i velluti rossi e lo spettacolare atelier pieno di statue di zar russi, re d'Inghilterra e il celebre mulo degli Alpini \"Scudela\"!"
+        ]
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Da martedì a domenica tra le 10:00 e le 16:00 (quando entrambi i musei gratuiti sono aperti)."
+  },
+  {
+    "id": "tour-25",
+    "slug": "flaminio-piccola-londra-auditorium-maxxi",
+    "collection": "moderna",
+    "zone": "Flaminio",
+    "transit": "Tram 2 Flaminio · Metro A Flaminio",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Piccola Londra, l'Armadillo di Renzo Piano e il ponte futurista",
+    "subtitle": "Quartiere Flaminio: Piccola Londra, Auditorium Parco della Musica, MAXXI (Piazza) e Ponte della Musica",
+    "intro": "Un salto nella Roma più internazionale e contemporanea: partiamo da un vicolo segreto identico a Notting Hill per esplorare i capolavori di Renzo Piano, Pier Luigi Nervi e Zaha Hadid.",
+    "stops": [
+      {
+        "title": "1. La \"Piccola Londra\" (Via Bernardo Celentano)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Bernardo+Celentano+Roma",
+        "story": "All'altezza di Via Flaminia 287 c'è un cancello in ferro battuto (aperto ai pedoni durante il giorno) che dà accesso a una stradina privata lastricata in selci. Nel 1909 il sindaco anglo-italiano Ernesto Nathan volle creare un angolo identico a Londra: villini color pastello di massimo due piani, scalette d'ingresso in pietra e portoncini in legno!",
+        "highlights": []
+      },
+      {
+        "title": "2. Auditorium Parco della Musica e Palazzetto dello Sport",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Auditorium+Parco+della+Musica+Roma",
+        "story": "Passeggia liberamente nella cavea dell'Auditorium progettato da Renzo Piano: durante gli scavi nel 1995 emersero i resti di una grande villa agricola romana del VI secolo a.C., che Piano ha inglobato tra le tre grandi sale rivestite in piombo (gli \"scarabei\" o \"liuti\") con un piccolo museo archeologico gratuito visitabile!",
+        "highlights": []
+      },
+      {
+        "title": "3. La Piazza del MAXXI (Zaha Hadid) e il Ponte della Musica",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=MAXXI+Via+Guido+Reni+Roma",
+        "story": "Attraversa gratuitamente la grande piazza-corte esterna del MAXXI per ammirare i volumi curvi sospesi nel vuoto progettati dall'archistar Zaha Hadid, e concludi sul candido Ponte della Musica sul Tevere.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Mercato Borghetto Flaminio:</strong> Se ci vai la domenica mattina, in Piazza della Marina trovi anche lo storico mercatino vintage."
+  },
+  {
+    "id": "tour-26",
+    "slug": "piccolo-aventino-san-saba-santa-balbina",
+    "collection": "segreta",
+    "zone": "San Saba & Aventino",
+    "transit": "Metro B Piramide o Circo Massimo",
+    "budget": "Gratis",
+    "duration": "1.5 - 2 ore",
+    "featured": false,
+    "title": "Il Piccolo Aventino: la chiesa dei monaci orientali e i pompiere antichi",
+    "subtitle": "Basilica di San Saba, Quartiere popolare di San Saba e Santa Balbina",
+    "intro": "Tra le Terme di Caracalla e la Piramide c'è un colle minuscolo (il \"Piccolo Aventino\") ignorato dal 99% dei turisti, con una chiesa medievale col portico e un rione silenzioso dove sembra di stare in un borgo toscano.",
+    "stops": [
+      {
+        "title": "1. Basilica di San Saba e la \"Quarta Nave\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Saba+Roma",
+        "story": "Fondata nel VII secolo dai monaci fuggiti dalla Palestina. Attraversa il giardino col protiro medievale ed entra: troverai 24 colonne antiche tutte spaiate e un pavimento cosmatesco intatto del 1205.",
+        "highlights": [
+          "<strong>La misteriosa \"quarta navata\" a sinistra:</strong> La chiesa non ha 3 navate simmetriche, ma una quarta navata aggiunta a sinistra con affreschi duecenteschi che raccontano la leggenda di San Nicola che getta tre sacchetti d'oro dalla finestra a tre ragazze povere per salvarle dalla prostituzione (da cui nasce la leggenda di Babbo Natale!).",
+          "<strong>Il sarcofago degli sposi nel portico esterno.</strong>"
+        ]
+      },
+      {
+        "title": "2. Piazza Gian Lorenzo Bernini e i villini di San Saba",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Gian+Lorenzo+Bernini+Roma",
+        "story": "Passeggia tra Via di San Saba e Piazza Bernini: è il primo quartiere popolare progettato dall'architetto Quadrio Pirani tra il 1907 e il 1914 con case in mattoncini rossi, giardini pensili e scale esterne.",
+        "highlights": []
+      },
+      {
+        "title": "3. Basilica di Santa Balbina (L'aula senatoriale del IV secolo)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Balbina+all'Aventino+Roma",
+        "story": "Affacciata dall'alto sulle Terme di Caracalla, questa antichissima chiesa era in origine il salone di ricevimento di una ricchissima domus romana del IV secolo d.C.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Pausa caffè:</strong> Siediti ai tavolini all'aperto sotto gli alberi di Piazza Gian Lorenzo Bernini: silenzio assoluto nel cuore di Roma."
+  },
+  {
+    "id": "tour-27",
+    "slug": "parco-della-caffarella-ninfeo-di-egeria",
+    "collection": "ville-natura",
+    "zone": "Appio Latino & Caffarella",
+    "transit": "Metro A Colli Albani o Furio Camillo",
+    "budget": "Gratis",
+    "duration": "2 - 2.5 ore",
+    "featured": false,
+    "title": "La valle delle pecore dentro Roma: il Ninfeo di Egeria e il tempio-chiesa",
+    "subtitle": "Parco della Caffarella: Casale della Vaccareccia, Ninfeo di Egeria e Sant'Urbano alla Caffarella",
+    "intro": "A pochi minuti da San Giovanni e dalla Metro A Colli Albani puoi ritrovarti in una valle agricola rimasta identica all'Ottocento, dove pascolano le pecore accanto a templi e ninfei del II secolo d.C.!",
+    "stops": [
+      {
+        "title": "1. Ingresso da Largo Pietro Tacchi Venturi e Casale della Vaccareccia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casale+della+Vaccareccia+Parco+della+Caffarella+Roma",
+        "story": "Entra a piedi nella Valle della Caffarella (l'antico <em>Pago Triopio</em>, la tenuta agricola del miliardario greco Erode Attico nel 150 d.C.). Passerai davanti al Casale della Vaccareccia con una torre medievale in tufo del '200 dove ancora oggi si produce ricotta e formaggio pecorino!",
+        "highlights": []
+      },
+      {
+        "title": "2. Il Ninfeo di Egeria",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ninfeo+di+Egeria+Parco+della+Caffarella+Roma",
+        "story": "Proseguendo sul sentiero pianeggiante lungo il fiumiciattolo Almone, arrivi a una grande grotta artificiale in mattoni del II secolo d.C. dove sgorga una sorgente d'acqua acidula e dove è ancora adagiata la statua acefala del dio fluviale Almone!",
+        "highlights": []
+      },
+      {
+        "title": "3. Il Colombellaio Costantiniano e Sant'Urbano",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colombario+Costantiniano+Caffarella+Roma",
+        "story": "Ammira il tempio in mattoni rossi e marmi bianchi di Cerere e Faustina (trasformato nel Medioevo nella chiesa di Sant'Urbano) e il pittoresco edificio romano in laterizio bicromo sul ruscello.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Scarpe comode:</strong> I sentieri della Caffarella sono sterrati e pianeggianti; evita solo i giorni immediatamente successivi a forti piogge."
+  },
+  {
+    "id": "tour-28",
+    "slug": "via-piccolomini-gianicolo-nord-passetto-di-borgo",
+    "collection": "segreta",
+    "zone": "Gianicolo & Borgo",
+    "transit": "Metro A Ottaviano · Bus 982 / 870",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La prospettiva infinita del Vaticano, il Borgo Pio e il Passetto dei Papi",
+    "subtitle": "Via Piccolomini, Gianicolo Nord (Monumento ad Anita Garibaldi) e Borgo Pio / Passetto di Borgo",
+    "intro": "Iniziamo con il fenomeno ottico più assurdo di Roma (dove la cupola di San Pietro si ingrandisce se ti allontani!) e poi scendiamo nei vicoli medievali dove i Papi scappavano durante gli assedi.",
+    "stops": [
+      {
+        "title": "1. L'illusione ottica di Via Niccolò Piccolomini",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Niccolo+Piccolomini+Roma",
+        "story": "Raggiungi la cima di Via Piccolomini (dietro il Gianicolo). Guardando in fondo alla strada vedrai la Cupola di San Pietro gigantesca, che riempie tutto il cielo tra i palazzi. Ora *<em>avanza lentamente verso il belvedere</em><em>: più ti avvicini alla cupola, più la cupola diventa piccola! Più indietreggi, più diventa enorme! (È un effetto ottico cerebrale chiamato </em>Effetto Ponzo*, creato dalla cornice dei palazzi laterali).",
+        "highlights": []
+      },
+      {
+        "title": "2. Passeggiata del Gianicolo, Faro Manfredi e Anita Garibaldi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Faro+del+Gianicolo+Roma",
+        "story": "Passa per la parte nord del Gianicolo: vedrai il monumento equestre di Anita Garibaldi con la pistola in pugno e il neonato in braccio (nella cripta sotto il cavallo riposano le sue spoglie) e un vero <strong>Faro marittimo</strong> bianco a 30 km dal mare (regalato nel 1911 dagli italiani emigrati in Argentina!).",
+        "highlights": []
+      },
+      {
+        "title": "3. Il Passetto di Borgo e Borgo Pio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Passetto+di+Borgo+Roma",
+        "story": "Scendi poi a piedi verso Borgo Pio. Costeggia il <strong>Passetto di Borgo</strong>: il corridoio fortificato lungo 800 metri sopra le mura che collega i Palazzi Vaticani a Castel Sant'Angelo, usato da Papa Clemente VII nel 1527 per fuggire in camicia da notte mentre i Lanzichenecchi massacravano la Guardia Svizzera!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Esperimento imperdibile:</strong> Percorri Via Piccolomini lentamente a piedi dal principio verso il belvedere guardando la cupola: l'illusione ottica ti lascerà a bocca aperta!"
+  },
+  {
+    "id": "tour-29",
+    "slug": "museo-napoleonico-via-dei-coronari-ponte-sant-angelo",
+    "collection": "segreta",
+    "zone": "Ponte & Navona",
+    "transit": "Bus Ponte Umberto I · Lungotevere",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Due Musei Gratuiti in Piazza Navona: Napoleone e i Papi del '500",
+    "subtitle": "Museo Napoleonico (Gratis), Ponte Sant'Angelo (Bernini), Via dei Coronari e Santa Maria dell'Anima",
+    "intro": "Sapevi che i discendenti di Napoleone Bonaparte vissero e morirono a Roma lasciando al Comune un palazzo pieno di cimeli imperiali visitabile gratis? Da lì esploriamo la strada degli antiquari e i ponti degli angeli.",
+    "stops": [
+      {
+        "title": "1. Museo Napoleonico a Palazzo Primoli (100% Gratis!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Napoleonico+Piazza+di+Ponte+Umberto+I+Roma",
+        "story": "Napoleone non mise mai piede a Roma (anche se dichiarò Roma \"Seconda Città dell'Impero\" e diede a suo figlio il titolo di \"Re di Roma\"), ma dopo la sua caduta a Waterloo il Papa fu l'unico sovrano europeo ad accogliere sua madre Letizia, i suoi fratelli e i nipoti! Il pronipote Giuseppe Primoli donò tutto al Comune.",
+        "highlights": [
+          "La tabacchiera personale di Napoleone, il calco del seno di Paolina Borghese, i mantelli dell'incoronazione e le sale storiche con i soffitti dipinti del '700!"
+        ]
+      },
+      {
+        "title": "2. Via dei Coronari e Santa Maria dell'Anima",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+dei+Coronari+Roma",
+        "story": "Percorri tutta Via dei Coronari (dove nel Medioevo si vendevano le corone del rosario ai pellegrini diretti a San Pietro), guarda l'Immagine di Ponte disegnata da Antonio da Sangallo sul cantone del vicolo ed entra nella chiesa tedesca di <strong>Santa Maria dell'Anima</strong> (dove è sepolto l'ultimo Papa non italiano prima di Wojtyla: l'olandese Adriano VI, morto nel 1523!).",
+        "highlights": []
+      },
+      {
+        "title": "3. I 10 Angeli di Ponte Sant'Angelo (L'ultimo Bernini)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Sant'Angelo+Roma",
+        "story": "Attraversa il ponte romano dell'imperatore Adriano (134 d.C.) trasformato da un Bernini settantenne in una \"Via Crucis sospesa sull'acqua\" con 10 statue di angeli che portano gli strumenti della Passione (la colonna, i chiodi, la spugna, i dadi, il sudario).",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Gelato storico:</strong> All'inizio di Via dei Coronari c'è la scalinata scenografica di Monte Giordano con la famosa Gelateria del Teatro."
+  },
+  {
+    "id": "tour-30",
+    "slug": "san-paolo-fuori-le-mura-abbazia-tre-fontane",
+    "collection": "segreta",
+    "zone": "Ostiense & EUR Nord",
+    "transit": "Metro B Basilica San Paolo · Laurentina",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Basilica dei 266 Papi, l'Aniene che rimbalza e l'Abbazia del Cioccolato",
+    "subtitle": "San Paolo fuori le Mura (Chiostro) e Abbazia delle Tre Fontane",
+    "intro": "A sud di Ostiense ci sono due luoghi monumentali e mistici a ingresso gratuito: la seconda basilica più grande di Roma (con la famosa profezia dei ritratti dei Papi) e una valle silenziosa di eucalipti dove i monaci trappisti producono birra e cioccolato.",
+    "stops": [
+      {
+        "title": "1. Basilica di San Paolo fuori le Mura",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+Papale+San+Paolo+fuori+le+Mura+Roma",
+        "story": "Attraversa il quadriportico con le 150 colonne bianche ed entra: l'effetto delle 80 colonne monolitiche che si riflettono nel pavimento di marmo a specchio è vertiginoso.",
+        "highlights": [
+          "<strong>I medaglioni di tutti i Papi della storia:</strong> Lungo il cornicione superiore corrono i ritratti a mosaico di tutti i 266 Papi da San Pietro fino a Papa Francesco (che è illuminato da un faretto!). Una leggenda popolare romana dice che quando non ci saranno più spazi vuoti per nuovi ritratti, finirà il mondo!",
+          "<strong>L'acqua scolpita nel marmo delle acquasantiere:</strong> Appena entri guarda il basamento delle acquasantiere: c'è un bambino scolpito che tocca l'acqua, e sul marmo della base è scolpito il riflesso tremante della sua mano sotto il pelo dell'acqua!"
+        ]
+      },
+      {
+        "title": "2. L'Abbazia delle Tre Fontane (Il luogo del martirio di Paolo)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Abbazia+delle+Tre+Fontane+Roma",
+        "story": "A poca distanza da San Paolo (raggiungibile anche con Metro B Laurentina), immersa in un bosco di eucalipti piantati nell'800 per sconfiggere la malaria, c'è un'abbazia medievale con tre chiese separate (ingresso gratuito).",
+        "highlights": [
+          "<strong>Le 3 edicole delle fontane:</strong> Nella chiesa in fondo al viale (San Paolo alle Tre Fontane), oltre a due grandi mosaici romani antichi sul pavimento, ci sono i tre punti in cui secondo la leggenda la testa decapitata di San Paolo rimbalzò tre volte a terra facendo scaturire tre sorgenti d'acqua (una calda, una tiepida e una fredda!)."
+        ]
+      }
+    ],
+    "tip": "<strong>La Bottega dei Monaci:</strong> All'ingresso dell'Abbazia delle Tre Fontane c'è la piccola bottega dove i monaci trappisti vendono il loro famoso liquore all'eucalipto, il cioccolato artigianale e la birra trappista Tre Fontane!"
+  },
+  {
+    "id": "tour-31",
+    "slug": "ponte-milvio-foro-italico-stadio-dei-marmi",
+    "collection": "moderna",
+    "zone": "Roma Nord & Foro Italico",
+    "transit": "Tram 2 Piazza Mancini",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il ponte delle battaglie, lo Stadio dei Marmi e l'Obelisco monolitico",
+    "subtitle": "Ponte Milvio, Foro Italico e Stadio dei Marmi",
+    "intro": "A nord lungo il Tevere: il ponte romano del 109 a.C. dove nel 312 d.C. cambiò per sempre la storia dell'Occidente (la battaglia tra Costantino e Massenzio) e, proprio di fronte, l'incredibile complesso sportivo in marmo di Carrara e mosaici bianconeri del Foro Italico.",
+    "stops": [
+      {
+        "title": "1. Ponte Milvio e la Torretta del Valadier",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Milvio+Roma",
+        "story": "Era l'ingresso settentrionale di Roma per chi scendeva lungo la Via Flaminia e la Via Cassia. Le arcate centrali in travertino sono ancora quelle originali del 109 a.C.! Qui Costantino ebbe la visione della croce in cielo (<em>\"In hoc signo vinces\"</em>) e sconfisse Massenzio che annegò nel Tevere.",
+        "highlights": []
+      },
+      {
+        "title": "2. Il Piazzale dell'Impero e i Mosaici del Foro Italico",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Viale+del+Foro+Italico+Obelisco+Roma",
+        "story": "Attraversa il ponte e cammina dal monolite di marmo di Carrara alto 36 metri (il blocco di marmo più grande mai cavato dalle Alpi Apuane, trasportato sul mare e lungo il Tevere con 36 buoi nel 1932!) lungo il viale pavimentato con immensi mosaici in bianco e nero ispirati a quelli di Ostia Antica.",
+        "highlights": []
+      },
+      {
+        "title": "3. Lo Stadio dei Marmi (Pietro Del Debbio, 1932)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Stadio+dei+Marmi+Roma",
+        "story": "Uno stadio di atletica leggera completamente aperto e visitabile gratuitamente, incassato ai piedi del verde di Monte Mario e circondato da <strong>60 colossali statue di atleti alte 4 metri</strong>, ciascuna donata da una diversa provincia d'Italia!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Divertiti a cercare la tua provincia:</strong> Sotto il basamento di ognuna delle 60 statue intorno alla pista è inciso il nome della città italiana che l'ha donata (da Agrigento a Bolzano)!"
+  },
+  {
+    "id": "tour-32",
+    "slug": "pigneto-pasolini-acquedotto-mandrione-torpignattara",
+    "collection": "moderna",
+    "zone": "Pigneto & Torpignattara",
+    "transit": "Metro C Pigneto · Tram 5/14",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Roma di Pasolini e De Sica: l'Acquedotto del Mandrione, il Pigneto e i Murales",
+    "subtitle": "Isola pedonale del Pigneto, Villini della Cooperativa Termini, Via del Mandrione e Torpignattara",
+    "intro": "Subito oltre Porta Maggiore si apre il cuore del Neorealismo cinematografico italiano e della Roma pasoliniana: villini ferrovieri anni '20, gli archi dell'Acquedotto Felice in cui vivevano gli sfollati del dopoguerra e un mausoleo imperiale che ha dato il nome a un intero quartiere.",
+    "stops": [
+      {
+        "title": "1. Il Ponte-Pedonale, Via Fanfulla da Lodi e i Villini Ferrovieri",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Fanfulla+da+Lodi+Pigneto+Roma",
+        "story": "Supera il famoso ponticello di ferro sopra la trincea ferroviaria (dove Roberto Rossellini girò la scena simbolo di <em>Roma Città Aperta</em>) ed entra tra i villini liberty colorati costruiti negli anni '20 dalla Cooperativa dei Ferrovieri di Termini.",
+        "highlights": [
+          "<strong>Via Fanfulla da Lodi 5 (Il Bar Necci):</strong> Qui Pier Paolo Pasolini nel 1961 girò <em>Accattone</em> (e sulle facciate del quartiere troverai i grandi ritratti di street art dedicati a lui e ai suoi personaggi!)."
+        ]
+      },
+      {
+        "title": "2. Via del Mandrione (Gli archi abitati dell'Acquedotto)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+del+Mandrione+Roma",
+        "story": "Imbocca Via del Mandrione, una strada stretta che corre per chilometri schiacciata tra la ferrovia e le arcate dell'Acquedotto Felice (1585) e dell'Acquedotto Claudio. Dopo il bombardamento di San Lorenzo del 19 luglio 1943, centinaia di famiglie senza tetto murarono con i mattoni gli archi dell'acquedotto trasformandoli in minuscole casette (e ancora oggi sulle arcate vedi le tracce degli intonaci colorati e dei numeri civici!). Fellini ci girò <em>Le Notti di Cabiria</em> e <em>La Dolce Vita</em>.",
+        "highlights": []
+      },
+      {
+        "title": "3. Mausoleo di Sant'Elena (La \"Tor Pignattara\"!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mausoleo+di+Sant'Elena+Via+Casilina+Roma",
+        "story": "Sulla Via Casilina c'è l'area archeologica (ingresso gratuito nel parco esterno e nel museo!). Perché il quartiere si chiama \"Torpignattara\"? Guarda in alto la cupola crollata del colossale Mausoleo di Elena (madre di Costantino, 320 d.C.): per alleggerire il peso della volta, gli ingegneri romani murarono nel cemento centinaia di anfore vuote di terracotta (che i romani chiamavano <strong>\"pignatte\"</strong>!). Quando la cupola si spaccò, spuntarono fuori tutte le pignatte e il popolo la battezzò *Torre delle Pignatte -> Torpignattara*!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Mappa di Street Art:</strong> Tra Via Ciro da Urbino e Largo dei Savorgnan a Torpignattara ci sono alcuni dei murales giganti più belli di Roma (di Sten & Lex, Agostino Iacurci e Carlos Atoche)."
+  },
+  {
+    "id": "tour-33",
+    "slug": "palazzo-barberini-scale-santa-maria-maggiore-segreti",
+    "collection": "segreta",
+    "zone": "Esquilino & Barberini",
+    "transit": "Metro A Barberini o Termini",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La chiesa russa nascosta nel giardino, i mosaici del V secolo e i Cappuccini",
+    "subtitle": "Sant'Antonio Abate (Portico medievale), Santa Maria Maggiore (Segreti), Santa Pudenziana e Via Veneto",
+    "intro": "Anche intorno a una grande basilica famosa come Santa Maria Maggiore ci sono segreti che il 99% dei passanti non nota: una scala elicoidale senza colonna centrale disegnata da Bernini, un cannone trasformato in monumento e un'iconostasi russa a porte chiuse.",
+    "stops": [
+      {
+        "title": "1. La Scala del Bernini a Palazzo Barberini (Accesso libero!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+Barberini+Via+delle+Quattro+Fontane+Roma",
+        "story": "Entra gratuitamente nel giardino e nell'atrio di Palazzo Barberini (Via delle Quattro Fontane 13). Ai due lati del portico ci sono due scalinate monumentali a confronto: a sinistra lo <strong>Scalone Quadrato di Gian Lorenzo Bernini</strong>, e a destra la vertiginosa <strong>Scala Elicoidale ovale di Francesco Borromini</strong> con le colonne binate!",
+        "highlights": []
+      },
+      {
+        "title": "2. Fontana delle Api e la chiesa di Sant'Isidoro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+delle+Api+Piazza+Barberini+Roma",
+        "story": "All'angolo di Piazza Barberini con Via Veneto c'è una piccola fontana a forma di conchiglia aperta con tre api scolpite da Bernini nel 1644 per abbeverare i cavalli. All'inizio i romani si infuriarono perché Bernini ci aveva inciso sopra \"fatta nel XXII anno di pontificato di Urbano VIII\", mentre il Papa era ancora nel XXI anno (e infatti Urbano VIII morì pochi giorni prima di compiere il XXII anno!).",
+        "highlights": []
+      },
+      {
+        "title": "3. I 3 segreti gratuiti di Santa Maria Maggiore",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+Papale+di+Santa+Maria+Maggiore+Roma",
+        "story": "Rientrando verso l'Esquilino fermati a Santa Maria Maggiore per cercare tre dettagli nascosti.",
+        "highlights": [
+          "<strong>La lastra semplice di Bernini:</strong> Il grande Gian Lorenzo Bernini non ha un monumento fastoso, ma una semplicissima lastra sul gradino a destra dell'altare maggiore con scritto: <em>\"La nobile famiglia Bernini qui aspetta la Resurrezione\"</em>!",
+          "<strong>Il primo oro delle Americhe sul soffitto:</strong> Il soffitto a cassettoni dorato di Giuliano da Sangallo fu rivestito con il primo carico d'oro portato da Cristoforo Colombo dalle Americhe e regalato a Papa Alessandro VI Borgia da Ferdinando e Isabella di Spagna!",
+          "<strong>Il Cannone fuori dall'abside:</strong> Dietro la basilica c'è una colonna posta in verticale che in realtà è la canna di un vero cannone da guerra cinquecentesco!"
+        ]
+      }
+    ],
+    "tip": "<strong>Curiosità a fianco della piazza:</strong> Guarda il portale romanico in marmo bianco della chiesa russa di <em>Sant'Antonio Abate</em>: un tempo il 17 gennaio tutta Roma portava qui gli animali domestici, i cavalli e i maiali per farli benedire!"
+  },
+  {
+    "id": "tour-34",
+    "slug": "mausoleo-di-augusto-palazzo-borghese-meridiana",
+    "collection": "segreta",
+    "zone": "Campo Marzio",
+    "transit": "Metro A Spagna o Flaminio",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il Quarto Colle della Repubblica, il Mausoleo di Augusto e l'Ara Pacis",
+    "subtitle": "Piazza Augusto Imperatore, San Rocco, Via di Ripetta, Palazzo Borghese (Il Cembalo) e San Lorenzo in Lucina",
+    "intro": "Nel Campo Marzio settentrionale l'imperatore Augusto costruì il suo gigantesco pantheon dinastico con un orologio solare grande quanto tre campi da calcio il cui ago era l'obelisco di Montecitorio!",
+    "stops": [
+      {
+        "title": "1. Piazza Augusto Imperatore (Nuova piazza ribassata)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Augusto+Imperatore+Roma",
+        "story": "Scendi nella nuova piazza pedonale appena inaugurata alla quota antica del I secolo a.C. intorno al <strong>Mausoleo di Augusto</strong> (la tomba circolare più grande del mondo antico, che nel Medioevo divenne una fortezza dei Colonna, nel '700 un'arena per le giostre con i tori e nel '900 una sala concerti!).",
+        "highlights": [
+          "<strong>Il testo integrale delle Res Gestae sul muro dell'Ara Pacis:</strong> Sul muro esterno in travertino lungo Via di Ripetta è inciso in bronzo l'intero testamento politico dell'imperatore Augusto!"
+        ]
+      },
+      {
+        "title": "2. Il Cortile di Palazzo Borghese (\"Il Cembalo\")",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Largo+della+Fontanella+di+Borghese+Roma",
+        "story": "Chiamato dai romani \"una delle 4 meraviglie di Roma\" per la sua pianta a forma di clavicembalo. Affacciati nel cortile a doppie colonne di granito: in fondo c'è il <strong>Bagno di Venere</strong>, un ninfeo barocco pieno di statue antiche visibile gratuitamente!",
+        "highlights": []
+      },
+      {
+        "title": "3. San Lorenzo in Lucina e la Meridiana di Augusto",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+San+Lorenzo+in+Lucina+Roma",
+        "story": "In Piazza di San Lorenzo in Lucina entra nella basilica per vedere il busto del medico Gabriele Fonseca scolpito da Bernini (che si sporge dal muro stringendosi il petto!). Poi vai in <strong>Piazza di Montecitorio</strong>: l'obelisco egizio davanti alla Camera dei Deputati fu portato da Augusto nel 10 a.C. per fare da lancetta solare all'<em>Horologium Augusti</em> (e il giorno del compleanno di Augusto, il 23 settembre, l'ombra della punta dell'obelisco cadeva dritta sull'altare dell'Ara Pacis!).",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Dettaglio nascosto:</strong> In Via della Lupa / Piazza del Parlamento, nei sotterranei di una rimessa al civico 47 di Via di Campo Marzio, giace ancora sotto terra la linea di bronzo con le lettere greche dello zodiaco di Augusto!"
+  },
+  {
+    "id": "tour-35",
+    "slug": "galleria-sciarra-santa-maria-in-via-sant-agostino",
+    "collection": "segreta",
+    "zone": "Trevi & Campo Marzio",
+    "transit": "Metro A Barberini · Bus Via del Corso",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il cortile delle 500 statue antiche, la Galleria Sciarra e l'Acqua Vergine",
+    "subtitle": "Galleria Sciarra, Salone dell'Acqua Vergine (Città dell'Acqua) e Palazzo Altemps / Sant'Apollinare",
+    "intro": "A 50 metri dalla folla di Fontana di Trevi esiste un cortile Liberty completamente affrescato dove non entra quasi nessuno, perché sembra l'androne privato di un ufficio!",
+    "stops": [
+      {
+        "title": "1. La Galleria Sciarra (Il salotto Liberty segreto)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Sciarra+Via+Marco+Minghetti+Roma",
+        "story": "Entra dal passaggio pedonale di Via Marco Minghetti (aperta gratuitamente negli orari d'ufficio). Costruita nel 1885 per il principe Maffeo Barberini Colonna di Sciarra con tetto in ferro e vetro in stile <em>Art Nouveau</em>.",
+        "highlights": [
+          "<strong>La glorificazione della Donna:</strong> Tutte le pareti interne sono state dipinte da Giuseppe Cellini nel 1888 con un inno alle figure femminili borghesi di fine Ottocento (<em>Pudica, Sobria, Forte, Umile, Prudente, Paziente, Giusta</em>) e scene di vita quotidiana (il fidanzamento, la musica, il pranzo, il giardinaggio)."
+        ]
+      },
+      {
+        "title": "2. Chiesa di Santa Maria in Via (Il pozzo miracoloso)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+in+Via+Roma",
+        "story": "A due passi da Largo Chigi. Entra nella prima cappella a destra: c'è un rubinetto che pesca ancora da un pozzo antico che nel 1256 straripò miracolosamente facendo galleggiare una tegola dipinta con il volto della Madonna!",
+        "highlights": []
+      },
+      {
+        "title": "3. Chiesa di Sant'Agostino (Raffaello e Guercino) e la Scrofa",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+della+Scrofa+Roma",
+        "story": "Dentro la Basilica di Sant'Agostino (oltre alla celebre Madonna dei Pellegrini di Caravaggio) guarda sul terzo pilastro centrale di sinistra il potente affresco del <strong>Profeta Isaia dipinto da Raffaello</strong>. Uscendo su Via della Scrofa, cerca incastrata nel muro all'angolo con Via dei Portoghesi la piccola fontanella cinquecentesca con la scrofa di marmo da cui prende nome tutta la via!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Dal lunedì al venerdì (9:00 - 19:00) per trovare i cancelli della Galleria Sciarra aperti."
+  },
+  {
+    "id": "tour-36",
+    "slug": "valle-giulia-valle-dei-platani-villa-borghese",
+    "collection": "ville-natura",
+    "zone": "Valle Giulia & Parioli",
+    "transit": "Tram 3 / 19 Belle Arti",
+    "budget": "Gratis",
+    "duration": "2.5 ore",
+    "featured": false,
+    "title": "La Villa dei Borghese all'inglese, la Casina di Raffaello e l'Arco Oscuro",
+    "subtitle": "Villa Giulia (Piazzale e Ninfeo esterno), Arco Oscuro, Giardino Segreto e Galleria Nazionale",
+    "intro": "Nella Valle Giulia, tra i Parioli e Villa Borghese, i Papi del '500 creavano le loro ville di delizie estive alimentate dall'Acqua Vergine.",
+    "stops": [
+      {
+        "title": "1. La Fontana di Papa Giulio III e l'Arco Oscuro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+Giulia+Piazzale+di+Villa+Giulia+Roma",
+        "story": "All'angolo tra Via Flaminia e Viale delle Belle Arti guarda la fontana pubblica che Papa Giulio III fece costruire per dissetare i viandanti e poi sali a Piazzale di Villa Giulia, davanti alla villa progettata da Vignola, Vasari e Michelangelo.",
+        "highlights": []
+      },
+      {
+        "title": "2. La Scalinata di Bruno Zevi e i Leoni della Galleria Nazionale",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Nazionale+d'Arte+Moderna+e+Contemporanea+Roma",
+        "story": "Attraversa Viale delle Belle Arti tra le Accademie Straniere (Britannica, Giapponese, Belgica) fino alla monumentale scalinata della Galleria Nazionale progettata da Cesare Bazzani per l'Esposizione Internazionale del 1911.",
+        "highlights": []
+      },
+      {
+        "title": "3. La Valle dei Platani e la Meridiana dell'Uccelliera",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Valle+dei+Platani+Villa+Borghese+Roma",
+        "story": "Entra nella parte più selvaggia e antica di Villa Borghese: la <em>Valle dei Platani</em>, dove gli undici platani giganti furono piantati personalmente nel <strong>1608</strong> dal Cardinale Scipione Borghese (hanno più di 400 anni!), e sali fino ai Giardini Segreti e al Padiglione dell'Uccelliera con le gabbie di rame barocche.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Prima domenica del mese:</strong> Se fai questo giro la prima domenica del mese, l'ingresso al Museo Nazionale Etrusco di Villa Giulia (con il celebre <em>Sarcofago degli Sposi</em> e il <em>Ninfeo dell'Ammannati</em>) è completamente gratuito!"
+  },
+  {
+    "id": "tour-37",
+    "slug": "monte-mario-belvedere-zodiaco-primo-meridiano",
+    "collection": "ville-natura",
+    "zone": "Monte Mario",
+    "transit": "Bus 913 / 990 · Stazione Balduina FL3",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "Il tetto più alto di Roma, il Primo Meridiano d'Italia e Villa Mellini",
+    "subtitle": "Monte Mario: Belvedere dello Zodiaco, Parco di Monte Mario e Chiesa della Madonna del Rosario",
+    "intro": "Saliamo sul punto naturale più alto di Roma (139 metri sul livello del mare): il <em>Mons Malus</em> medievale dove i pellegrini del Nord Europa vedevano per la prima volta la città eterna.",
+    "stops": [
+      {
+        "title": "1. Il Belvedere dello Zodiaco e la Torre del Primo Meridiano",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Viale+del+Parco+Mellino+Monte+Mario+Roma",
+        "story": "Dal piazzale panoramico in cima a Viale del Parco Mellini hai sotto i piedi una vista a 180 gradi che spazia dai Castelli Romani fino al Soratte. Alle tue spalle c'è Villa Mellini (1470), sede dell'Osservatorio Astronomico.",
+        "highlights": [
+          "<strong>Il Meridiano di Roma:</strong> Prima che a livello mondiale fosse adottato il meridiano di Greenwich, tutte le carte geografiche italiane e la marina italiana calcolavano la longitudine 0° esattamente dalla torre di Villa Mellini qui sopra!"
+        ]
+      },
+      {
+        "title": "2. Chiesa di Santa Maria del Rosario a Monte Mario",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+del+Rosario+Via+Trionfale+Roma",
+        "story": "Scendendo lungo la panoramica Via Trionfale fermati sul piazzale a doppia rampa di questa chiesa seicentesca (dove soggiornò anche il compositore Franz Liszt): è uno dei balconi più silenziosi e suggestivi sulla Cupola di San Pietro.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Orario consigliato:</strong> Nelle giornate limpide di tramontana vedi nitidamente sia il mare a ovest sia le cime innevate dell'Appennino a est!"
+  },
+  {
+    "id": "tour-38",
+    "slug": "chiesa-del-gesu-largo-argentina-palazzo-spada",
+    "collection": "segreta",
+    "zone": "Pigna & Regola",
+    "transit": "Tram 8 Arenula · Bus Piazza Venezia",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Galleria prospettica del Borromini, Palazzo Spada e i Capolavori del Gesù",
+    "subtitle": "Palazzo Spada (Cortile), Chiesa del Gesù e Largo di Torre Argentina",
+    "intro": "Tra Largo Argentina e Piazza Capo di Ferro esploreremo il luogo esatto in cui fu pugnalato Giulio Cesare, il soffitto tridimensionale più spettacolare del Barocco e la celebre colonna-cannocchiale di Borromini.",
+    "stops": [
+      {
+        "title": "1. La Chiesa del Gesù (L'affresco che \"cade\" dal soffitto!)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+del+Gesu+Piazza+del+Gesu+Roma",
+        "story": "È la chiesa madre dei Gesuiti nel mondo. Alza lo sguardo sul soffitto della navata dipinto dal Baciccio nel 1679: le figure dipinte dei dannati escono fuori dalla cornice dorata proiettando vere ombre in stucco sul soffitto!",
+        "highlights": [
+          "<strong>La macchina teatrale delle 17:30:</strong> Nella cappella di Sant'Ignazio (transetto sinistro, progettata da Andrea Pozzo con il blocco di lapislazzuli più grande del mondo), tutti i giorni alle 17:30 con la musica barocca la grande tela sopra l'altare scende meccanicamente nel pavimento svelando la statua d'argento e oro del Santo!"
+        ]
+      },
+      {
+        "title": "2. Largo di Torre Argentina (Dove morì Giulio Cesare)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Largo+di+Torre+Argentina+Roma",
+        "story": "Affacciati sul lato orientale dell'Area Sacra (lato Via di San Nicola de' Cesarini, proprio dietro il Tempio rotondo B con le colonne): quel basamento quadrato in blocchi di tufo sotto il pino era la <strong>Curia di Pompeo</strong>, dove il 15 marzo del 44 a.C. Giulio Cesare fu accoltellato 23 volte da Bruto e Cassio!",
+        "highlights": []
+      },
+      {
+        "title": "3. Cortile di Palazzo Spada (Piazza Capo di Ferro)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+Spada+Piazza+Capo+di+Ferro+Roma",
+        "story": "Entra gratuitamente nell'atrio e nel cortile cinquecentesco di Palazzo Spada (sede del Consiglio di Stato) tempestato di stucchi e statue. Dalla vetrata a sinistra del cortile puoi già intravedere la celebre <strong>Prospettiva del Borromini</strong>: un corridoio che sembra lungo 37 metri con una statua a grandezza naturale in fondo, ma che in realtà è lungo solo <strong>8 metri</strong> e la statua è alta appena <strong>60 centimetri</strong>!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Perché \"Piazza del Gesù\" è sempre piena di vento?</strong> La leggenda romana dice che un giorno il Diavolo e il Vento passeggiavano insieme: il Diavolo disse al Vento <em>\"Aspettami qui fuori un attimo che entro in chiesa\"</em>, e non è mai più uscito!"
+  },
+  {
+    "id": "tour-39",
+    "slug": "villa-doria-pamphilj-casino-bel-respiro-porta-san-pancrazio",
+    "collection": "ville-natura",
+    "zone": "Monteverde & Gianicolo",
+    "transit": "Bus 44 / 75 / 870 Porta San Pancrazio",
+    "budget": "Gratis",
+    "duration": "2.5 ore",
+    "featured": false,
+    "title": "La Versailles di Roma e il Casino Algardi",
+    "subtitle": "Villa Doria Pamphilj: Casino del Bel Respiro, Fontana del Giglio, Arco dei Quattro Venti e Cappella",
+    "intro": "Con i suoi 184 ettari è il parco storico più grande di Roma (ingresso sempre gratuito). Nel 1644 Papa Innocenzo X Pamphilj fece costruire qui il suo palazzo di rappresentanza tempestato di bassorilievi antichi e giardini segreti all'italiana.",
+    "stops": [
+      {
+        "title": "1. Ingresso da Porta San Pancrazio e Arco dei Quattro Venti",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arco+dei+Quattro+Venti+Villa+Pamphilj+Roma",
+        "story": "Entra da Porta San Pancrazio (dove nel 1849 combatterono eroicamente Goffredo Mameli e i ragazzi della Repubblica Romana di Garibaldi e Mazzini) ed entra dall'Arco dei Quattro Venti.",
+        "highlights": []
+      },
+      {
+        "title": "2. Il Casino del Bel Respiro (Alessandro Algardi, 1644)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casino+del+Bel+Respiro+Villa+Pamphilj+Roma",
+        "story": "Oggi è la sede di rappresentanza della Presidenza del Consiglio dei Ministri, ma i suoi <strong>Giardini Segreti all'italiana</strong> con le siepi scolpite a forma di colomba con il ramoscello d'ulivo nel becco (lo stemma Pamphilj!) e le facciate esterne tappezzate di centinaia di statue e sarcofagi romani sono completamente aperti e visitabili gratuitamente!",
+        "highlights": []
+      },
+      {
+        "title": "3. Fontana di Venere, Fontana del Cupido e Valle dei Daini",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+del+Giglio+Villa+Pamphilj+Roma",
+        "story": "Scendi lungo le cascate d'acqua della Fontana del Giglio fino al grande lago con le tartarughe e il canale navigabile settecentesco.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Bonus a Porta San Pancrazio:</strong> Proprio dentro Porta San Pancrazio c'è il <strong>Museo della Repubblica Romana e della Memoria Garibaldina</strong>, un altro degli 8 musei del Comune di Roma ad <strong>ingresso 100% gratuito per tutti</strong>!"
+  },
+  {
+    "id": "tour-40",
+    "slug": "santi-quattro-coronati-basilica-san-clemente",
+    "collection": "segreta",
+    "zone": "Celio & Laterano",
+    "transit": "Metro B Colosseo · Metro A Manzoni",
+    "budget": "Gratis",
+    "duration": "2 ore",
+    "featured": false,
+    "title": "La Fortezza medievale dei Santi Quattro Coronati e San Clemente",
+    "subtitle": "Complesso dei Santi Quattro Coronati (Cortile e Affreschi) e Basilica di San Clemente",
+    "intro": "Tra il Colosseo e San Giovanni c'è un monastero fortificato che sembra un castello del '200 rimasto intatto con due cortili silenziosi, le monache di clausura e una basilica che è una torta millefoglie della storia di Roma.",
+    "stops": [
+      {
+        "title": "1. Il Monastero Fortificato dei Santi Quattro Coronati",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+dei+Santi+Quattro+Coronati+Roma",
+        "story": "Sali la stradina e passa sotto la torre medievale entrando nel primo e poi nel secondo cortile: erano tutti dentro la navata originale della chiesa, che fu dimezzata dopo che i Normanni di Roberto il Guiscardo le diedero fuoco nel 1084!",
+        "highlights": [
+          "<strong>L'Aula Gotica e l'Oratorio di San Silvestro:</strong> Suona alla ruota in legno delle monache agostiniane di clausura nel cortile (offerta libera di 1-2€): ti apriranno la porta dell'Oratorio di San Silvestro (1246), completamente dipinto come un fumetto medievale che racconta come l'imperatore Costantino guarì dalla lebbra e regalò l'Impero d'Occidente al Papa!"
+        ]
+      },
+      {
+        "title": "2. Basilica di San Clemente (Il mosaico dell'Albero della Vita)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Clemente+al+Laterano+Roma",
+        "story": "Scendi di 100 metri in Via di San Giovanni in Laterano ed entra gratuitamente nella basilica superiore di San Clemente (XII secolo): il coro marmoreo al centro della chiesa apparteneva alla basilica sotterranea del IV secolo e l'abside dorata mostra la Croce come un grande albero che fiorisce pieno di uccelli, cervi, pastori e dottori della Chiesa!",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Se un giorno vuoi concederti un biglietto a pagamento:</strong> I sotterranei di San Clemente (10€) ti portano 15 metri sotto terra dentro la basilica paleocristiana (dove c'è il primo fumetto in lingua volgare italiana: <em>\"Fili de le pute, traite!\"</em>) e ancora più giù dentro un tempio sotterraneo del dio Mitra con un fiume romano che scorre nel buio!"
+  },
+  {
+    "id": "tour-41",
+    "slug": "borgo-medievale-ostia-antica-castello-giulio-ii",
+    "collection": "moderna",
+    "zone": "Ostia Antica",
+    "transit": "Ferrovia Roma-Lido (da Piramide) fermata Ostia Antica",
+    "budget": "Gratis",
+    "duration": "2.5 - 3 ore",
+    "featured": false,
+    "title": "La gita fuori porta (ma dentro il Comune di Roma!): il Borgo Medievale di Ostia Antica",
+    "subtitle": "Borgo rinascimentale di Ostia Antica, Castello di Giulio II (esterno) e Cattedrale di Sant'Aurea",
+    "intro": "Per una gita diversa dal solito, in una bella giornata di sole prendi il trenino Roma-Lido da Porta San Paolo/Piramide (con un normale biglietto metro da 1,50€!) fino a <strong>Ostia Antica</strong>: oltre agli scavi romani, c'è un <strong>Borgo fortificato del '400 completamente gratuito e intatto</strong> dove il tempo si è fermato al Rinascimento!",
+    "stops": [
+      {
+        "title": "1. Il Borgo di Gregoriopoli e il Castello di Giulio II",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Borgo+di+Ostia+Antica+Piazza+della+Rocca+Roma",
+        "story": "Fondato nell'830 d.C. per difendere la foce del Tevere dai pirati saraceni e rifatto nel 1483 dal futuro Papa Giulio II Della Rovere su progetto di Baccio Pontelli. Fino alla terribile alluvione del 1557 il fiume Tevere scorreva proprio attaccato alle mura di questo castello (poi la piena spostò il letto del fiume di un chilometro lasciando il castello all'asciutto!).",
+        "highlights": []
+      },
+      {
+        "title": "2. I vicoli delle Case degli Operai delle Saline e Sant'Aurea",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Sant'Aurea+Ostia+Antica+Roma",
+        "story": "Entra dall'arco merlato del borgo: camminerai tra casette quattrocentesche a schiera piene di gelsomini e frammenti di marmo romano murati nelle porte, fino alla purissima Basilica rinascimentale di <strong>Sant'Aurea</strong> (dove fu sepolta Santa Monica, la madre di Sant'Agostino).",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Prima domenica del mese:</strong> Se fai questa uscita la prima domenica del mese, oltre al Borgo gratuito e all'interno del Castello di Giulio II (spesso visitabile gratis), entri <strong>gratuitamente anche nell'immenso Parco Archeologico di Ostia Antica</strong> (normalmente 18€), una vera Pompei alle porte di Roma!"
+  }
+]

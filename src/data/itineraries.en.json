@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "classic-1",
+    "slug": "colosseo-foro-romano-palatino",
+    "collection": "classici",
+    "zone": "Colosseum & Imperial Fora",
+    "transit": "Metro B Colosseo · Tram 3",
+    "budget": "State Ticket (Free 1st Sunday)",
+    "duration": "3 hours",
+    "featured": true,
+    "title": "The Heart of the Empire: Colosseum, Roman Forum and Palatine Hill",
+    "subtitle": "Flavian Amphitheatre, Arch of Constantine, Via Sacra, Temple of Julius Caesar and Palatine Terraces",
+    "intro": "Rome's iconic route, explored with an eye for the details most visitors overlook: the mysterious holes in the Colosseum's travertine stone, the exact spot where Julius Caesar was cremated, and the Farnese Gardens suspended above the emperors' palaces.",
+    "stops": [
+      {
+        "title": "1. The Colosseum and the Arch of Constantine",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colosseo+Roma",
+        "story": "Inaugurated by Emperor Titus in AD 80 over the drained artificial lake of Nero's Domus Aurea, the Flavian Amphitheatre could hold over 50,000 spectators, all of whom could exit in under 15 minutes through its 76 numbered entrances (<em>vomitoria</em>).",
+        "highlights": [
+          "<strong>The holes in the travertine:</strong> Those thousands of cavities across the façade are not cannonball scars. In the Middle Ages, Romans chiselled into the stone to extract the iron and lead clamps holding the blocks together.",
+          "<strong>Recycled art on the Arch of Constantine:</strong> Built hastily in AD 315, it reuses splendid reliefs stripped from earlier monuments of Trajan, Hadrian and Marcus Aurelius — with the emperors' faces recarved to resemble Constantine."
+        ]
+      },
+      {
+        "title": "2. The Roman Forum and the Temple of Julius Caesar",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Foro+Romano+Roma",
+        "story": "Walk along the Via Sacra, the ceremonial route of Roman military triumphs, flanked by the Basilica of Maxentius, the Arch of Titus and the House of the Vestals.",
+        "highlights": [
+          "<strong>The Altar of Julius Caesar:</strong> Beneath a modest modern canopy inside the Temple of the Deified Julius lies the mound of stones where Caesar's body was cremated in 44 BC. Fresh flowers are still left here every day.",
+          "<strong>The Curia Julia:</strong> This remarkably well-preserved brick building was the seat of the Roman Senate (its original bronze doors are now housed in St John Lateran)."
+        ]
+      },
+      {
+        "title": "3. The Palatine Hill and the Farnese Gardens",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colle+Palatino+Roma",
+        "story": "According to legend, this is the hill where Romulus founded Rome in 753 BC, and where Augustus and his successors built their imperial residences — giving us the modern word 'palace', from <em>Palatium</em>.",
+        "highlights": [
+          "<strong>The Terrace of the Farnese Gardens:</strong> One of the most spectacular panoramas over the Roman Forum, set within one of Europe's earliest Renaissance botanical gardens."
+        ]
+      }
+    ],
+    "tip": "<strong>Tickets and savings:</strong> Always book via the official website <em>ticketing.colosseo.it</em> (avoid touts; the 24-hour ticket covers the Colosseum, Forum and Palatine). On the <strong>first Sunday of each month</strong>, admission is free for everyone — arrive very early."
+  },
+  {
+    "id": "classic-2",
+    "slug": "pantheon-piazza-della-rotonda",
+    "collection": "classici",
+    "zone": "Pigna & Campus Martius",
+    "transit": "Bus Largo Argentina · Piazza Venezia",
+    "budget": "€5 (Free for Rome residents & 1st Sunday)",
+    "duration": "1.5 hours",
+    "featured": true,
+    "title": "The Perfect Dome: The Pantheon and the Rome of Agrippa",
+    "subtitle": "Piazza della Rotonda, the Open Oculus, the Tomb of Raphael and the Baths of Agrippa",
+    "intro": "Nearly 1,900 years old, it remains the largest unreinforced concrete dome ever built. It is a mathematical masterpiece in which a perfect sphere 43.3 metres in diameter fits precisely between the floor and the crown of the vault.",
+    "stops": [
+      {
+        "title": "1. The Portico of Agrippa and the Egyptian Columns",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pantheon+Piazza+della+Rotonda+Roma",
+        "story": "Rebuilt entirely under Emperor Hadrian around AD 125, the façade retains the original dedication to the general Marcus Vipsanius Agrippa as an act of imperial modesty.",
+        "highlights": [
+          "<strong>The 16 monolithic columns:</strong> Standing 12 metres tall and weighing 60 tonnes each, they were quarried in the Egyptian desert and shipped by sea up to the Tiber. Look closely at the three columns on the far left: they differ slightly because they were replaced in the 17th century by Popes Urban VIII and Alexander VII (look for the carved Barberini bees)."
+        ]
+      },
+      {
+        "title": "2. The Interior, the Oculus and Raphael's Tomb",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pantheon+Roma",
+        "story": "The sole source of natural light is the 9-metre circular opening at the summit of the dome (the <em>Oculus</em>). When it rains, water does pour in, yet the ancient marble floor is subtly convex and pierced by 22 discreet drainage holes that whisk it away immediately.",
+        "highlights": [
+          "<strong>The tomb of Raphael:</strong> Located on the left, beneath the statue of the Madonna del Sasso. The slab bears Pietro Bembo's celebrated Latin epitaph: <em>'Here lies Raphael: while he lived, Nature feared she might be outdone by him; now that he has died, she fears she too must die.'</em>",
+          "<strong>21 April at noon:</strong> On the anniversary of Rome's foundation, the beam of sunlight from the Oculus strikes the entrance doorway squarely just as the emperor would walk inside."
+        ]
+      },
+      {
+        "title": "3. Behind the Pantheon (Arco della Ciambella)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+dell'Arco+della+Ciambella+Roma",
+        "story": "Walk around the rear of the building to inspect the great brick relieving arches supporting the dome and, just steps away in Via dell'Arco della Ciambella, the curved remains of the ancient Baths of Agrippa — Rome's very first public baths."
+      }
+    ],
+    "tip": "<strong>Admission:</strong> Since 2023 entry costs €5 (free for residents of Roma Capitale, visitors under 18 and on the first Sunday of the month). The best time for the angled shaft of light from the oculus is between 11:00 and 13:00."
+  },
+  {
+    "id": "classic-3",
+    "slug": "fontana-di-trevi-piazza-di-spagna-trinita-dei-monti",
+    "collection": "classici",
+    "zone": "Trevi & Campus Martius",
+    "transit": "Metro A Barberini or Spagna",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": true,
+    "title": "The Waters of Rome: Trevi Fountain, the Ace of Cups and Piazza di Spagna",
+    "subtitle": "Trevi Fountain, Church of SS. Vincenzo e Anastasio, Via dei Condotti, Barcaccia and Trinità dei Monti",
+    "intro": "Two of the most celebrated squares on earth linked by an effortless walk, uncovering Baroque petty rivalries, a fountain for lovers and stories hidden in plain sight.",
+    "stops": [
+      {
+        "title": "1. Trevi Fountain: The Ace of Cups and the Lovers' Fountain",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+di+Trevi+Roma",
+        "story": "Completed in 1762 to designs by Nicola Salvi, this monumental showcase marks the terminus of the only Roman aqueduct to have functioned uninterruptedly from 19 BC to the present day: the <em>Acqua Vergine</em>.",
+        "highlights": [
+          "<strong>The Ace of Cups (spite towards a barber):</strong> Notice the large travertine urn on the right-hand ledge of the fountain. Salvi placed it there deliberately to block the view of a meddlesome barber who criticised the works daily from his shop.",
+          "<strong>The Lovers' Fountain (Fontanella degli Innamorati):</strong> Just on the right flank of the fountain sits a small basin with two crossed spouts: tradition holds that couples who drink from it together will remain faithful forever.",
+          "<strong>Papal hearts:</strong> Directly opposite the fountain, the church of Santi Vincenzo e Anastasio preserves the embalmed hearts (<em>precordi</em>) of no fewer than 22 popes in urns."
+        ]
+      },
+      {
+        "title": "2. Piazza di Spagna, the Barcaccia and Keats's House",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+Spagna+Roma",
+        "story": "At the centre of the square stands the Fontana della Barcaccia (1629), sculpted by Pietro Bernini with his son Gian Lorenzo. It takes the form of a half-sunken boat because the water pressure of the Acqua Vergine here was too low for tall jets — and it recalls a barge washed all the way to this spot by the great Tiber flood of 1598.",
+        "highlights": [
+          "<strong>The Spanish Steps (135 steps):</strong> Designed in 1725 by Francesco De Sanctis to link the Spanish Embassy below with the French church of Trinità dei Monti above.",
+          "<strong>Number 26 (to the right of the steps):</strong> The terracotta-pink townhouse where the English poet John Keats lived and died at the age of 25, now a museum dedicated to the Romantic poets."
+        ]
+      }
+    ],
+    "tip": "<strong>Beat the crowds:</strong> The Trevi Fountain is serene and nearly deserted only early in the morning (before 08:30) or late at night after 22:30. Remember that sitting on the Spanish Steps is prohibited."
+  },
+  {
+    "id": "classic-4",
+    "slug": "san-pietro-piazza-colonnato-castel-sant-angelo",
+    "collection": "classici",
+    "zone": "Vatican & Borgo",
+    "transit": "Metro A Ottaviano · Bus 40 / 64",
+    "budget": "Free (Basilica) / Ticket for Dome and Castle",
+    "duration": "2.5 - 3 hours",
+    "featured": true,
+    "title": "Bernini's Embrace: St Peter's Square, the Basilica and Castel Sant'Angelo",
+    "subtitle": "The Colonnade Optical Illusion, Michelangelo's Pietà, the Baldacchino and Hadrian's Mausoleum",
+    "intro": "A monumental walk along Via della Conciliazione uniting the heart of Christendom with Rome's most dramatic fortress-castle, while revealing Gian Lorenzo Bernini's architectural illusions.",
+    "stops": [
+      {
+        "title": "1. St Peter's Square and the Optical Illusion of the Colonnade",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+San+Pietro+Citta+del+Vaticano",
+        "story": "284 Doric columns arranged in four parallel rows to form two sweeping open arms: this is the urban masterpiece of Gian Lorenzo Bernini (1656–1667).",
+        "highlights": [
+          "<strong>The 'Centro del Colonnato' disc:</strong> Between the central obelisk and either of the two fountains, look at the paving for a small white marble disc inscribed <em>Centro del Colonnato</em>. Stand on it and look towards the colonnade: all four rows of columns align with mathematical precision to appear as a single row."
+        ]
+      },
+      {
+        "title": "2. St Peter's Basilica (Free admission)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Pietro+Vaticano",
+        "story": "Built over 120 years above the tomb of the Apostle Peter by Bramante, Raphael, Michelangelo, Maderno and Bernini.",
+        "highlights": [
+          "<strong>Michelangelo's Pietà:</strong> In the first chapel on the right, sculpted when he was just 24 and the only work Michelangelo ever signed (look closely at the sash across the Virgin's chest).",
+          "<strong>The bronze stars in the floor:</strong> Walking down the central nave, bronze markers set into the marble record the lengths of the world's other great cathedrals (Milan Cathedral, Notre-Dame, St Paul's) — all fitting comfortably inside St Peter's.",
+          "<strong>Bernini's Bronze Baldacchino:</strong> Rising nearly 29 metres (the height of a nine-storey building), cast using bronze partly stripped from the portico of the Pantheon."
+        ]
+      },
+      {
+        "title": "3. Castel Sant'Angelo (The Mausoleum of Emperor Hadrian)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Castel+Sant'Angelo+Roma",
+        "story": "Follow Via della Conciliazione down to the Tiber. Built in AD 139 as a cylindrical tomb for Emperor Hadrian, it later served as a fortress, a prison (where Giordano Bruno and Benvenuto Cellini were held) and a fortified papal refuge. Its name comes from a vision in AD 590 of the Archangel Michael sheathing his sword atop the castle to signal the end of the plague."
+      }
+    ],
+    "tip": "<strong>Practical advice:</strong> For St Peter's Basilica (free, though subject to airport-style security checks), aim to arrive by 08:30 to avoid long queues. Shoulders and knees must be covered. Castel Sant'Angelo offers free admission on the first Sunday of the month."
+  },
+  {
+    "id": "classic-5",
+    "slug": "piazza-navona-quattro-fiumi-stadio-domiziano",
+    "collection": "classici",
+    "zone": "Parione & Navona",
+    "transit": "Bus Corso Vittorio · Corso del Rinascimento",
+    "budget": "Free",
+    "duration": "1.5 hours",
+    "featured": false,
+    "title": "From Stadium to Drawing Room: Piazza Navona and the Baroque Rivalry",
+    "subtitle": "Fountain of the Four Rivers, Sant'Agnese in Agone, Fontana del Moro and the Stadium of Domitian",
+    "intro": "Why does Piazza Navona have its distinctive elongated shape with a curved northern end? Because its Baroque palazzi stand directly atop the tiered seating of Emperor Domitian's Stadium (AD 86), once used for Greek athletic contests.",
+    "stops": [
+      {
+        "title": "1. Fountain of the Four Rivers and the Bernini vs Borromini Myth",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+dei+Quattro+Fiumi+Piazza+Navona+Roma",
+        "story": "At the centre of the piazza in 1651, Bernini sculpted four colossal figures representing the great rivers of the four continents then known: the Danube (Europe), the Nile (Africa), the Ganges (Asia) and the Río de la Plata (the Americas).",
+        "highlights": [
+          "<strong>The myth of the 'collapsing' church:</strong> A famous Roman tall tale claims that the Río de la Plata raises his hand in fear that the façade of Sant'Agnese by Bernini's rival Borromini will collapse, while the Nile covers his eyes to avoid seeing it. In truth, it is an ingenious fabrication: Bernini completed the fountain in 1651, two years <em>before</em> Borromini began work on the church. The Nile's head is veiled simply because its source had not yet been discovered in the 17th century."
+        ]
+      },
+      {
+        "title": "2. Church of Sant'Agnese in Agone",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sant'Agnese+in+Agone+Piazza+Navona+Roma",
+        "story": "Step free of charge into Francesco Borromini's church, built on the exact spot of the stadium arches where the young St Agnes was martyred. In the 17th and 18th centuries, the piazza was deliberately flooded on summer weekends to create the 'Lake of Piazza Navona', through which Roman nobles paraded in carriages."
+      },
+      {
+        "title": "3. The Arch of the Stadium of Domitian (Piazza di Tor Sanguigna)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+Tor+Sanguigna+Roma",
+        "story": "Exit from the north end of the piazza into Piazza di Tor Sanguigna: directly below street level, visible for free from the viewing terrace, stand the original 1st-century AD travertine entrance arches of the Roman stadium."
+      }
+    ],
+    "tip": "<strong>Aerial view:</strong> At the southern end of the square stands Palazzo Braschi (Museo di Roma), whose upper-floor windows offer a commanding view across the entire piazza."
+  },
+  {
+    "id": "classic-6",
+    "slug": "terme-di-caracalla-ingegneria-imperiale",
+    "collection": "classici",
+    "zone": "Aventine & Caracalla",
+    "transit": "Metro B Circo Massimo · Bus 628",
+    "budget": "State Ticket (Free 1st Sunday)",
+    "duration": "1.5 - 2 hours",
+    "featured": false,
+    "title": "Colossus of Ancient Wellness: The Baths of Caracalla",
+    "subtitle": "Natatio, Frigidarium, Caldarium, Polychrome Mosaics and the Imperial Gardens",
+    "intro": "Inaugurated in AD 216, these were far more than mere baths: they formed a vast public wellness, sporting and cultural complex able to accommodate 1,600 visitors at a time across Olympic-scale pools, gymnasia, libraries and gardens.",
+    "stops": [
+      {
+        "title": "1. The Gymnasia and Great Floor Mosaics",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Caracalla+Roma",
+        "story": "Walk beneath brick walls nearly 40 metres high that later inspired Rome's Termini Station and New York's original Penn Station. The ancient floors still preserve expansive black-and-white and polychrome mosaic carpets with geometric and marine motifs.",
+        "highlights": [
+          "<strong>Roman underfloor heating:</strong> Inspect the vents in the walls and beneath the floors of the <em>Caldarium</em>: 50 underground furnaces burned tonnes of timber each day to heat the water and circulate hot air through hollow wall cavities.",
+          "<strong>The contemporary reflecting pool:</strong> In the outer gardens, a large shallow water basin has been installed to restore the monumental visual effect of water among the ruins."
+        ]
+      },
+      {
+        "title": "2. The Frigidarium and the Natatio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Caracalla+Viale+delle+Terme+di+Caracalla+Roma",
+        "story": "At the heart of the complex lie the monumental cold hall and the 50-metre open-air swimming pool (<em>Natatio</em>), once clad in colourful marbles and adorned with colossal sculptures — including the famous <em>Farnese Bull</em> and <em>Farnese Hercules</em>, now in Naples."
+      }
+    ],
+    "tip": "<strong>First Sunday of the month:</strong> The Baths of Caracalla are a state monument and therefore <strong>free on the first Sunday of every month</strong>. From here, a five-minute walk takes you on to the Parco degli Scipioni or the Basilica of San Saba."
+  },
+  {
+    "id": "classic-7",
+    "slug": "galleria-borghese-bernini-caravaggio",
+    "collection": "classici",
+    "zone": "Villa Borghese & Pinciano",
+    "transit": "Bus 910 / 52 / 53 · Tram 3/19",
+    "budget": "State Ticket (Advance booking mandatory)",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The 'Queen of Collections': Galleria Borghese",
+    "subtitle": "Apollo and Daphne, The Rape of Proserpina, Six Caravaggio Masterpieces and Canova's Paolina Borghese",
+    "intro": "Cardinal Scipione Borghese's 1613 villa houses the finest concentration of early Bernini sculptures and Caravaggio canvases anywhere in the world.",
+    "stops": [
+      {
+        "title": "1. Ground Floor: Gian Lorenzo Bernini's Miracles in Marble",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Borghese+Piazzale+Scipione+Borghese+Roma",
+        "story": "Scipione Borghese discovered Bernini when the sculptor was barely twenty and commissioned four marble groups that transformed the course of European art.",
+        "highlights": [
+          "<strong>The Rape of Proserpina:</strong> Look closely at Proserpina's thigh: Pluto's fingers appear to sink into Carrara marble as though it were yielding flesh.",
+          "<strong>Apollo and Daphne:</strong> Walk right around the sculpture to watch the nymph's transformation into a laurel tree unfold in mid-motion, with marble leaves carved as thin as tissue paper.",
+          "<strong>Antonio Canova's Paolina Bonaparte</strong> and the gallery containing <strong>six paintings by Caravaggio</strong>, including <em>Boy with a Basket of Fruit</em> and the haunting <em>David with the Head of Goliath</em> (a self-portrait of the artist)."
+        ]
+      },
+      {
+        "title": "2. First Floor: The Picture Gallery (Raphael, Titian, Correggio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Borghese+Roma",
+        "story": "Upstairs, seek out Raphael's <em>Baglioni Deposition</em> (which Scipione Borghese famously had spirited out of Perugia by night), Titian's <em>Sacred and Profane Love</em> and Correggio's <em>Danaë</em>."
+      }
+    ],
+    "tip": "<strong>Advance booking ALWAYS required:</strong> Visits operate in strict two-hour timed slots; book one to two weeks ahead on the official website <em>galleriaborghese.beniculturali.it</em> (booking is mandatory even on the free first Sunday of the month)."
+  },
+  {
+    "id": "tour-1",
+    "slug": "porta-maggiore-eurisace-santa-bibiana",
+    "collection": "segreta",
+    "zone": "Esquilino & Porta Maggiore",
+    "transit": "Tram 5/14/19 Porta Maggiore · Metro C Lodi",
+    "budget": "Free",
+    "duration": "1.5 - 2 hours",
+    "featured": false,
+    "title": "The Water Junction, the Millionaire Baker and the Young Bernini",
+    "subtitle": "Porta Maggiore, Tomb of Eurysaces, Minerva Medica and Santa Bibiana",
+    "intro": "Today Porta Maggiore looks like a busy junction of traffic and tramlines, yet in ancient Rome it was the technological hub of the aqueducts, the site chosen by a wealthy freedman to defy oblivion, and the building site where a 25-year-old Gian Lorenzo Bernini made his debut as an architect.",
+    "stops": [
+      {
+        "title": "1. Porta Maggiore (The Water Highway)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Porta+Maggiore+Roma",
+        "story": "It did not begin as a city gate, but as a colossal hydraulic bridge erected by Emperor Claudius in AD 52. Eight of Rome's eleven aqueducts converged here. Only in AD 271 did Emperor Aurelian repurpose it as a gate by incorporating it into the Aurelian Walls against barbarian raids.",
+        "highlights": [
+          "<strong>The two stacked channels:</strong> Look up at the attic storey bearing three monumental inscriptions (of Claudius, Vespasian and Titus). Inside that masonry ran two rivers of water stacked one above the other: the <em>Aqua Claudia</em> below and the <em>Anio Novus</em> above.",
+          "<strong>Claudius's 'unfinished' masonry:</strong> The columns appear rough-hewn and incomplete. This was a deliberate stylistic choice under Claudius (rusticated stonework) symbolising untamed nature mastered by Rome."
+        ]
+      },
+      {
+        "title": "2. The Tomb of Eurysaces (The Megalomaniac Baker)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sepolcro+di+Eurisace+Roma",
+        "story": "Built around 30 BC by Marcus Vergilius Eurysaces, a former slave (freedman) who amassed a fortune supplying bread to the Roman army and state. He commissioned a tomb shaped like an industrial bakery oven and kneading machine.",
+        "highlights": [
+          "<strong>The hollow cylinders:</strong> The circular openings represent the mixing vats used to knead dough (driven by mule-powered paddles) and measure grain.",
+          "<strong>The carved frieze overhead:</strong> Beneath the cornice runs a continuous strip showing every stage of the trade: weighing grain, milling, kneading on tables, baking in the oven and delivering loaves to Roman officials."
+        ]
+      },
+      {
+        "title": "3. Temple of Minerva Medica",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Minerva+Medica+Via+Giolitti+Roma",
+        "story": "Walk along Via Giolitti. This ten-sided 4th-century AD giant was never a temple, but a banqueting pavilion and fountain hall (<em>nymphaeum</em>) belonging to the luxurious suburban villa of Emperor Gallienus (the <em>Horti Liciniani</em>).",
+        "highlights": [
+          "<strong>Brunelleschi's inspiration:</strong> It is the third largest ancient dome in Rome after the Pantheon and the Baths of Caracalla. In the 15th century Filippo Brunelleschi came here to study its brick ribs before designing the dome of Florence Cathedral. The vault stood intact until 1828."
+        ]
+      },
+      {
+        "title": "4. Church of Santa Bibiana (Bernini's Debut)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Bibiana+Roma",
+        "story": "Tucked between the railway tracks of Termini and the underpass to San Lorenzo. In 1624 Pope Urban VIII entrusted the 25-year-old Bernini with remodelling this church — his very first architectural commission.",
+        "highlights": [
+          "<strong>The altar statue:</strong> Carved by Bernini and lit from above by a concealed window engineered to create a theatrical beam of daylight.",
+          "<strong>The column of martyrdom:</strong> Immediately inside on the left, behind an iron grille, stands the red marble column to which St Bibiana was tied in the 4th century.",
+          "<strong>The nave frescoes:</strong> Those on the left wall are by Pietro da Cortona, Bernini's great Baroque contemporary and rival."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Morning (09:30–12:00) or late afternoon (16:00–18:00) to find the church of Santa Bibiana open. If you have another half-hour, continue to the tranquil medieval cloister of the Basilica of San Lorenzo fuori le Mura."
+  },
+  {
+    "id": "tour-2",
+    "slug": "santa-prassede-mose-colle-oppio",
+    "collection": "segreta",
+    "zone": "Esquilino & Monti",
+    "transit": "Metro B Cavour · Metro A Vittorio Emanuele",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": true,
+    "title": "Byzantine Gold, the 'Horns' of Moses and Nero's Palace",
+    "subtitle": "Santa Prassede, San Pietro in Vincoli and Colle Oppio Park",
+    "intro": "A journey across the Esquiline Hill through Rome's most radiant medieval mosaics, Michelangelo's agonised masterwork and the monumental ruins built directly over Nero's Domus Aurea.",
+    "stops": [
+      {
+        "title": "1. Basilica of Santa Prassede (The Hidden Golden Jewel)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Prassede+Roma",
+        "story": "Just steps from Santa Maria Maggiore, its discreet side entrance conceals a marvel. Built in AD 817 by Pope Paschal I, it preserves Rome's finest ensemble of Byzantine-influenced mosaics.",
+        "highlights": [
+          "<strong>The Chapel of St Zeno:</strong> Off the right aisle lies a 9th-century chapel clad entirely in gold mosaic — dubbed 'the Garden of Paradise' in the Middle Ages — built by Pope Paschal I as a mausoleum for his mother Theodora.",
+          "<strong>Portraits with square haloes:</strong> Both in the apse mosaic and in the chapel, the Pope and his mother appear with <em>square</em> blue haloes behind their heads: a medieval convention indicating that the subject was still alive when the mosaic was made.",
+          "<strong>The porphyry disc in the floor:</strong> Set in the centre of the nave, it marks the well where St Praxedes gathered the blood of Christian martyrs."
+        ]
+      },
+      {
+        "title": "2. San Pietro in Vincoli (Michelangelo's Moses)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Pietro+in+Vincoli+Roma",
+        "story": "Here Michelangelo laboured for forty years on what he called 'the tragedy of the tomb': the monument for Pope Julius II, originally planned with 40 statues for St Peter's and eventually scaled down here.",
+        "highlights": [
+          "<strong>Why does Moses have horns?</strong> It stems from a famous mistranslation from Hebrew into Latin by St Jerome: the Hebrew root <em>karan</em> can mean either 'rays of light' or 'horns'.",
+          "<strong>The poised foot and coiled beard:</strong> Study the tensed muscles of the arm and the left foot drawn back: Moses is surging upright in fury having just seen his people worshipping the Golden Calf.",
+          "<strong>The miraculously fused chains:</strong> Beneath the high altar rest the two chains of St Peter (from Jerusalem and Rome's Mamertine Prison), which according to tradition fused together on their own when brought side by side."
+        ]
+      },
+      {
+        "title": "3. Colle Oppio Park and the Baths of Trajan",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Terme+di+Traiano+Colle+Oppio+Roma",
+        "story": "Climb into the park: you are literally walking across the roof of Nero's <em>Domus Aurea</em>. After Nero's death, Emperor Trajan packed the despised palace rooms with earth and used them as the substructure for his vast public baths designed by Apollodorus of Damascus.",
+        "highlights": [
+          "<strong>The great brick exedrae:</strong> These curved halls once housed the baths' libraries and reading rooms.",
+          "<strong>Skylights in the lawn:</strong> As you stroll across the grass, notice the small domes and grilles: directly beneath your feet lie Nero's frescoed halls."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Santa Prassede and San Pietro in Vincoli close over midday (roughly 12:30–15:00). Bring a €1 or €2 coin to operate the lighting timers for Moses and the Chapel of St Zeno."
+  },
+  {
+    "id": "tour-3",
+    "slug": "aventino-santa-sabina-piramide-cimitero-acattolico",
+    "collection": "segreta",
+    "zone": "Aventine & Testaccio",
+    "transit": "Metro B Circo Massimo or Piramide",
+    "budget": "Free",
+    "duration": "2 - 3 hours",
+    "featured": true,
+    "title": "The Hill of Secrets: The Aventine, the Pyramid and the Poets",
+    "subtitle": "Santa Sabina, Orange Garden, Knights of Malta Keyhole and the Non-Catholic Cemetery",
+    "intro": "The Aventine is Rome's quietest, most elegant and contemplative hill. Free of bustling shops and cafés, it offers 5th-century basilicas, medieval knights and, at its foot, a Roman pyramid beside one of the most atmospheric cemeteries in the world.",
+    "stops": [
+      {
+        "title": "1. Basilica of Santa Sabina (The 1,600-Year-Old Door)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Sabina+all'Aventino+Roma",
+        "story": "Built in AD 422, it preserves the luminous purity of late antiquity, supported by 24 perfectly matched Corinthian columns salvaged from an ancient Temple of Juno.",
+        "highlights": [
+          "<strong>The wooden door of AD 430:</strong> In the entrance porch (to the left before stepping inside), examine the carved cypress-wood portal. On the upper left panel sits the <strong>oldest surviving depiction of the Crucifixion of Christ in the history of art</strong>.",
+          "<strong>The 'Devil's Stone':</strong> At the far end of the left aisle rests a round black stone perched on a small column. Legend relates that the Devil hurled it at St Dominic at prayer, missing the saint but cracking the tomb slab beneath.",
+          "<strong>Selenite windows:</strong> Rather than glass, the windows are fitted with thin sheets of translucent crystalline gypsum (selenite), diffusing a warm honey-coloured glow."
+        ]
+      },
+      {
+        "title": "2. The Orange Garden and Piazza dei Cavalieri di Malta",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+dei+Cavalieri+di+Malta+Roma",
+        "story": "Take in the view from the terrace of Parco Savello (the Orange Garden), then continue 100 metres to Piazza dei Cavalieri di Malta, designed in 1765 by the visionary engraver Giovan Battista Piranesi as an open-air esoteric sanctuary.",
+        "highlights": [
+          "<strong>The Keyhole:</strong> Step up to the green portal of the Priory of Malta and peer through the keyhole: you see three sovereign entities aligned at once — the Sovereign Military Order of Malta, Italy and the Dome of St Peter's in the Vatican framed cleanly by laurel hedges.",
+          "<strong>Obelisks and military emblems:</strong> Study the perimeter walls sculpted by Piranesi with trophies, Masonic motifs and Egyptianising reliefs."
+        ]
+      },
+      {
+        "title": "3. Pyramid of Cestius and the Non-Catholic Cemetery",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cimitero+Acattolico+Via+Caio+Cestio+Roma",
+        "story": "Descend towards Testaccio and Piramide. In 12 BC, during the wave of Egyptomania following the conquest of Egypt, the magistrate Gaius Cestius stipulated in his will that he be buried in a true pyramid clad in Carrara marble — completed in just 330 days. Directly behind it lies the Non-Catholic Cemetery (donation entry).",
+        "highlights": [
+          "<strong>The grave of John Keats:</strong> Just to the left as you enter the 'old cemetery'. Dying in Piazza di Spagna aged 25, the English poet asked that his headstone bear no name, only the words: <em>'Here lies One Whose Name was writ in Water.'</em>",
+          "<strong>The graves of Percy Bysshe Shelley, Antonio Gramsci and Andrea Camilleri:</strong> Wander beneath umbrella pines and among the resident cats up towards the Aurelian Walls.",
+          "<strong>The Angel of Grief:</strong> Carved by William Wetmore Story for his wife, it remains one of the most poignant and widely imitated funerary monuments in the world."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Morning (the Non-Catholic Cemetery is normally open 09:00–16:30, Monday to Saturday). From the Aventine it is an easy ten-minute downhill walk to the Pyramid and the cemetery."
+  },
+  {
+    "id": "tour-4",
+    "slug": "porta-alchemica-estasi-santa-teresa-terme-diocleziano",
+    "collection": "segreta",
+    "zone": "Esquilino & Repubblica",
+    "transit": "Metro A Vittorio Emanuele · Repubblica",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": true,
+    "title": "The Alchemists' Magic Door, Bernini's Scandal and Michelangelo's Baths",
+    "subtitle": "Piazza Vittorio, Santa Maria della Vittoria and Santa Maria degli Angeli",
+    "intro": "From the Esquiline to Piazza della Repubblica: begin at Europe's sole surviving alchemical monument, continue to Bernini's most sensuous sculpture and conclude inside the colossal hall of the Baths of Diocletian, converted into a church by an almost ninety-year-old Michelangelo.",
+    "stops": [
+      {
+        "title": "1. The Alchemical Door (Porta Magica) in Piazza Vittorio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Porta+Alchemica+Piazza+Vittorio+Roma",
+        "story": "Within the restored gardens of Piazza Vittorio stands a walled stone doorway flanked by two grotesque statues of the Egyptian god Bes. In the 17th century this was the estate of Villa Palombara, where a marquis hosted alchemists from across Europe in pursuit of the Philosopher's Stone to turn base metals into gold.",
+        "highlights": [
+          "<strong>Cryptic Latin and Hebrew inscriptions:</strong> Legend has it that the alchemist Francesco Giuseppe Borri vanished mysteriously through this doorway, leaving behind only flecks of gold and sheets bearing the secret formula. The Marquis had them carved into the stone in the hope that some future passer-by might decipher them.",
+          "<strong>The palindrome on the threshold:</strong> <em>'SI SEDES NON IS'</em> ('If you sit, you do not go; if you do not sit, you go' — reading identically forwards and backwards)."
+        ]
+      },
+      {
+        "title": "2. Santa Maria della Vittoria (The Ecstasy of St Teresa)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+della+Vittoria+Roma",
+        "story": "Walk up to Via XX Settembre. Inside the Cornaro Chapel, Bernini turned marble into pure theatre, sculpting members of the Cornaro family in side opera boxes conversing as they watch the scene unfold.",
+        "highlights": [
+          "<strong>The angel and St Teresa:</strong> Smiling knowingly, the angel prepares to pierce Teresa's heart with a golden arrow as she reclines upon a cloud, eyes half-closed and lips parted — a tour de force poised on the razor edge between mystical rapture and earthly passion."
+        ]
+      },
+      {
+        "title": "3. Basilica of Santa Maria degli Angeli e dei Martiri",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santa+Maria+degli+Angeli+e+dei+Martiri+Roma",
+        "story": "From the outside it looks like the curved brick ruin of an ancient bathhouse on Piazza della Repubblica — and that is precisely what it is. In 1561 Michelangelo chose to leave the ancient brick shell of the Baths of Diocletian untouched, carving the church directly out of the vast <em>Frigidarium</em> (the cold-bath hall).",
+        "highlights": [
+          "<strong>The eight monolithic red Egyptian granite columns:</strong> Still standing in their original positions from AD 306.",
+          "<strong>The Great Meridian Line on the floor:</strong> Laid out in 1702 by the astronomer Francesco Bianchini to calculate the equinoxes and the date of Easter with precision. At solar noon a beam of sunlight enters through a high aperture and strikes the zodiac sign of the current month."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> If you reach Santa Maria degli Angeli around 12:00 on a sunny day, you can watch the disc of sunlight creep across the meridian line on the marble floor."
+  },
+  {
+    "id": "tour-5",
+    "slug": "santo-stefano-rotondo-clivo-di-scauro-celio",
+    "collection": "segreta",
+    "zone": "Caelian Hill",
+    "transit": "Metro B Colosseo · Metro A/C San Giovanni",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": false,
+    "title": "The Gruesome Circular Church and an Intact Roman Street",
+    "subtitle": "Santo Stefano Rotondo, Clivo di Scauro, Villa Celimontana and the Navicella",
+    "intro": "Just behind the Colosseum, the Caelian Hill is a timeless sanctuary where you can walk down a Roman street virtually unchanged in 1,700 years and step inside Rome's strangest and most unsettling church.",
+    "stops": [
+      {
+        "title": "1. Basilica of Santo Stefano Rotondo al Celio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santo+Stefano+Rotondo+al+Celio+Roma",
+        "story": "Built in the 5th century AD, this was Rome's first circular church, modelled on the Holy Sepulchre in Jerusalem. Its notoriety, however, rests on the cycle of 34 large frescoes painted around the outer wall in the 16th century by Niccolò Circignani, known as il Pomarancio.",
+        "highlights": [
+          "<strong>The 'catalogue of horrors':</strong> The church belonged to the German-Hungarian College, which trained young Jesuit priests bound for missionary work in Protestant lands where they faced execution. To steel them psychologically for the worst, the Pope commissioned graphic, annotated frescoes depicting the torments of the early martyrs — boiled, flayed, crushed and torn with pincers. Both the Marquis de Sade and Charles Dickens left visibly shaken.",
+          "<strong>The marble episcopal throne:</strong> Near the entrance stands an ancient Roman seat from which Pope Gregory the Great preached in AD 590."
+        ]
+      },
+      {
+        "title": "2. Fontana della Navicella and Villa Celimontana",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+Celimontana+Roma",
+        "story": "Outside the gates of Villa Celimontana sits a fountain shaped like a Roman galley — a 16th-century marble copy of an ancient votive ship dedicated by sailors of the Misenum fleet who were barracked nearby.",
+        "highlights": [
+          "Stroll free of charge through the gardens of <strong>Villa Celimontana</strong> and seek out the <strong>Obelisk of Ramesses II</strong> at the far end of the park: during its erection in the 16th century, a stonemason's crushed hands were reportedly left sealed beneath the bronze globe at its base."
+        ]
+      },
+      {
+        "title": "3. Clivo di Scauro and Santi Giovanni e Paolo",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Clivo+di+Scauro+Roma",
+        "story": "Walk down from Piazza dei Santi Giovanni e Paolo along the <strong>Clivo di Scauro</strong>: a genuine ancient Roman street spanned by medieval brick buttress arches and flanked by the surviving façades of 3rd-century AD Roman apartment blocks.",
+        "highlights": [
+          "<strong>A 'ballroom' church interior:</strong> Step inside the Basilica of Santi Giovanni e Paolo — the only church in Rome lit by magnificent 18th-century crystal chandeliers.",
+          "<strong>The plate-studded bell tower:</strong> Outside, look up at the medieval campanile: genuine colourful 12th-century Islamic ceramic bowls are inlaid directly into the brickwork."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Tuesday to Sunday morning (10:00–13:00) or afternoon (14:00–17:00) to visit Santo Stefano Rotondo (closed on Mondays)."
+  },
+  {
+    "id": "tour-6",
+    "slug": "borromini-contro-bernini-caravaggio-gratis",
+    "collection": "segreta",
+    "zone": "Quirinale & Historic Centre",
+    "transit": "Metro A Barberini or Repubblica",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": true,
+    "title": "Clash of Titans: Borromini vs Bernini and Free Caravaggios",
+    "subtitle": "San Carlino alle Quattro Fontane, Sant'Andrea al Quirinale and San Luigi dei Francesi",
+    "intro": "On the very same street (Via del Quirinale), just 150 metres apart, the two rival geniuses of Roman Baroque — the introverted, tormented Borromini and the affluent, theatrical Bernini — built their personal favourite churches. Afterwards, head downhill to see four supreme Caravaggios for free.",
+    "stops": [
+      {
+        "title": "1. San Carlo alle Quattro Fontane (Borromini's 'San Carlino')",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Carlo+alle+Quattro+Fontane+Roma",
+        "story": "At the Quattro Fontane crossroads stands a church so compact that the entire building would fit inside one of the four piers supporting St Peter's dome. Borromini waived his fee altogether, determined to make it his enduring calling card.",
+        "highlights": [
+          "<strong>The hypnotic white dome:</strong> Look straight up: interlocking crosses, octagons and hexagons diminish steadily towards the lantern, creating the optical illusion of soaring height.",
+          "<strong>The miniature cloister:</strong> Step through the small door beside the altar into a geometric cloister completely devoid of right angles, composed exclusively of convex curves."
+        ]
+      },
+      {
+        "title": "2. Sant'Andrea al Quirinale (Bernini's Riposte)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sant'Andrea+al+Quirinale+Roma",
+        "story": "Walk two minutes towards the Quirinal Palace. Where Borromini worked in austere white stucco for a modest religious order, Bernini lavished pink marble, gilding and sculpted angels. In old age, Bernini would come here to sit in quiet contemplation, calling it his only truly 'perfect' architectural work.",
+        "highlights": [
+          "<strong>St Andrew bursting out of the altarpiece:</strong> Look at the painting of the saint's martyrdom above the altar, then raise your eyes to the broken pediment directly above it: a white marble statue of St Andrew appears to soar heavenward towards the gilded dome."
+        ]
+      },
+      {
+        "title": "3. San Luigi dei Francesi and Sant'Agostino (Four Free Caravaggios)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Luigi+dei+Francesi+Roma",
+        "story": "Continue on foot or by a short bus ride towards Piazza Navona. Two neighbouring churches preserve four Caravaggio canvases in the exact chapels for which they were painted.",
+        "highlights": [
+          "<strong>Contarelli Chapel (San Luigi dei Francesi):</strong> The last chapel on the left holds three canvases on the life of St Matthew: <em>The Calling</em> (with its shaft of light slicing through the dark tavern), <em>The Martyrdom</em> (spot Caravaggio's own bearded self-portrait fleeing in the background) and <em>The Inspiration</em>.",
+          "<strong>The Madonna of Loreto (Church of Sant'Agostino, 200m away):</strong> First chapel on the left. It caused an uproar in 1605 because Caravaggio used a well-known Roman courtesan (Lena) as his model for the Virgin and placed two pilgrims' bare, mud-caked feet squarely in the foreground."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Morning (10:00–12:30) from Tuesday to Saturday (San Carlino keeps shorter hours and is closed on Sunday mornings)."
+  },
+  {
+    "id": "tour-7",
+    "slug": "quartiere-coppede-mausoleo-santa-costanza",
+    "collection": "moderna",
+    "zone": "Trieste & Nomentano",
+    "transit": "Tram 3/19 Buenos Aires · Metro B1 Sant'Agnese",
+    "budget": "Free",
+    "duration": "1.5 - 2 hours",
+    "featured": true,
+    "title": "Fairytale and Esoteric Rome: Quartiere Coppedè and the Mausoleum of Constantina",
+    "subtitle": "Piazza Mincio (Coppedè), Santa Costanza and the Ruined Basilica of Sant'Agnese",
+    "intro": "Between the Trieste district and Via Nomentana: begin in a 1920s enclave that feels plucked from a fantasy film, then continue five minutes up Via Nomentana to step inside the intact 4th-century mausoleum of Emperor Constantine's daughter.",
+    "stops": [
+      {
+        "title": "1. Quartiere Coppedè (Via Tagliamento / Piazza Mincio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Mincio+Quartiere+Coppede+Roma",
+        "story": "Designed between 1915 and 1927 by the eccentric Florentine architect Gino Coppedè, this residential pocket fuses Art Nouveau, Art Deco, Gothic, Greek and medieval motifs. Director Dario Argento used it as a backdrop for his cult thrillers <em>Inferno</em> and <em>The Bird with the Crystal Plumage</em>.",
+        "highlights": [
+          "<strong>The great arch on Via Tagliamento:</strong> Look up as you pass beneath the entrance archway to spot an enormous wrought-iron chandelier suspended above the street.",
+          "<strong>The Fountain of the Frogs and Villini delle Fate:</strong> In the centre of Piazza Mincio sits the fountain where the Beatles famously waded fully clothed after playing at the nearby Piper Club in 1965. Scan the façades for a sculpted spider's web over a doorway (Palazzo del Ragno), the serpent of Milan, the lion of Venice and the she-wolf of Rome."
+        ]
+      },
+      {
+        "title": "2. Mausoleum of Santa Costanza and the 'Ruined' Basilica",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mausoleo+di+Santa+Costanza+Via+Nomentana+Roma",
+        "story": "Follow Via Nomentana to the complex of Sant'Agnese fuori le Mura. Around AD 350 Constantina, daughter of Emperor Constantine, had a circular mausoleum built beside a colossal circus-shaped imperial basilica.",
+        "highlights": [
+          "<strong>The towering open-air ruin:</strong> Entering the grounds, you first see the soaring bare brick walls of the 4th-century Constantinian basilica standing open to the sky.",
+          "<strong>The vintage harvest mosaics (AD 350):</strong> Step into the round Mausoleum of Santa Costanza (free admission) and look up at the ambulatory vaults: these are the oldest surviving Christian mosaics in Rome, yet they still celebrate joyful classical banquet imagery — cherubs treading grapes, ox-carts, peacocks, amphorae and fruiting boughs."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Morning (09:30–12:00) or late afternoon (16:00–18:00). Pause for an espresso in one of the traditional pastry cafés around Corso Trieste."
+  },
+  {
+    "id": "tour-8",
+    "slug": "sant-ignazio-ghetto-ebraico-isola-tiberina",
+    "collection": "segreta",
+    "zone": "Campo Marzio & Jewish Ghetto",
+    "transit": "Tram 8 Arenula · Buses to Piazza Venezia",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": true,
+    "title": "Optical Illusions, Giacomo Della Porta's Tortoise Fountain and the Ship-Shaped Island",
+    "subtitle": "Sant'Ignazio, Galleria Spada (exterior), Piazza Mattei, Portico d'Ottavia and Tiber Island",
+    "intro": "From the Campo Marzio through the Jewish Ghetto to Tiber Island: a walk rich in Baroque perspective tricks, hidden fountains and ancient Roman temples embedded in medieval houses.",
+    "stops": [
+      {
+        "title": "1. Church of Sant'Ignazio di Loyola (The Painted Dome)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Ignazio+di+Loyola+Roma",
+        "story": "In the 17th century the Jesuits ran out of funds to build their dome—and the Dominican friars of the neighbouring convent protested that it would block light from their library. So the order turned to the painter and mathematician Andrea Pozzo, who in 1685 solved the dilemma with an ingenious illusion.",
+        "highlights": [
+          "<strong>The gilded disc on the floor:</strong> Stand on the yellow marble marker halfway down the nave and look up at a dizzying ceiling that appears to break open into the sky.",
+          "<strong>Walk forward towards the altar keeping your eyes on the dome:</strong> You will soon realise the dome does not exist—it is painted in perspective on a vast flat canvas 17 metres in diameter."
+        ]
+      },
+      {
+        "title": "2. Fountain of the Tortoises and Portico d'Ottavia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+delle+Tartarughe+Piazza+Mattei+Roma",
+        "story": "Descend towards the Ghetto to intimate Piazza Mattei. According to legend, Duke Mattei, having gambled away his fortune in a single evening, had this fountain built overnight beneath his prospective father-in-law's window to prove his enduring power—and then had the window bricked up so no one else could enjoy the view.",
+        "highlights": [
+          "<strong>The four tortoises along the upper basin:</strong> These bronze figures were added nearly seventy years later, in 1658, by Gian Lorenzo Bernini.",
+          "<strong>The fishmongers' stone at the Portico d'Ottavia:</strong> Walk two minutes to the monumental Portico d'Ottavia, for centuries the site of Rome's fish market. On the column to the right of the arch sits a medieval marble plaque with an incised measure: any sturgeon caught in the Tiber exceeding that length had to surrender its head—the prized cut—free of charge to the Capitoline Conservators."
+        ]
+      },
+      {
+        "title": "3. Tiber Island and the Ponte Fabricio (62 BC)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Fabricio+Isola+Tiberina+Roma",
+        "story": "Cross the Ponte Fabricio, the oldest Roman bridge in the city still standing intact since 62 BC (also known as the \"Bridge of the Four Heads\" after the two four-faced herms of Janus on its parapet).",
+        "highlights": [
+          "<strong>The prow of the stone ship:</strong> In 293 BC, during a plague, the Romans brought from Greece a serpent sacred to Asclepius, god of medicine. The serpent leapt from the galley and swam ashore onto the island; in response, the Romans encased the entire island in travertine shaped like a ship—and for 2,300 years a hospital has stood here uninterrupted. Descending to the embankment towards Ponte Rotto, you can still see the serpent carved into the ancient travertine at the island's tip."
+        ]
+      }
+    ],
+    "tip": "<strong>Culinary Note:</strong> At the Portico d'Ottavia you are right outside the celebrated \"Boccione\" historic Jewish bakery: if the queue is short, a slice of ricotta and sour-cherry tart (<em>crostata ricotta e visciole</em>) is well worth stopping for."
+  },
+  {
+    "id": "tour-9",
+    "slug": "appia-antica-museo-delle-mura-parco-acquedotti",
+    "collection": "ville-natura",
+    "zone": "Appia Antica & Aqueducts",
+    "transit": "Bus 118 Appia Antica · Metro A Giulio Agricola",
+    "budget": "Free",
+    "duration": "2.5 - 3 hours",
+    "featured": true,
+    "title": "The Queen of Roads and the Water Giants of Rome's Countryside",
+    "subtitle": "Museo delle Mura (Porta San Sebastiano), Villa of Maxentius and Park of the Aqueducts",
+    "intro": "An extraordinary itinerary along the <em>Regina Viarum</em>. Visit two civic museums along the Appia Antica that are <strong>100% free for all visitors</strong>—even walking along the top of the Aurelian Walls—before finishing beneath the colossal arches of the Park of the Aqueducts.",
+    "stops": [
+      {
+        "title": "1. Museo delle Mura at Porta San Sebastiano (Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+delle+Mura+Porta+San+Sebastiano+Roma",
+        "story": "The largest and best-preserved gate in the Aurelian Walls marks the start of the Via Appia Antica. It belongs to the network of eight small municipal museums in Rome with permanently free admission.",
+        "highlights": [
+          "<strong>The wall-walk:</strong> Climb free of charge to the top of the towers and walk 350 metres inside the original covered gallery of the Roman fortifications.",
+          "<strong>The Arch of Drusus and the Archangel Michael graffito:</strong> Inside the entrance archway, on the right jamb, a medieval soldier carved the figure of the Archangel Michael into the marble with an inscription celebrating a victory over French mercenaries in 1327."
+        ]
+      },
+      {
+        "title": "2. Villa and Circus of Maxentius (Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+di+Massenzio+Via+Appia+Antica+Roma",
+        "story": "Continue along the Via Appia Antica for roughly 2 km (on foot, by bicycle or on Bus 118). Here Emperor Maxentius—defeated by Constantine at the Milvian Bridge in AD 312—built his imperial residence alongside a mausoleum for his young son Romulus, who drowned in the Tiber, and a stadium for chariot racing.",
+        "highlights": [
+          "<strong>The best-preserved Roman circus in the world:</strong> Unlike the Circus Maximus, where only an open lawn remains, here you can still see the starting gates for the horses (the <em>carceres</em>), the central <em>spina</em>—which once bore the obelisk Bernini later placed at the centre of Piazza Navona—and the imperial boxes. Admission is completely free."
+        ]
+      },
+      {
+        "title": "3. Park of the Aqueducts (Via Lemonia)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parco+degli+Acquedotti+Via+Lemonia+Roma",
+        "story": "Continue on to Via Lemonia (also easily reached on Metro A to Giulio Agricola or Subaugusta). You will find yourself where the Claudian Aqueduct—the same line that runs all the way to Porta Maggiore—strides intact across the meadow in arches nearly 30 metres high beneath maritime pines.",
+        "highlights": [
+          "Walk beneath the arches of the <strong>Aqua Claudia</strong> and the <strong>Acquedotto Felice</strong> (built by Pope Sixtus V in the 16th century by dismantling parts of the Roman arcades), famously featured in the opening sequence of Paolo Sorrentino's <em>The Great Beauty</em>."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended Hours:</strong> Tuesday to Sunday (the Museo delle Mura and the Villa of Maxentius are closed on Mondays; the Museo delle Mura opens 09:00 - 14:00)."
+  },
+  {
+    "id": "tour-10",
+    "slug": "trastevere-segreta-tempietto-bramante-gianicolo",
+    "collection": "segreta",
+    "zone": "Trastevere & Gianicolo",
+    "transit": "Tram 8 Mastai · Bus 115 Gianicolo",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": false,
+    "title": "The Secret Gianicolo: Bramante's Perfect Tempietto, the Acqua Paola and Bernini's Final Ecstasy",
+    "subtitle": "Santa Cecilia in Trastevere, San Francesco a Ripa, Tempietto del Bramante and the Fontanone",
+    "intro": "Setting out from the quieter, more authentic streets of Trastevere to climb the Gianicolo hill, this walk takes in Bernini's last great sculpture (carved at the age of 76), a deeply moving 16th-century marble figure and the circular jewel that ushered in Rome's High Renaissance.",
+    "stops": [
+      {
+        "title": "1. Santa Cecilia and San Francesco a Ripa (Quiet Trastevere)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Cecilia+in+Trastevere+Roma",
+        "story": "Well away from the tourist bars, Piazza di Santa Cecilia holds a basilica with a flower-filled courtyard and an ancient Roman marble krater. Beneath the high altar lies Stefano Maderno's masterpiece of 1600.",
+        "highlights": [
+          "<strong>The statue of Saint Cecilia:</strong> When the saint's sarcophagus was opened in 1599, her body was found remarkably intact. The young sculptor Stefano Maderno was summoned at once and carved her in white marble in the exact posture in which she lay, with her face turned aside and three fingers on one hand and one on the other extended to signify the Trinity and the Oneness of God.",
+          "<strong>Blessed Ludovica Albertoni (300 metres away in San Francesco a Ripa):</strong> At the end of the left aisle, a 76-year-old Bernini sculpted this dying noblewoman amid billowing drapery of red jasper that appears almost to breathe, lit by two concealed side windows."
+        ]
+      },
+      {
+        "title": "2. The Tempietto of San Pietro in Montorio (Bramante)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempietto+del+Bramante+Roma",
+        "story": "Climb the hairpin bends of the Gianicolo to San Pietro in Montorio. Enter the courtyard to the right of the church (free admission) to stand before the celebrated Tempietto designed by Donato Bramante in 1502.",
+        "highlights": [
+          "<strong>Classical perfection:</strong> Built on the spot where Saint Peter was then believed to have been crucified upside down (a hole in the crypt floor reveals the underlying rock), it is regarded as the manifesto of High Renaissance architecture for the mathematical harmony of its sixteen ancient granite columns."
+        ]
+      },
+      {
+        "title": "3. The Gianicolo \"Fontanone\" and the Lighthouse",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+dell'Acqua+Paola+Roma",
+        "story": "A hundred metres from the Tempietto rises the monumental Acqua Paola fountain (known locally as the <em>Fontanone</em>), erected in 1612 by Pope Paul V Borghese using white marble stripped from the Forum of Nerva in the Imperial Fora.",
+        "highlights": [
+          "<strong>The blunder carved in stone:</strong> In the huge crowning inscription, Pope Paul V had it recorded that he had restored the \"ALS<strong>E</strong>TINUM\" aqueduct—confusing the ancient Aqua Alsietina (whose undrinkable water served Augustus's mock naval battles) with the Aqua Traiana.",
+          "<strong>The midday cannon shot:</strong> Reach the terrace beneath Garibaldi's monument at the summit of the Gianicolo by 11:55, and at 12:00 sharp artillerymen fire a blank howitzer round to synchronise all of Rome's church bells—a tradition inaugurated by Pope Pius IX in 1847."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended Timing:</strong> Start from Trastevere at 10:00 so you reach the Gianicolo summit just in time for the midday cannon."
+  },
+  {
+    "id": "tour-11",
+    "slug": "testaccio-monte-dei-cocci-mattatoio-gazometro",
+    "collection": "moderna",
+    "zone": "Testaccio & Ostiense",
+    "transit": "Metro B Piramide · Ostiense Station",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Hill of Shards, the Iron Bridge and Post-Industrial Rome",
+    "subtitle": "Monte dei Cocci (Testaccio), Former Slaughterhouse, Iron Bridge and Gasometer",
+    "intro": "A wholly different Rome of ancient and modern industrial archaeology. Discover how a 36-metre hill is not natural at all, but built from 53 million broken olive-oil amphorae discarded by the ancient Romans, before exploring the industrial regeneration between Testaccio and Ostiense.",
+    "stops": [
+      {
+        "title": "1. Monte Testaccio (\"Hill of Shards\") and the Market",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monte+Testaccio+Via+Nicola+Zabaglia+Roma",
+        "story": "Here along the Tiber stood the <em>Emporium</em>, ancient Rome's river port where vessels docked laden with grain, wine and olive oil from Spain and North Africa. Because terracotta oil amphorae absorbed fat and turned rancid, they could not be reused: instead they were smashed and stacked in neat layers dusted with lime, creating over three centuries an artificial mound of potsherds 36 metres high.",
+        "highlights": [
+          "<strong>Walls of ancient pottery:</strong> Walk along Via Nicola Zabaglia: through the windows and grilles of the chambers hollowed into the hillside—known as <em>grotte</em> and used in the Middle Ages as wine cellars because the shards hold a steady 10°C year-round—you can see with the naked eye the endless strata of 2nd-century AD Roman amphorae.",
+          "<strong>The free archaeological basement of the New Testaccio Market:</strong> Step inside the market opposite (open until 15:00): alongside its Roman street-food stalls, notice how modern architecture looks directly down onto the excavated remains of the ancient port warehouses."
+        ]
+      },
+      {
+        "title": "2. Former Testaccio Slaughterhouse (Mattatoio)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mattatoio+Piazza+Orazio+Giustiniani+Roma",
+        "story": "Designed in 1888 by architect Gioacchino Ersoch, this was in its day the most modern and progressive abattoir in Europe, built with iron and cast-iron pavilions. Today it serves as a major university and contemporary arts complex whose spacious courtyards are open to stroll through.",
+        "highlights": [
+          "<strong>The winged bull above the gate and overhead iron rails:</strong> Observe how the surviving industrial tracks coexist with contemporary art galleries and the Città dell'Altra Economia."
+        ]
+      },
+      {
+        "title": "3. Ponte dell'Industria (\"Iron Bridge\") and the Gasometer",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+dell'Industria+Roma",
+        "story": "Cross the pedestrian walkway of the Iron Bridge, fabricated in Belgium and assembled over the Tiber in 1863 under Pope Pius IX to carry the railway, and recently restored.",
+        "highlights": [
+          "<strong>Skyline of the Gasometer (\"The Industrial Colosseum\"):</strong> From the middle of the bridge you have the finest view of the 92-metre steel giant erected in 1937, now an icon of Ferzan Özpetek's cinema and contemporary Rome."
+        ]
+      }
+    ],
+    "tip": "<strong>Street-Food Note:</strong> If you arrive around lunchtime (11:30 - 14:00), pause at the Testaccio Market for a slow-cooked beef sandwich (<em>allesso di scottona</em>) at <em>Mordi e Vai</em> (stall 15) or fresh hot <em>pizza bianca</em>."
+  },
+  {
+    "id": "tour-12",
+    "slug": "rione-monti-suburra-muro-di-augusto",
+    "collection": "segreta",
+    "zone": "Rione Monti",
+    "transit": "Metro B Cavour",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Suburra of Assassins, Augustus's Firewall and Medieval Towers",
+    "subtitle": "Rione Monti: Santa Pudenziana, Borgia Stairway, Piazza della Suburra and Tor de' Conti",
+    "intro": "Today Rione Monti (Rome's Rione I) is lined with artisan workshops, yet in antiquity it was the <em>Suburra</em>: the most overcrowded, disreputable and perilous district of the Empire, where Julius Caesar grew up as a boy before rising to dictatorship.",
+    "stops": [
+      {
+        "title": "1. Basilica of Santa Pudenziana (Rome's Oldest Apse Mosaic)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Pudenziana+Roma",
+        "story": "Descending two flights of steps below the street level of Via Urbana brings you into a church raised over the baths of Senator Pudens, who according to tradition played host to Saint Peter himself.",
+        "highlights": [
+          "<strong>The apse mosaic (AD 390):</strong> This is the oldest surviving apse mosaic in Rome. Look for Christ enthroned like a Roman emperor in a golden toga, framed behind by the royal buildings of 4th-century Jerusalem."
+        ]
+      },
+      {
+        "title": "2. The Borgia Stairway and Vicolo Scanderbeg",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Salita+dei+Borgia+Roma",
+        "story": "Descend from San Pietro in Vincoli beneath the shadowy arches of the <strong>Salita dei Borgia</strong>. Overlooking it is the balcony of the palace of Vannozza Cattanei, the longtime mistress of Pope Alexander VI Borgia and mother of Lucrezia and Cesare Borgia.",
+        "highlights": [
+          "<strong>A notorious crime:</strong> On this steep, dark ascent in 535 BC, the ruthless Tullia had her father, King Servius Tullius of Rome, murdered—and then drove her chariot wheels over his body, earning the lane the Roman name <em>Vicus Sceleratus</em> (\"Wicked Street\")."
+        ]
+      },
+      {
+        "title": "3. The Suburra \"Firewall\" and Piazza degli Zingari",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Tor+de+Conti+Foro+di+Augusto+Roma",
+        "story": "Stroll through Piazza della Madonna dei Monti to Via Tor de' Conti, where you stand before a colossal 33-metre wall built from dark blocks of Gabine stone.",
+        "highlights": [
+          "<strong>Why did Augustus raise this wall?</strong> Six-storey timber tenements in the Suburra caught fire constantly. Emperor Augustus ordered this towering fireproof barrier to shield the precious marbles of his Forum from the flames—and to screen the slums of the poor from the sight of senators."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended Pause:</strong> Sit for a moment on the steps of the 16th-century fountain in Piazza della Madonna dei Monti, the true open-air living room of the neighbourhood."
+  },
+  {
+    "id": "tour-13",
+    "slug": "santa-croce-in-gerusalemme-san-giovanni-laterano",
+    "collection": "segreta",
+    "zone": "Laterano & Esquilino",
+    "transit": "Metro A/C San Giovanni",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": false,
+    "title": "The True Cross, Caesar's Senate Doors and the Holy Stairs",
+    "subtitle": "Santa Croce in Gerusalemme, San Giovanni in Laterano, Cloister and Baptistery",
+    "intro": "Between Porta Maggiore and the Lateran lies the cradle of imperial and Christian Rome: the palace where Constantine's mother lived and the true Cathedral of Rome—which is not Saint Peter's, but Saint John Lateran.",
+    "stops": [
+      {
+        "title": "1. Santa Croce in Gerusalemme and the Amphitheatrum Castrense",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Croce+in+Gerusalemme+Roma",
+        "story": "In AD 326 Helena, mother of Emperor Constantine, travelled to Jerusalem and brought back relics of the Passion, converting a grand hall of her imperial palace (the <em>Sessorium</em>) into a chapel whose floor she covered with earth brought from Mount Calvary.",
+        "highlights": [
+          "<strong>The Chapel of the Relics:</strong> Climb the ramp to the left of the altar to see three fragments of the True Cross, a nail, two thorns from the Crown and, above all, the <strong>Titulus Crucis</strong>—the wooden board inscribed \"Jesus of Nazareth, King of the Jews\" in Hebrew, Greek and Latin written from right to left.",
+          "<strong>The Amphitheatrum Castrense:</strong> Stepping out of the church, turn left along the outer wall to see a miniature Colosseum built entirely of 3rd-century AD red brick, incorporated directly into the Aurelian Walls."
+        ]
+      },
+      {
+        "title": "2. San Giovanni in Laterano (The Doors of the Roman Senate)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arcibasilica+di+San+Giovanni+in+Laterano+Roma",
+        "story": "Follow the parkland along Viale Carlo Felice to San Giovanni. Founded in AD 314 as the first public basilica of the Christian world, its interior was masterfully remodelled by Francesco Borromini.",
+        "highlights": [
+          "<strong>The green bronze central doors:</strong> Before entering, touch the immense central doors of the basilica. They are not Baroque: they are the <strong>original 1st-century BC bronze doors of the Curia Iulia (the Roman Senate House in the Forum)</strong>, removed from the Forum by Borromini in 1660 and reinstalled here. Cicero and the Roman emperors passed through these very leaves."
+        ]
+      },
+      {
+        "title": "3. The Octagonal Baptistery and the Holy Stairs (Scala Santa)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Battistero+Lateranense+Roma",
+        "story": "Behind the basilica, step inside the 4th-century octagonal Baptistery (free entry), then cross the square to look into the Scala Santa (likewise free to view from below).",
+        "highlights": [
+          "<strong>The doors that \"sing\":</strong> In the Chapel of Saint John the Baptist to the right inside the Baptistery, the 1196 bronze-and-silver alloy doors emit a musical, organ-like resonance when swung on their hinges.",
+          "<strong>The 28 steps of the Scala Santa:</strong> According to tradition, these are the steps of Pontius Pilate's palace in Jerusalem, which the faithful ascend exclusively on their knees."
+        ]
+      }
+    ],
+    "tip": "<strong>Level Route:</strong> From Porta Maggiore to Santa Croce in Gerusalemme and on to San Giovanni in Laterano the walk is completely flat and follows the pleasant green promenade of Viale Carlo Felice."
+  },
+  {
+    "id": "tour-14",
+    "slug": "santa-maria-del-popolo-pincio-orologio-acqua",
+    "collection": "segreta",
+    "zone": "Flaminio & Pincio",
+    "transit": "Metro A Flaminio",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "Nero's Ghost, the Pincio Acoustic Secret and Raphael the Architect",
+    "subtitle": "Santa Maria del Popolo (Caravaggio, Raphael, Bernini), Piazza del Popolo and the Pincio",
+    "intro": "Countless visitors cross Piazza del Popolo without realising that the church beside the city gate houses a concentration of masterpieces fit for the Uffizi—raised to banish the cursed ghost of Emperor Nero.",
+    "stops": [
+      {
+        "title": "1. Santa Maria del Popolo (Nero's Cursed Tomb)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+del+Popolo+Roma",
+        "story": "Here stood the Domitian family tomb where Nero was buried, overshadowed by a giant walnut tree haunted by black crows. In 1099, Romans were terrified by sightings of Nero's spectre: Pope Paschal II had the tree felled, cast Nero's ashes into the Tiber and founded this church (a relief over the high altar still shows the Pope cutting down the tree).",
+        "highlights": [
+          "<strong>Cerasi Chapel (to the left of the altar):</strong> Two supreme works by <strong>Caravaggio</strong> from 1601: the <em>Crucifixion of Saint Peter</em> and the <em>Conversion of Saint Paul</em>, in which the commanding skewbald horse steals the scene.",
+          "<strong>Chigi Chapel (second on the left):</strong> Designed by <strong>Raphael</strong> for the wealthiest banker of his age, Agostino Chigi, and completed by <strong>Bernini</strong>, who sculpted the prophets and the marble skeleton rising from the floor with the Chigi coat of arms—the opening setting of Dan Brown's <em>Angels & Demons</em>."
+        ]
+      },
+      {
+        "title": "2. The Acoustic Whispering Wall of Piazza del Popolo",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+del+Popolo+Roma",
+        "story": "Laid out by Giuseppe Valadier in an elliptical plan in the early 19th century, the square conceals a remarkable acoustic phenomenon.",
+        "highlights": [
+          "<strong>The curved-wall trick:</strong> Walk behind the Fountain of the Goddess Rome beneath the Pincio terrace. If one person speaks softly facing the curved travertine wall at one end of the hemicycle, a listener standing 30 metres away at the opposite end will hear the voice as clearly as if spoken into their ear."
+        ]
+      },
+      {
+        "title": "3. The Pincio Terrace and Water Clock (Hydrochronometer)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orologio+ad+Acqua+del+Pincio+Roma",
+        "story": "Climb the ramps of the Pincio. Beyond the classic overlook, look in the small pond beside Viale dell'Orologio for a wood-and-cast-iron turret standing in the water.",
+        "highlights": [
+          "<strong>The 1867 Hydrochronometer:</strong> Invented by the Dominican friar Giovan Battista Embriaco, the clock runs entirely on water power, alternately filling two leaf-shaped basins to keep the pendulum swinging."
+        ]
+      }
+    ],
+    "tip": "<strong>Further On:</strong> Descending from the Pincio, walk past Villa Medici to the top of the Spanish Steps—at number 23 Piazza di Spagna stands the Keats-Shelley House overlooking the Barcaccia Fountain sculpted by Bernini's father."
+  },
+  {
+    "id": "tour-15",
+    "slug": "via-giulia-campo-de-fiori-museo-barracco",
+    "collection": "segreta",
+    "zone": "Historic Centre & Regola",
+    "transit": "Buses on Corso Vittorio Emanuele II · Tram 8",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": false,
+    "title": "The Street of Skulls, Stone \"Sofas\" and the Barracco Museum (Free)",
+    "subtitle": "Via Giulia, Santa Maria dell'Orazione e Morte, Piazza Farnese, Campo de' Fiori and Museo Barracco",
+    "intro": "Follow Via Giulia—the first straight kilometre-long thoroughfare laid out in the Renaissance by Bramante for Pope Julius II—to uncover a little-known free museum of Egyptian, Assyrian and Greek antiquities.",
+    "stops": [
+      {
+        "title": "1. Via Giulia: The \"Sofas\", the Farnese Arch and the Church of Death",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+dell'Orazione+e+Morte+Via+Giulia+Roma",
+        "story": "Begin at Ponte Sisto and turn onto Via Giulia. Along the way you pass the Mascherone Fountain, the ivy-draped arch Michelangelo designed to link Palazzo Farnese with Villa Farnesina across the Tiber (never completed), and a macabre little church.",
+        "highlights": [
+          "<strong>Skeletons on the façade and the alms boxes:</strong> Outside <em>Santa Maria dell'Orazione e Morte</em>, look closely at the two stone alms boxes flanking the doorway: winged skeletons hold a scroll reading <em>\"Hodie mihi, cras tibi\"</em> (Today me, tomorrow you). The confraternity recovered the bodies of those drowned in the Tiber to give them a proper burial.",
+          "<strong>The \"Sofas of Via Giulia\":</strong> Further along, around numbers 16-25, sit massive rusticated travertine blocks: the abandoned foundations of Bramante's colossal Palace of the Tribunals, nicknamed \"the sofas\" by Romans."
+        ]
+      },
+      {
+        "title": "2. Piazza Farnese and Campo de' Fiori",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Farnese+Roma",
+        "story": "Pass through Piazza Farnese—whose twin granite fountain basins came from the Baths of Caracalla—into Campo de' Fiori, the only major historic square in Rome without a single church.",
+        "highlights": [
+          "<strong>Giordano Bruno's gaze:</strong> At the centre of the square, the bronze statue of the philosopher burned at the stake by the Inquisition in 1600 stares sternly towards the Vatican."
+        ]
+      },
+      {
+        "title": "3. Museo di Scultura Antica Giovanni Barracco (100% Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+di+Scultura+Antica+Giovanni+Barracco+Roma",
+        "story": "On Corso Vittorio Emanuele II (a two-minute walk from Campo de' Fiori), housed inside the graceful 16th-century <em>Piccola Farnesina ai Baullari</em>, lies one of Rome's eight permanently free civic museums.",
+        "highlights": [
+          "<strong>Baron Barracco's collection:</strong> Egyptian sculptures from the pyramid age, Assyrian reliefs from Nineveh, Greek and Cypriot statuary—and in the basement, a 4th-century AD Roman <em>domus</em> with marble paving and columns."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended Hours:</strong> The Museo Barracco is open Tuesday to Sunday, 10:00 - 16:00, with free admission."
+  },
+  {
+    "id": "tour-16",
+    "slug": "campidoglio-segreto-insula-aracoeli-rupe-tarpea",
+    "collection": "segreta",
+    "zone": "Capitoline Hill",
+    "transit": "Buses to Piazza Venezia · Metro B Colosseo",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Roman Skyscraper, the Traitors' Cliff and the Finest View over the Forum",
+    "subtitle": "Insula dell'Ara Coeli, Santa Maria in Aracoeli, Piazza del Campidoglio and Tarpeian Rock",
+    "intro": "Everyone knows the front approach to the Capitoline Hill, yet few explore the five-storey Roman apartment block wedged into the rockface, the medieval church tied to lottery dreams or the hidden free overlook behind City Hall.",
+    "stops": [
+      {
+        "title": "1. The Insula dell'Ara Coeli and the Lottery Staircase",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Insula+dell'Ara+Coeli+Roma",
+        "story": "At the foot of the steep staircase to the left of the Vittoriano (clearly visible behind a railing from the street) stands the only surviving 2nd-century AD multi-storey tenement block (<em>Insula</em>) in Rome: shops occupied the ground floor, wealthier apartments the levels above and modest garrets the top.",
+        "highlights": [
+          "<strong>The 124 marble steps of Cola di Rienzo:</strong> Built in 1348 as a votive offering for the end of the Black Death. According to Roman lore, anyone who climbs them on their knees will dream the winning lottery numbers.",
+          "<strong>Inside Santa Maria in Aracoeli:</strong> Notice the twenty-two nave columns—no two are alike, having been salvaged from different ancient buildings; the third column on the left bears the inscription <em>\"A CUBICULO AUGUSTORUM\"</em>, taken directly from the imperial bedchamber on the Palatine. Do not miss Pinturicchio's frescoes in the Bufalini Chapel (first on the right)."
+        ]
+      },
+      {
+        "title": "2. Piazza del Campidoglio and the She-Wolf",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+del+Campidoglio+Roma",
+        "story": "Step down into the trapezoidal piazza designed by Michelangelo, centred on a copy of the equestrian Marcus Aurelius—which survived the Middle Ages because Christians mistook it for Emperor Constantine.",
+        "highlights": [
+          "<strong>Via di San Pietro in Carcere (left of Palazzo Senatorio):</strong> Walk down the left flank of City Hall to reach Rome's finest free terrace, commanding the entire Roman Forum from the Temple of Saturn to the Colosseum."
+        ]
+      },
+      {
+        "title": "3. Via di Monte Tarpeo and the Tarpeian Rock",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+di+Monte+Tarpeo+Roma",
+        "story": "Take instead the lane to the right of Palazzo Senatorio (Via di Monte Tarpeo). Alongside another sweeping view over the Forum, it leads above the tuff precipice from which traitors and perjurers were hurled to their deaths in ancient Rome.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Further reading:</strong> Right here on Piazza del Campidoglio stand the Capitoline Museums, whose ticket includes access to the ancient underground gallery of the <em>Tabularium</em> overlooking the Roman Forum."
+  },
+  {
+    "id": "tour-17",
+    "slug": "santa-maria-della-pace-pasquino-sant-ivo-sapienza",
+    "collection": "segreta",
+    "zone": "Parione & Sant'Eustachio",
+    "transit": "Buses on Corso del Rinascimento · Piazza Navona",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "Raphael's Sibyls, the Talking Statues and Borromini's Spiral",
+    "subtitle": "Santa Maria della Pace, Chiostro del Bramante, Pasquino, Sant'Ivo alla Sapienza and Sant'Eustachio",
+    "intro": "A labyrinth of Renaissance alleys behind Piazza Navona (the Parione and Sant'Eustachio districts) where you will find a free Raphael fresco, the statue where Romans posted verses mocking the popes and two of the boldest spires in the Roman skyline.",
+    "stops": [
+      {
+        "title": "1. Santa Maria della Pace and the Bramante Cloister",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+della+Pace+Roma",
+        "story": "Tucked into an intimate square arranged like a theatrical stage set—designed by Pietro da Cortona in the 17th century so noble carriages could turn around.",
+        "highlights": [
+          "<strong>Raphael's Sibyls:</strong> Inside the church, above the first arch on the right, is a fresco painted by Raphael in 1514 shortly after seeing Michelangelo's Sistine Chapel.",
+          "<strong>The Chiostro del Bramante:</strong> Step free of charge into the adjoining cloister of 1500, Donato Bramante's first Roman commission."
+        ]
+      },
+      {
+        "title": "2. The Talking Statue of Pasquino",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Statua+di+Pasquino+Roma",
+        "story": "Cross Piazza Navona to Piazza di Pasquino. This battered marble fragment—likely a Hellenistic group of Menelaus supporting the body of Patroclus—was unearthed in 1501.",
+        "highlights": [
+          "<strong>Birthplace of the \"pasquinade\":</strong> In papal Rome, criticising the authorities could carry the death penalty. By night, citizens pasted biting anonymous satirical verses onto Pasquino's pedestal—a custom kept alive today on the noticeboard beside him in Roman dialect."
+        ]
+      },
+      {
+        "title": "3. Courtyard of Sant'Ivo alla Sapienza and the Stag of Sant'Eustachio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Ivo+alla+Sapienza+Corso+del+Rinascimento+Roma",
+        "story": "Enter through the portal at Corso del Rinascimento 40, the historic seat of La Sapienza University. At the far end of the arcaded courtyard rises Francesco Borromini's most visionary work: the helical spiral lantern of Sant'Ivo (1642).",
+        "highlights": [
+          "<strong>A plan of interlocking triangles:</strong> The church geometry is generated by two intersecting equilateral triangles, forming a six-pointed star (and, to admirers, the Barberini bee).",
+          "<strong>The gilded stag's head:</strong> Stepping out, walk 50 metres to Piazza di Sant'Eustachio and look up at the church gable for the sculpted stag's head bearing a cross between its antlers—right beside the historic 1938 Caffè Sant'Eustachio."
+        ]
+      }
+    ],
+    "tip": "<strong>Note:</strong> The courtyard of Sant'Ivo alla Sapienza is open free of charge Monday to Friday (09:00 - 18:00), while the church interior opens only on Sunday mornings (09:00 - 12:00)."
+  },
+  {
+    "id": "tour-18",
+    "slug": "garbatella-storica-lotti-fontana-di-carlotta",
+    "collection": "moderna",
+    "zone": "Garbatella",
+    "transit": "Metro B Garbatella",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": true,
+    "title": "The Garden-City Lotti, the Red Hostels and Caro Diario's Courtyards",
+    "subtitle": "Historic Garbatella: Piazza Brin, the Lotti housing blocks, Piazza Biffi and Fontana di Carlotta",
+    "intro": "A step into Rome's most poetic 20th-century neighbourhood: founded in 1920 on the model of English Garden Cities in a distinctive local idiom known as \"Roman Barocchetto\", Garbatella is a maze of green courtyards, communal wash-houses, archways, inscribed mottos and cinematic staircases.",
+    "stops": [
+      {
+        "title": "1. Piazza Benedetto Brin and the First \"Lotti\" (1-5)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Benedetto+Brin+Garbatella+Roma",
+        "story": "Begin at Piazza Brin, where on 18 February 1920 King Victor Emmanuel III laid the foundation stone of the workers' district designed by Gustavo Giovannoni. Rather than bleak tenement blocks, architects created storybook cottages with shared vegetable gardens for every family.",
+        "highlights": [
+          "<strong>Wander through the inner courtyards of Lotti 1, 2 and 6:</strong> These are public pedestrian passages—take in the varied chimney pots, drying terraces and stucco ornament of the Roman Barocchetto."
+        ]
+      },
+      {
+        "title": "2. Fontana di Carlotta and the \"Lovers' Steps\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+di+Carlotta+Piazza+Ricoldo+da+Montecroce+Roma",
+        "story": "Climb the monumental stairway of Piazza Ricoldo da Montecroce (known as the \"Lovers' Steps\"). At its base stands the Fontana di Carlotta (1930): the sculpted face from which water flows portrays the legendary \"kindly and fair\" (<em>garbata e bella</em>) innkeeper who gave the entire district its name.",
+        "highlights": []
+      },
+      {
+        "title": "3. Piazza Damiano Sauli, Teatro Palladium and the Suburban Hostels",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Michele+da+Carbonara+Garbatella+Roma",
+        "story": "Continue past Piazza Bartolomeo Romano (with the 1927 Teatro Palladium) and the celebrated Lotti 28 and 29—immortalised by Nanni Moretti on his Vespa in <em>Caro Diario</em>—to Piazza Michele da Carbonara.",
+        "highlights": [
+          "<strong>The Red Hostel with the Clock Tower:</strong> Built by Innocenzo Sabbatini in 1928 to house families displaced by the historic-centre clearances around the Imperial Fora and the Theatre of Marcellus."
+        ]
+      }
+    ],
+    "tip": "<strong>Ideal at Any Hour:</strong> Being entirely outdoors among squares and courtyards, this walk works at any time of day, and is especially atmospheric in the warm light of early afternoon."
+  },
+  {
+    "id": "tour-19",
+    "slug": "santa-maria-sopra-minerva-elefantino-bernini-gatta",
+    "collection": "segreta",
+    "zone": "Pigna & Campo Marzio",
+    "transit": "Buses to Largo Argentina · Piazza Venezia",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The 18th-Century \"Sistine Chapel\", the Obelisk of Isis and the Marble Cat",
+    "subtitle": "Galleria Doria Pamphilj (exterior/Via del Corso), Sant'Antonio dei Portoghesi, the Minerva and the Cat",
+    "intro": "Tucked between the Pantheon and Via del Corso lie Rome's only truly Gothic church, Bernini's miniature elephant, an ancient Egyptian marble cat perched on a cornice and the opulent national church of the Portuguese community.",
+    "stops": [
+      {
+        "title": "1. Santa Maria sopra Minerva and Bernini's \"Pulcino\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+sopra+Minerva+Roma",
+        "story": "Just behind the Pantheon stands an elephant sculpted to Bernini's design in 1667 to bear an Egyptian obelisk. Inside, ultramarine star-spangled vaults usher you into Rome's sole Gothic church—beside which, in the adjoining convent, Galileo Galilei faced trial.",
+        "highlights": [
+          "<strong>Bernini's parting shot:</strong> Walk behind the elephant to notice its angled tail and rump turned squarely towards the windows of the Dominican convent—a quiet gibe at the friars who insisted on inserting a stone block beneath the beast's belly, spoiling Bernini's airy design.",
+          "<strong>Michelangelo's Christ the Redeemer (Cristo della Minerva):</strong> To the left of the high altar stands the marble figure of the Risen Christ carved by Michelangelo in 1521.",
+          "<strong>The Carafa Chapel and tombs of Saint Catherine and Fra Angelico:</strong> In the right transept, admire the 15th-century frescoes by Filippino Lippi."
+        ]
+      },
+      {
+        "title": "2. The Cat of Palazzo Grazioli and the \"Marble Foot\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+di+Santo+Stefano+del+Cacco+Roma",
+        "story": "Behind the basilica, where the vast Roman Temple of Isis and Serapis once stood, three curious ancient fragments remain in the open street.",
+        "highlights": [
+          "<strong>The colossal foot:</strong> On Via di Santo Stefano del Cacco rests the <em>Piè di Marmo</em>, the sandalled giant foot from an eight-metre cult statue of Isis.",
+          "<strong>The cat on the ledge:</strong> A few paces further on, at Piazza Grazioli (corner of Via della Gatta), look up to the first cornice of Palazzo Grazioli to spot an ancient marble cat recovered from the Egyptian sanctuary."
+        ]
+      },
+      {
+        "title": "3. Sant'Antonio dei Portoghesi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Sant'Antonio+dei+Portoghesi+Roma",
+        "story": "Head north towards Via della Scrofa to Portugal's national church: a sumptuous Baroque jewel box clad from floor to vault in polychrome marble, gilding and lapis lazuli, housing a funerary monument by Antonio Canova.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Look on the Façade of the Minerva:</strong> On the outer wall to the right of the main doors, stone plaques mark the astonishing heights reached by Tiber floods in the 15th and 16th centuries—nearly four metres above street level."
+  },
+  {
+    "id": "tour-20",
+    "slug": "foro-boario-san-nicola-in-carcere-velabro",
+    "collection": "segreta",
+    "zone": "Forum Boarium & Velabrum",
+    "transit": "Metro B Circo Massimo · Buses to Bocca della Verità",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Merchants' Church, the Forum Boarium and the Mouth of Truth from Outside",
+    "subtitle": "San Nicola in Carcere, Temple of Hercules Victor, Temple of Portunus, Arch of Janus and San Giorgio",
+    "intro": "At the Forum Holitorium and Forum Boarium—ancient Rome's vegetable and cattle markets beside the Tiber—Republican temples still stand intact, or remain literally embedded within the walls of a medieval church.",
+    "stops": [
+      {
+        "title": "1. San Nicola in Carcere (One Church Built over Three Temples)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+San+Nicola+in+Carcere+Roma",
+        "story": "Standing beside the Theatre of Marcellus, this medieval church was erected directly astride <strong>three 3rd-century BC Republican temples</strong> dedicated to Juno Sospita, Janus and Spes.",
+        "highlights": [
+          "<strong>Columns embedded in the outer wall:</strong> Look at the left exterior wall of the church, where six Doric columns of the Temple of Spes remain locked inside the brickwork.",
+          "<strong>An altar in a green porphyry bath:</strong> Step inside to inspect the ancient basin beneath the high altar baldachin."
+        ]
+      },
+      {
+        "title": "2. The Two Intact Temples of the Forum Boarium",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Ercole+Vincitore+Roma",
+        "story": "Cross the street to Piazza della Bocca della Verità. The two 2nd-century BC temples before you survived intact because they were consecrated as Christian churches in the Middle Ages.",
+        "highlights": [
+          "<strong>The circular Temple of Hercules Victor (c. 120 BC):</strong> The <strong>oldest surviving Greek-marble building in Rome</strong>.",
+          "<strong>The rectangular Temple of Portunus:</strong> Dedicated to the Roman god of river harbours."
+        ]
+      },
+      {
+        "title": "3. Arch of Janus, Arch of the Argentarii and San Giorgio in Velabro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=San+Giorgio+in+Velabro+Roma",
+        "story": "Walk 50 metres behind the Bocca della Verità into the hollow of the Velabrum, where legend says the basket carrying Romulus and Remus washed ashore.",
+        "highlights": [
+          "<strong>The erased figures (<em>Damnatio Memoriae</em>) on the Arch of the Argentarii:</strong> Built against the flank of San Giorgio in AD 204. After Emperor Caracalla had his brother Geta and his wife Plautilla murdered, he ordered their likenesses and names chiselled out of the marble—leaving clear empty gaps beside Septimius Severus."
+        ]
+      }
+    ],
+    "tip": "<strong>Skip-the-Queue View:</strong> The Bocca della Verità—the ancient Roman drain cover carved with a river god's face in the portico of Santa Maria in Cosmedin—is clearly visible through the outer iron railings without joining the tourist queue."
+  },
+  {
+    "id": "tour-21",
+    "slug": "eur-monumentale-colosseo-quadrato-laghetto",
+    "collection": "moderna",
+    "zone": "EUR",
+    "transit": "Metro B EUR Palasport or EUR Magliana",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "De Chirico's Metaphysical City: Monumental EUR and the Lake",
+    "subtitle": "Square Colosseum, Palazzo dei Congressi, Basilica of Saints Peter and Paul and Garden of Waterfalls",
+    "intro": "Planned in 1938 under Marcello Piacentini for the 1942 Rome World's Fair (cancelled due to the Second World War) and completed for the 1960 Olympics, EUR is an open-air museum of Rationalist and Metaphysical architecture in white travertine, long admired by Federico Fellini.",
+    "stops": [
+      {
+        "title": "1. Palazzo della Civiltà Italiana (\"Square Colosseum\")",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+della+Civilta+Italiana+EUR+Roma",
+        "story": "Climb the broad steps to the base of this 20th-century architectural icon—now Fendi's headquarters, with its ground floor frequently open for free exhibitions.",
+        "highlights": [
+          "<strong>The numerical code in the arches:</strong> Count the façade openings: <strong>6 vertical tiers</strong> (matching the six letters of <em>B-E-N-I-T-O</em>) and <strong>9 horizontal arches</strong> per row (matching the nine letters of <em>M-U-S-S-O-L-I-N-I</em>).",
+          "<strong>The 28 ground-floor statues:</strong> Placed beneath the outer arcades, they personify the arts, sciences and crafts of Italy, from Heroism and Philosophy to Architecture and Navigation."
+        ]
+      },
+      {
+        "title": "2. Piazza Guglielmo Marconi, Palazzo dei Congressi and La Nuvola",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+dei+Congressi+Piazza+John+Kennedy+Roma",
+        "story": "Cross Piazza Marconi—dominated by Arturo Dazzi's 45-metre sculpted stele—to Adalberto Libera's crisp white Palazzo dei Congressi, and a short distance away observe its dialogue with Massimiliano Fuksas's contemporary \"Cloud\" (<em>La Nuvola</em>).",
+        "highlights": []
+      },
+      {
+        "title": "3. The EUR Lake and the Garden of Waterfalls",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Giardino+delle+Cascate+EUR+Roma",
+        "story": "Finish with an unhurried stroll along the EUR Lake to the Garden of Waterfalls, laid out by landscape architect Raffaele De Vico in 1961 (free admission): symmetrical cascades, natural rockwork and the Hashi footbridge spanning the central waterfall.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Recommended Hours:</strong> Late afternoon through sunset, when the white travertine of the Square Colosseum glows rose-gold and reflects across the lake."
+  },
+  {
+    "id": "tour-22",
+    "slug": "villa-torlonia-parco-falsi-ruderi-civette",
+    "collection": "ville-natura",
+    "zone": "Nomentano",
+    "transit": "Metro B Policlinico or Bologna · Bus 60/62",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The House of the Owls, Mock Ruins and the Moorish Conservatory",
+    "subtitle": "Villa Torlonia: Casina delle Civette, Temple of Saturn, Obelisks and Tournament Field",
+    "intro": "Along Via Nomentana lies Rome's most eccentric estate: formerly owned by the Torlonia banking family—and Mussolini's residence from the 1920s to 1943—its free public park abounds in mock antique temples, obelisks and a Swiss chalet transformed into an esoteric fantasy of owls.",
+    "stops": [
+      {
+        "title": "1. The Casina delle Civette (House of the Owls)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casina+delle+Civette+Villa+Torlonia+Roma",
+        "story": "Begun in the 19th century as a rustic \"Swiss Chalet\", the pavilion was transformed by Prince Giovanni Torlonia Jr.—a reclusive nobleman fascinated by esotericism and nocturnal imagery—into a whimsical private residence filled with stained glass depicting owls, bats, fairies and swans.",
+        "highlights": [
+          "Even strolling free of charge around the exterior in the park reveals its glazed tiled roofs, Art Nouveau loggias, majolica trim and carved owl capitals (interior access requires a museum ticket)."
+        ]
+      },
+      {
+        "title": "2. \"Mock Ruins\", the Temple of Saturn and the Obelisks",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Saturno+Villa+Torlonia+Roma",
+        "story": "Nineteenth-century taste demanded classical ruins in a gentleman's garden. Because Villa Torlonia lacked enough genuine antiquities, architect Giuseppe Jappelli built <strong>brand-new mock ruins already half-collapsed</strong> from day one.",
+        "highlights": [
+          "<strong>Two pink Baveno granite obelisks:</strong> Brought down from Lake Maggiore in 1842 and raised before King Louis-Philippe of France amid elaborate celebrations."
+        ]
+      },
+      {
+        "title": "3. The Moorish Conservatory and Theatre of Villa Torlonia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Serra+Moresca+Villa+Torlonia+Roma",
+        "story": "In the lower grounds of the park, admire the polychrome glass of the Moorish Conservatory inspired by Granada's Alhambra, alongside the artificial grotto where the prince staged the illusion of Polyphemus's cave for his guests.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Return Route Option:</strong> Leaving via the south gate, you can walk through the monumental 1935 campus of <strong>Sapienza University</strong>, anchored by Arturo Martini's bronze Minerva before the Rectorate."
+  },
+  {
+    "id": "tour-23",
+    "slug": "sedia-del-diavolo-ponte-nomentano-montesacro",
+    "collection": "ville-natura",
+    "zone": "Trieste & Montesacro",
+    "transit": "Metro B1 Libia · Conca d'Oro",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Castle-Bridge over the Aniene, the Devil's Chair and the Garden City",
+    "subtitle": "Sedia del Diavolo, Ponte Nomentano and Piazza Sempione (Montesacro)",
+    "intro": "Continuing along Via Nomentana beyond Santa Costanza, you will discover a Roman tomb split in half—which in the Middle Ages became a refuge for sorcerers and alchemists—and one of Italy's most picturesque fortified bridges.",
+    "stops": [
+      {
+        "title": "1. The \"Sedia del Diavolo\" (Tomb of Aelius Callistus)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Elio+Callistio+Roma",
+        "story": "Standing amidst the 1950s apartment blocks of Piazza Elio Callistio (in the Africano quarter) is a monumental funerary edifice from the 2nd century AD. When the façade collapsed during the Middle Ages, the three remaining walls and half-dome took on the silhouette of a giant royal armchair.",
+        "highlights": [
+          "<strong>Why \"the Devil's\"?</strong> At night, shepherds and vagrants lit fires inside the ruin; seen from afar across the dark countryside, that vast armchair glowing red looked like Satan's fiery throne. Moreover, in the 16th century, the sick would scrape dust from its bricks, believing it to hold miraculous healing powers."
+        ]
+      },
+      {
+        "title": "2. Ponte Nomentano and Monte Sacro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Nomentano+Roma",
+        "story": "Descend to the River Aniene to stand before an ancient Roman bridge crowned by a true medieval fortress with Ghibelline battlements. Here, in AD 800, Pope Leo III rode out to meet Charlemagne; and on the small hill beside it (<em>Monte Sacro</em>), in 494 BC, the Roman plebeians staged history's first general strike (the Secession of the Plebs, resolved by Menenius Agrippa's famous fable).",
+        "highlights": []
+      },
+      {
+        "title": "3. Piazza Sempione and the \"Città Giardino Aniene\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Sempione+Roma",
+        "story": "Cross the footbridge into Piazza Sempione, designed in the 1920s by Gustavo Giovannoni—the same architect behind Garbatella—as a modern interpretation of a medieval borough.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Walk in the greenery:</strong> A particularly scenic footpath runs from Ponte Nomentano along the Parco dell'Aniene."
+  },
+  {
+    "id": "tour-24",
+    "slug": "villa-borghese-musei-gratuiti-bilotti-canonica",
+    "collection": "ville-natura",
+    "zone": "Villa Borghese & Parioli",
+    "transit": "Metro A Flaminio or Spagna · Tram 3/19",
+    "budget": "Free",
+    "duration": "2.5 hours",
+    "featured": false,
+    "title": "Two Free Museums in the Park, De Chirico and the Lakeside Temple",
+    "subtitle": "Secret Villa Borghese: Museo Carlo Bilotti (Free), Museo Pietro Canonica (Free) and the Giardino del Lago",
+    "intro": "Inside Villa Borghese lie two splendid municipal museums that are <strong>always free for all visitors</strong> (requiring neither ticket nor reservation), surrounded by secluded Baroque fountains and Neoclassical temples reflected in the water.",
+    "stops": [
+      {
+        "title": "1. Museo Carlo Bilotti at the Orangery (100% Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Carlo+Bilotti+Villa+Borghese+Roma",
+        "story": "Housed in the former Orangery of the Borghese Princes—where Rome's most fashionable 18th-century festivities were held—is the collection donated to the city by patron of the arts Carlo Bilotti.",
+        "highlights": [
+          "<strong>18 works by Giorgio de Chirico:</strong> Including the celebrated <em>Horses on the Seashore</em>, <em>Hector and Andromache</em>, and the large courtyard sculpture <em>Mysterious Archaeologists</em>. The collection also features portraits by <strong>Andy Warhol</strong>, alongside works by Gino Severini and Giacomo Manzù."
+        ]
+      },
+      {
+        "title": "2. Giardino del Lago and the Temple of Aesculapius",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tempio+di+Esculapio+Villa+Borghese+Roma",
+        "story": "A two-minute walk from the Orangery brings you down to the Lake Garden: in 1786, architect Antonio Asprucci created this romantic artificial lake with an Ionic temple at its centre, set on a small island reachable by rowing boat.",
+        "highlights": []
+      },
+      {
+        "title": "3. Museo Pietro Canonica at the \"Fortezzuola\" (100% Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Pietro+Canonica+Villa+Borghese+Roma",
+        "story": "Overlooking Piazza di Siena stands a small crenellated castle—the <em>Fortezzuola</em>, where in the 17th century the Borghese family kept ostriches, peacocks and lions. In 1926, the City of Rome granted it as a lifelong home and studio to the eminent sculptor Pietro Canonica.",
+        "highlights": [
+          "<strong>The private first-floor apartment:</strong> Preserved intact with antique Piedmontese furnishings and red velvets, alongside the remarkable studio filled with statues of Russian tsars, kings of England, and \"Scudela\", the celebrated mule of the Alpine troops."
+        ]
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Tuesday to Sunday between 10:00 and 16:00, when both free museums are open."
+  },
+  {
+    "id": "tour-25",
+    "slug": "flaminio-piccola-londra-auditorium-maxxi",
+    "collection": "moderna",
+    "zone": "Flaminio",
+    "transit": "Tram 2 Flaminio · Metro A Flaminio",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "Little London, Renzo Piano's \"Armadillo\" and the Futurist Bridge",
+    "subtitle": "Flaminio Quarter: Little London, Auditorium Parco della Musica, MAXXI (Piazza) and Ponte della Musica",
+    "intro": "Step into Rome at its most international and contemporary: beginning in a secluded lane reminiscent of Notting Hill before exploring architectural landmarks by Renzo Piano, Pier Luigi Nervi and Zaha Hadid.",
+    "stops": [
+      {
+        "title": "1. \"Little London\" (Via Bernardo Celentano)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Bernardo+Celentano+Roma",
+        "story": "At Via Flaminia 287, a wrought-iron gate—open to pedestrians during the day—leads into a private cobbled lane. In 1909, Rome's Anglo-Italian mayor Ernesto Nathan sought to recreate a corner of London here: pastel-painted cottages of no more than two storeys, stone entrance steps and wooden front doors.",
+        "highlights": []
+      },
+      {
+        "title": "2. Auditorium Parco della Musica and the Palazzetto dello Sport",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Auditorium+Parco+della+Musica+Roma",
+        "story": "Stroll freely through the open-air cavea of Renzo Piano's Auditorium. During excavations in 1995, the remains of a large Roman agricultural villa from the 6th century BC came to light; Piano incorporated them between the three lead-clad concert halls—nicknamed the \"beetles\" or \"lutes\"—complete with a small archaeological museum open free of charge.",
+        "highlights": []
+      },
+      {
+        "title": "3. The MAXXI Piazza (Zaha Hadid) and the Ponte della Musica",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=MAXXI+Via+Guido+Reni+Roma",
+        "story": "Walk free of charge across the expansive outdoor courtyard of the MAXXI to admire the sweeping, cantilevered volumes designed by Zaha Hadid, and finish on the gleaming white Ponte della Musica spanning the Tiber.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Borghetto Flaminio Market:</strong> If you visit on a Sunday morning, Piazza della Marina also hosts the neighbourhood's long-standing vintage market."
+  },
+  {
+    "id": "tour-26",
+    "slug": "piccolo-aventino-san-saba-santa-balbina",
+    "collection": "segreta",
+    "zone": "San Saba & Aventine",
+    "transit": "Metro B Piramide or Circo Massimo",
+    "budget": "Free",
+    "duration": "1.5 - 2 hours",
+    "featured": false,
+    "title": "The Little Aventine: the Church of the Eastern Monks and Ancient Rome's Firefighters",
+    "subtitle": "Basilica of San Saba, San Saba Residential Quarter and Santa Balbina",
+    "intro": "Between the Baths of Caracalla and the Pyramid lies a diminutive hill—the \"Little Aventine\"—overlooked by 99% of visitors, home to a porticoed medieval church and a tranquil district that feels like a Tuscan village.",
+    "stops": [
+      {
+        "title": "1. Basilica of San Saba and the \"Fourth Nave\"",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Saba+Roma",
+        "story": "Founded in the 7th century by monks fleeing Palestine. Cross the garden through the medieval porch and step inside: you will find 24 mismatched ancient columns and an intact Cosmatesque pavement dating from 1205.",
+        "highlights": [
+          "<strong>The mysterious \"fourth nave\" on the left:</strong> Rather than three symmetrical aisles, the church features an extra fourth aisle on the left, adorned with 13th-century frescoes recounting the legend of St Nicholas throwing three bags of gold through a window to save three impoverished girls from prostitution—the origin of the Father Christmas legend.",
+          "<strong>The Sarcophagus of the Spouses in the outer portico.</strong>"
+        ]
+      },
+      {
+        "title": "2. Piazza Gian Lorenzo Bernini and the Cottages of San Saba",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Gian+Lorenzo+Bernini+Roma",
+        "story": "Stroll along Via di San Saba and Piazza Bernini: this was Rome's first public housing estate, designed by architect Quadrio Pirani between 1907 and 1914 with red-brick cottages, hanging gardens and external staircases.",
+        "highlights": []
+      },
+      {
+        "title": "3. Basilica of Santa Balbina (The 4th-Century Senatorial Hall)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Balbina+all'Aventino+Roma",
+        "story": "Perched above the Baths of Caracalla, this remarkably ancient church began life as the reception hall of an opulent 4th-century AD Roman <em>domus</em>.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Coffee break:</strong> Take a seat at the outdoor tables beneath the trees in Piazza Gian Lorenzo Bernini for absolute quiet in the heart of Rome."
+  },
+  {
+    "id": "tour-27",
+    "slug": "parco-della-caffarella-ninfeo-di-egeria",
+    "collection": "ville-natura",
+    "zone": "Appio Latino & Caffarella",
+    "transit": "Metro A Colli Albani or Furio Camillo",
+    "budget": "Free",
+    "duration": "2 - 2.5 hours",
+    "featured": false,
+    "title": "The Valley of the Sheep Inside Rome: the Nymphaeum of Egeria and the Temple-Church",
+    "subtitle": "Parco della Caffarella: Casale della Vaccareccia, Nymphaeum of Egeria and Sant'Urbano alla Caffarella",
+    "intro": "Just minutes from San Giovanni and Metro A Colli Albani, you can step into an agricultural valley unchanged since the 19th century, where sheep still graze beside 2nd-century AD temples and nymphaea.",
+    "stops": [
+      {
+        "title": "1. Entrance at Largo Pietro Tacchi Venturi and Casale della Vaccareccia",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casale+della+Vaccareccia+Parco+della+Caffarella+Roma",
+        "story": "Walk into the Caffarella Valley—the ancient <em>Pagus Triopius</em>, the rural estate of the wealthy Greek magnate Herodes Atticus around AD 150. You will pass the Casale della Vaccareccia, featuring a 13th-century medieval tuff tower where ricotta and pecorino cheese are still made today.",
+        "highlights": []
+      },
+      {
+        "title": "2. The Nymphaeum of Egeria",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ninfeo+di+Egeria+Parco+della+Caffarella+Roma",
+        "story": "Following the level path beside the Almone stream, you reach a grand 2nd-century AD brick artificial grotto fed by a mineral spring, where the headless reclining statue of the river god Almone still rests.",
+        "highlights": []
+      },
+      {
+        "title": "3. The Constantinian Columbarium and Sant'Urbano",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colombario+Costantiniano+Caffarella+Roma",
+        "story": "Admire the red-brick and white-marble Temple of Ceres and Faustina—converted in the Middle Ages into the church of Sant'Urbano—and the picturesque two-toned Roman brick mausoleum standing beside the brook.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Comfortable footwear:</strong> The Caffarella paths are flat and unpaved; simply avoid visiting immediately after heavy rain."
+  },
+  {
+    "id": "tour-28",
+    "slug": "via-piccolomini-gianicolo-nord-passetto-di-borgo",
+    "collection": "segreta",
+    "zone": "Gianicolo & Borgo",
+    "transit": "Metro A Ottaviano · Bus 982 / 870",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Infinite Perspective of the Vatican, Borgo Pio and the Papal Passetto",
+    "subtitle": "Via Piccolomini, Northern Gianicolo (Monument to Anita Garibaldi) and Borgo Pio / Passetto di Borgo",
+    "intro": "Begin with Rome's most uncanny optical illusion—where St Peter's Dome appears to grow larger the further you walk away—before descending into the medieval lanes where popes fled during sieges.",
+    "stops": [
+      {
+        "title": "1. The Optical Illusion of Via Niccolò Piccolomini",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Niccolo+Piccolomini+Roma",
+        "story": "Make your way to the top of Via Piccolomini behind the Gianicolo. Looking down the street, St Peter's Dome appears colossal, filling the sky between the apartment blocks. Now <em>walk slowly towards the belvedere</em>: the closer you get to the dome, the smaller it looks; the further back you step, the larger it swells (a trick of visual perception known as the <em>Ponzo illusion</em>, created by the framing of the buildings on either side).",
+        "highlights": []
+      },
+      {
+        "title": "2. Gianicolo Promenade, the Manfredi Lighthouse and Anita Garibaldi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Faro+del+Gianicolo+Roma",
+        "story": "Continue across the northern Gianicolo to see the equestrian monument to Anita Garibaldi, pistol in hand and infant in her arms (her remains rest in the crypt beneath the horse), alongside a genuine white <strong>maritime lighthouse</strong> thirty kilometres from the sea, gifted in 1911 by Italian emigrants in Argentina.",
+        "highlights": []
+      },
+      {
+        "title": "3. The Passetto di Borgo and Borgo Pio",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Passetto+di+Borgo+Roma",
+        "story": "Descend on foot towards Borgo Pio, skirting the <strong>Passetto di Borgo</strong>: the 800-metre fortified corridor atop the walls linking the Vatican Palaces to Castel Sant'Angelo, through which Pope Clement VII fled in his nightshirt in 1527 as the Landsknechts massacred the Swiss Guard.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>An unmissable experiment:</strong> Walk Via Piccolomini slowly from the start of the street towards the belvedere while keeping your eyes on the dome—the optical illusion is genuinely astonishing."
+  },
+  {
+    "id": "tour-29",
+    "slug": "museo-napoleonico-via-dei-coronari-ponte-sant-angelo",
+    "collection": "segreta",
+    "zone": "Ponte & Navona",
+    "transit": "Bus Ponte Umberto I · Lungotevere",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "Two Free Museums Near Piazza Navona: Napoleon and the 16th-Century Popes",
+    "subtitle": "Museo Napoleonico (Free), Ponte Sant'Angelo (Bernini), Via dei Coronari and Santa Maria dell'Anima",
+    "intro": "Did you know that Napoleon Bonaparte's descendants lived and died in Rome, bequeathing a palazzo full of imperial memorabilia to the city—open free of charge? From there, explore the street of antique dealers and the bridge of angels.",
+    "stops": [
+      {
+        "title": "1. Museo Napoleonico at Palazzo Primoli (100% Free)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo+Napoleonico+Piazza+di+Ponte+Umberto+I+Roma",
+        "story": "Napoleon himself never set foot in Rome—even though he proclaimed it the \"Second City of the Empire\" and styled his son \"King of Rome\"—yet after Waterloo, the Pope was the only European sovereign to welcome his mother Letizia, his brothers and his grandchildren. His great-grandson Giuseppe Primoli donated the entire collection to the City of Rome.",
+        "highlights": [
+          "Napoleon's personal snuffbox, the plaster cast of Paolina Borghese's breast, coronation mantles, and historic state rooms with 18th-century painted ceilings."
+        ]
+      },
+      {
+        "title": "2. Via dei Coronari and Santa Maria dell'Anima",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+dei+Coronari+Roma",
+        "story": "Walk the length of Via dei Coronari—where rosary chaplets (<em>corone</em>) were sold in the Middle Ages to pilgrims bound for St Peter's—spot the <em>Immagine di Ponte</em> shrine designed by Antonio da Sangallo on the street corner, and step inside the German church of <strong>Santa Maria dell'Anima</strong>, burial place of the last non-Italian pope before John Paul II: the Dutch Adrian VI, who died in 1523.",
+        "highlights": []
+      },
+      {
+        "title": "3. The 10 Angels of Ponte Sant'Angelo (Bernini's Final Work)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Sant'Angelo+Roma",
+        "story": "Cross Emperor Hadrian's Roman bridge (AD 134), transformed by a seventy-year-old Bernini into a \"Via Crucis suspended over the water\" with ten marble angels bearing the instruments of the Passion: the column, nails, sponge, dice and veil.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Historic gelato:</strong> At the start of Via dei Coronari stands the scenic staircase of Monte Giordano, home to the celebrated Gelateria del Teatro."
+  },
+  {
+    "id": "tour-30",
+    "slug": "san-paolo-fuori-le-mura-abbazia-tre-fontane",
+    "collection": "segreta",
+    "zone": "Ostiense & EUR North",
+    "transit": "Metro B Basilica San Paolo · Laurentina",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Basilica of 266 Popes, the Miraculous Springs and the Chocolate Abbey",
+    "subtitle": "St Paul Outside the Walls (Cloister) and the Abbey of Tre Fontane",
+    "intro": "South of Ostiense lie two monumental, deeply atmospheric sites with free entry: Rome's second-largest basilica—home to the famous prophecy of the papal portraits—and a quiet valley of eucalyptus trees where Trappist monks brew beer and make chocolate.",
+    "stops": [
+      {
+        "title": "1. Basilica of St Paul Outside the Walls",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+Papale+San+Paolo+fuori+le+Mura+Roma",
+        "story": "Pass through the quadriporticus of 150 white columns and step inside: the sight of 80 monolithic columns reflected in the mirror-polished marble floor is breathtaking.",
+        "highlights": [
+          "<strong>The medallions of every Pope in history:</strong> Running along the upper cornice are mosaic portraits of all 266 popes from St Peter to Pope Francis (illuminated by a spotlight). According to Roman popular legend, when no empty spaces remain for new portraits, the world will end.",
+          "<strong>Water carved in marble on the holy water stoups:</strong> Just inside the entrance, examine the base of the stoups: a sculpted child reaches out to touch the water, and the trembling reflection of his hand beneath the surface is carved directly into the marble."
+        ]
+      },
+      {
+        "title": "2. The Abbey of Tre Fontane (Site of St Paul's Martyrdom)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Abbazia+delle+Tre+Fontane+Roma",
+        "story": "A short distance from St Paul's—and also reachable via Metro B Laurentina—nestled in a eucalyptus grove planted in the 19th century to combat malaria, stands a medieval abbey enclosing three separate churches (free admission).",
+        "highlights": [
+          "<strong>The three shrines of the fountains:</strong> Inside the church at the end of the avenue (San Paolo alle Tre Fontane), alongside two vast ancient Roman floor mosaics, stand the three spots where legend says St Paul's severed head bounced three times, causing three springs to gush forth—one warm, one tepid and one cold."
+        ]
+      }
+    ],
+    "tip": "<strong>The Monks' Shop:</strong> At the entrance to the Abbey of Tre Fontane is a small shop where the Trappist monks sell their renowned eucalyptus liqueur, artisanal chocolate and Tre Fontane Trappist beer."
+  },
+  {
+    "id": "tour-31",
+    "slug": "ponte-milvio-foro-italico-stadio-dei-marmi",
+    "collection": "moderna",
+    "zone": "Rome North & Foro Italico",
+    "transit": "Tram 2 Piazza Mancini",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Bridge of Battles, the Stadio dei Marmi and the Monolithic Obelisk",
+    "subtitle": "Ponte Milvio, Foro Italico and Stadio dei Marmi",
+    "intro": "North along the Tiber: the Roman bridge of 109 BC where in AD 312 the course of Western history changed forever—at the Battle of the Milvian Bridge between Constantine and Maxentius—and, directly opposite, the monumental Carrara-marble and black-and-white mosaic sports complex of the Foro Italico.",
+    "stops": [
+      {
+        "title": "1. Ponte Milvio and the Valadier Tower",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ponte+Milvio+Roma",
+        "story": "This was the northern gateway into Rome for travellers arriving along the Via Flaminia and Via Cassia. Its central travertine arches are still the originals from 109 BC. Here Constantine saw the vision of the cross in the sky (<em>\"In hoc signo vinces\"</em>) and defeated Maxentius, who drowned in the Tiber.",
+        "highlights": []
+      },
+      {
+        "title": "2. Piazzale dell'Impero and the Foro Italico Mosaics",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Viale+del+Foro+Italico+Obelisco+Roma",
+        "story": "Cross the bridge and walk from the 36-metre Carrara marble monolith—the largest block ever quarried from the Apuan Alps, transported by sea and up the Tiber by 36 oxen in 1932—along an avenue paved with vast black-and-white mosaics inspired by Ostia Antica.",
+        "highlights": []
+      },
+      {
+        "title": "3. Stadio dei Marmi (Pietro Del Debbio, 1932)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Stadio+dei+Marmi+Roma",
+        "story": "An athletics stadium completely open to the public free of charge, set against the green slopes of Monte Mario and ringed by <strong>60 colossal four-metre-tall statues of athletes</strong>, each donated by a different Italian province.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Spot your favourite Italian province:</strong> Beneath the plinth of each of the 60 statues around the track is carved the name of the Italian city that donated it—from Agrigento to Bolzano."
+  },
+  {
+    "id": "tour-32",
+    "slug": "pigneto-pasolini-acquedotto-mandrione-torpignattara",
+    "collection": "moderna",
+    "zone": "Pigneto & Torpignattara",
+    "transit": "Metro C Pigneto · Tram 5/14",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Rome of Pasolini and De Sica: the Mandrione Aqueduct, Pigneto and Murals",
+    "subtitle": "Pigneto Pedestrian Zone, Termini Railway Cooperative Cottages, Via del Mandrione and Torpignattara",
+    "intro": "Immediately beyond Porta Maggiore lies the heartland of Italian Neorealist cinema and Pier Paolo Pasolini's Rome: 1920s railway workers' cottages, the arches of the Acquedotto Felice that sheltered post-war displaced families, and an imperial mausoleum that gave its name to an entire neighbourhood.",
+    "stops": [
+      {
+        "title": "1. The Footbridge, Via Fanfulla da Lodi and the Railway Workers' Cottages",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+Fanfulla+da+Lodi+Pigneto+Roma",
+        "story": "Cross the famous little iron bridge over the railway cutting—where Roberto Rossellini filmed the iconic scene of <em>Rome, Open City</em>—and wander among the colourful Art Nouveau cottages built in the 1920s by the Termini Railway Workers' Cooperative.",
+        "highlights": [
+          "<strong>Via Fanfulla da Lodi 5 (Bar Necci):</strong> Here Pier Paolo Pasolini shot <em>Accattone</em> in 1961—and on the surrounding façades you will find striking street-art portraits dedicated to him and his characters."
+        ]
+      },
+      {
+        "title": "2. Via del Mandrione (The Inhabited Aqueduct Arches)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+del+Mandrione+Roma",
+        "story": "Turn onto Via del Mandrione, a narrow lane running for kilometres wedged between the railway line and the arches of the Acquedotto Felice (1585) and the Aqua Claudia. After the bombing of San Lorenzo on 19 July 1943, hundreds of homeless families bricked up the aqueduct arches to turn them into tiny dwellings—traces of coloured plaster and house numbers are still visible on the arches today. Fellini filmed <em>Nights of Cabiria</em> and <em>La Dolce Vita</em> here.",
+        "highlights": []
+      },
+      {
+        "title": "3. Mausoleum of St Helena (The \"Tor Pignattara\")",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mausoleo+di+Sant'Elena+Via+Casilina+Roma",
+        "story": "Along Via Casilina lies the archaeological park (free admission to both the outer park and the museum). Why is the district called \"Torpignattara\"? Look up at the collapsed dome of the colossal Mausoleum of Helena (Constantine's mother, AD 320): to lighten the vault's weight, Roman engineers embedded hundreds of empty terracotta amphorae—known in Rome as <strong>\"pignatte\"</strong>—into the concrete. When the dome fractured, all the pots became exposed, and locals christened it <em>Torre delle Pignatte → Torpignattara</em>.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Street-art trail:</strong> Between Via Ciro da Urbino and Largo dei Savorgnan in Torpignattara you will find some of Rome's finest monumental murals, by Sten & Lex, Agostino Iacurci and Carlos Atoche."
+  },
+  {
+    "id": "tour-33",
+    "slug": "palazzo-barberini-scale-santa-maria-maggiore-segreti",
+    "collection": "segreta",
+    "zone": "Esquilino & Barberini",
+    "transit": "Metro A Barberini or Termini",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Russian Church Hidden in a Garden, 5th-Century Mosaics and the Capuchins",
+    "subtitle": "Sant'Antonio Abate (Medieval Portal), Santa Maria Maggiore (Secrets), Santa Pudenziana and Via Veneto",
+    "intro": "Even around a landmark as famous as Santa Maria Maggiore, hidden details elude 99% of passers-by: a spiral staircase without a central column, a cannon repurposed as a monument, and a Russian iconostasis behind closed doors.",
+    "stops": [
+      {
+        "title": "1. Bernini's Staircase at Palazzo Barberini (Free Access)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+Barberini+Via+delle+Quattro+Fontane+Roma",
+        "story": "Enter the garden and atrium of Palazzo Barberini (Via delle Quattro Fontane 13) free of charge. Flanking the portico are two monumental staircases in direct dialogue: on the left, <strong>Gian Lorenzo Bernini's Square Grand Staircase</strong>; on the right, <strong>Francesco Borromini's dizzying Oval Spiral Staircase</strong> with paired columns.",
+        "highlights": []
+      },
+      {
+        "title": "2. Fountain of the Bees and the Church of Sant'Isidoro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+delle+Api+Piazza+Barberini+Roma",
+        "story": "At the corner of Piazza Barberini and Via Veneto stands a small open-shell fountain with three sculpted bees created by Bernini in 1644 as a drinking trough for horses. Romans were initially furious because Bernini had inscribed it as built \"in the 22nd year of Urban VIII's pontificate\", when the Pope was still in his 21st year—and sure enough, Urban VIII died just days before reaching his 22nd.",
+        "highlights": []
+      },
+      {
+        "title": "3. The 3 Free Secrets of Santa Maria Maggiore",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+Papale+di+Santa+Maria+Maggiore+Roma",
+        "story": "Heading back towards the Esquiline Hill, pause inside Santa Maria Maggiore to seek out three overlooked details.",
+        "highlights": [
+          "<strong>Bernini's modest floor slab:</strong> The great Gian Lorenzo Bernini has no grand tomb, only a simple marble slab on the step to the right of the high altar inscribed: <em>\"The noble Bernini family here awaits the Resurrection\"</em>.",
+          "<strong>The first gold from the Americas overhead:</strong> Giuliano da Sangallo's gilded coffered ceiling was leafed with the very first shipment of gold brought back from the Americas by Christopher Columbus, presented to Pope Alexander VI Borgia by Ferdinand and Isabella of Spain.",
+          "<strong>The cannon behind the apse:</strong> Standing upright behind the basilica is a column that is, in reality, the barrel of a 16th-century siege cannon."
+        ]
+      }
+    ],
+    "tip": "<strong>Curiosity beside the piazza:</strong> Look closely at the Romanesque white-marble portal of the Russian church of <em>Sant'Antonio Abate</em>: every 17 January in centuries past, all of Rome brought its pets, horses and pigs here to be blessed."
+  },
+  {
+    "id": "tour-34",
+    "slug": "mausoleo-di-augusto-palazzo-borghese-meridiana",
+    "collection": "segreta",
+    "zone": "Campo Marzio",
+    "transit": "Metro A Spagna or Flaminio",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Fourth Hill of the Republic, the Mausoleum of Augustus and the Ara Pacis",
+    "subtitle": "Piazza Augusto Imperatore, San Rocco, Via di Ripetta, Palazzo Borghese (\"The Harpsichord\") and San Lorenzo in Lucina",
+    "intro": "In the northern Campus Martius, Emperor Augustus built his monumental dynastic pantheon alongside a sundial the size of three football pitches—whose gnomon was the obelisk now standing in Piazza di Montecitorio.",
+    "stops": [
+      {
+        "title": "1. Piazza Augusto Imperatore (Newly Lowered Archaeological Plaza)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+Augusto+Imperatore+Roma",
+        "story": "Step down into the newly inaugurated pedestrian square excavated to the 1st-century BC ground level around the <strong>Mausoleum of Augustus</strong>—the largest circular tomb of the ancient world, which served as a Colonna fortress in the Middle Ages, a bullfighting arena in the 18th century, and a concert hall in the 20th.",
+        "highlights": [
+          "<strong>The complete text of the Res Gestae on the Ara Pacis wall:</strong> Cast in bronze along the outer travertine wall facing Via di Ripetta is the entire political testament of Emperor Augustus."
+        ]
+      },
+      {
+        "title": "2. The Courtyard of Palazzo Borghese (\"The Harpsichord\")",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Largo+della+Fontanella+di+Borghese+Roma",
+        "story": "Known to Romans as \"one of the four wonders of Rome\" for its harpsichord-shaped floor plan. Peer into the courtyard framed by paired granite columns: at the far end lies the <strong>Bath of Venus</strong>, a Baroque nymphaeum filled with ancient statues that can be admired free of charge.",
+        "highlights": []
+      },
+      {
+        "title": "3. San Lorenzo in Lucina and the Sundial of Augustus",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Piazza+di+San+Lorenzo+in+Lucina+Roma",
+        "story": "In Piazza di San Lorenzo in Lucina, step inside the basilica to see Bernini's bust of physician Gabriele Fonseca—leaning out from his niche clutching his chest. Then continue to <strong>Piazza di Montecitorio</strong>: the Egyptian obelisk before the Chamber of Deputies was brought here by Augustus in 10 BC as the pointer of the <em>Horologium Augusti</em>, and on Augustus's birthday, 23 September, the shadow of its tip fell directly onto the altar of the Ara Pacis.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Hidden detail:</strong> Near Via della Lupa and Piazza del Parlamento, in the basement of a courtyard at Via di Campo Marzio 47, the bronze meridian line engraved with the Greek letters of Augustus's zodiac still lies beneath the street."
+  },
+  {
+    "id": "tour-35",
+    "slug": "galleria-sciarra-santa-maria-in-via-sant-agostino",
+    "collection": "segreta",
+    "zone": "Trevi & Campo Marzio",
+    "transit": "Metro A Barberini · Bus Via del Corso",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Courtyard of 500 Ancient Statues, Galleria Sciarra and the Acqua Vergine",
+    "subtitle": "Galleria Sciarra, Hall of the Acqua Vergine (Vicus Caprarius) and Palazzo Altemps / Sant'Apollinare",
+    "intro": "Just fifty metres from the crowds of the Trevi Fountain lies a fully frescoed Art Nouveau courtyard that almost nobody enters, because from the street it looks like the private lobby of an office building.",
+    "stops": [
+      {
+        "title": "1. Galleria Sciarra (The Secret Art Nouveau Salon)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Sciarra+Via+Marco+Minghetti+Roma",
+        "story": "Enter via the pedestrian passage off Via Marco Minghetti (open free of charge during office hours). Built in 1885 for Prince Maffeo Barberini Colonna di Sciarra, it is crowned by an iron-and-glass skylight in pure <em>Art Nouveau</em> style.",
+        "highlights": [
+          "<strong>The Glorification of Womanhood:</strong> All the interior walls were painted by Giuseppe Cellini in 1888 as a tribute to late-19th-century bourgeois virtues (<em>Modest, Sober, Strong, Humble, Prudent, Patient, Just</em>) alongside scenes of everyday life—courtship, music, dining and gardening."
+        ]
+      },
+      {
+        "title": "2. Church of Santa Maria in Via (The Miraculous Well)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+in+Via+Roma",
+        "story": "A stone's throw from Largo Chigi. Step into the first chapel on the right: a small tap still draws water from an ancient well that miraculously overflowed in 1256, floating up a roof tile painted with the face of the Virgin Mary.",
+        "highlights": []
+      },
+      {
+        "title": "3. Basilica of Sant'Agostino (Raphael and Guercino) and the Sow Fountain",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Via+della+Scrofa+Roma",
+        "story": "Inside the Basilica of Sant'Agostino—beyond Caravaggio's celebrated <em>Madonna of the Pilgrims</em>—look at the third pier on the left of the nave for the powerful fresco of the <strong>Prophet Isaiah painted by Raphael</strong>. Stepping out onto Via della Scrofa, look for the small 16th-century marble fountain of a sow set into the wall at the corner of Via dei Portoghesi, which gave the entire street its name.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Recommended hours:</strong> Monday to Friday (9:00–19:00) to find the gates of Galleria Sciarra open."
+  },
+  {
+    "id": "tour-36",
+    "slug": "valle-giulia-valle-dei-platani-villa-borghese",
+    "collection": "ville-natura",
+    "zone": "Valle Giulia & Parioli",
+    "transit": "Tram 3 / 19 Belle Arti",
+    "budget": "Free",
+    "duration": "2.5 hours",
+    "featured": false,
+    "title": "The English-Style Borghese Estate, the Casina di Raffaello and the Arco Oscuro",
+    "subtitle": "Villa Giulia (Forecourt and Outer Nymphaeum), Arco Oscuro, Secret Garden and the National Gallery",
+    "intro": "In the Valle Giulia, between Parioli and Villa Borghese, 16th-century popes laid out their summer pleasure villas fed by the waters of the Acqua Vergine.",
+    "stops": [
+      {
+        "title": "1. The Fountain of Pope Julius III and the Arco Oscuro",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Villa+Giulia+Piazzale+di+Villa+Giulia+Roma",
+        "story": "At the corner of Via Flaminia and Viale delle Belle Arti, admire the public fountain commissioned by Pope Julius III to quench travellers' thirst, then climb to Piazzale di Villa Giulia before the villa designed by Vignola, Vasari and Michelangelo.",
+        "highlights": []
+      },
+      {
+        "title": "2. The Bruno Zevi Staircase and the Lions of the National Gallery",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Galleria+Nazionale+d'Arte+Moderna+e+Contemporanea+Roma",
+        "story": "Walk along Viale delle Belle Arti past the Foreign Academies (British, Japanese and Belgian) to the monumental staircase of the National Gallery, designed by Cesare Bazzani for the 1911 International Exhibition.",
+        "highlights": []
+      },
+      {
+        "title": "3. The Valley of the Plane Trees and the Aviary Sundial",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Valle+dei+Platani+Villa+Borghese+Roma",
+        "story": "Enter the oldest, wildest corner of Villa Borghese: the <em>Valle dei Platani</em>, where eleven towering plane trees were planted personally by Cardinal Scipione Borghese in <strong>1608</strong>—making them over 400 years old—and climb up to the Secret Gardens and the Aviary Pavilion with its Baroque copper cages.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>First Sunday of the month:</strong> If you take this walk on the first Sunday of the month, admission to the National Etruscan Museum at Villa Giulia—home to the famous <em>Sarcophagus of the Spouses</em> and Ammannati's <em>Nymphaeum</em>—is completely free."
+  },
+  {
+    "id": "tour-37",
+    "slug": "monte-mario-belvedere-zodiaco-primo-meridiano",
+    "collection": "ville-natura",
+    "zone": "Monte Mario",
+    "transit": "Bus 913 / 990 · Balduina FL3 Station",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Highest Roof of Rome, Italy's Prime Meridian and Villa Mellini",
+    "subtitle": "Monte Mario: Belvedere dello Zodiaco, Parco di Monte Mario and Church of Santa Maria del Rosario",
+    "intro": "Ascend Rome's highest natural point (139 metres above sea level): the medieval <em>Mons Malus</em>, where pilgrims arriving from Northern Europe caught their very first glimpse of the Eternal City.",
+    "stops": [
+      {
+        "title": "1. The Belvedere dello Zodiaco and the Prime Meridian Tower",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Viale+del+Parco+Mellino+Monte+Mario+Roma",
+        "story": "From the panoramic terrace at the top of Viale del Parco Mellini, a sweeping 180-degree view unfolds beneath your feet, stretching from the Castelli Romani hills to Mount Soratte. Directly behind you stands Villa Mellini (1470), home to the Astronomical Observatory.",
+        "highlights": [
+          "<strong>The Rome Meridian:</strong> Before the Greenwich Meridian was adopted worldwide, all Italian geographical maps and the Italian Navy calculated 0° longitude from the exact tower of Villa Mellini above you."
+        ]
+      },
+      {
+        "title": "2. Church of Santa Maria del Rosario at Monte Mario",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+di+Santa+Maria+del+Rosario+Via+Trionfale+Roma",
+        "story": "Descending along the scenic Via Trionfale, pause on the double-ramped forecourt of this seventeenth-century church (where the composer Franz Liszt once stayed): it offers one of the quietest and most evocative balconies overlooking St Peter's Dome.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Recommended time:</strong> On crisp days with a northern <em>tramontana</em> wind, you can clearly see both the sea to the west and the snow-capped peaks of the Apennines to the east."
+  },
+  {
+    "id": "tour-38",
+    "slug": "chiesa-del-gesu-largo-argentina-palazzo-spada",
+    "collection": "segreta",
+    "zone": "Pigna & Regola",
+    "transit": "Tram 8 (Arenula) · Buses to Piazza Venezia",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "Borromini's Perspective Gallery, Palazzo Spada and the Masterpieces of Il Gesù",
+    "subtitle": "Palazzo Spada (Courtyard), Church of the Gesù and Largo di Torre Argentina",
+    "intro": "Between Largo Argentina and Piazza Capo di Ferro, we explore the exact spot where Julius Caesar was assassinated, the most dramatic three-dimensional ceiling of the Baroque era, and Borromini's celebrated optical-illusion colonnade.",
+    "stops": [
+      {
+        "title": "1. The Church of the Gesù (The Fresco That \"Spills\" from the Ceiling)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chiesa+del+Gesu+Piazza+del+Gesu+Roma",
+        "story": "The mother church of the Jesuit order worldwide. Look up at the nave ceiling painted by Baciccio in 1679: the painted figures of the damned spill out beyond the gilded frame, casting real stucco shadows across the vault.",
+        "highlights": [
+          "<strong>The 17:30 Theatrical Machinery:</strong> In the Chapel of St Ignatius (left transept, designed by Andrea Pozzo with the largest block of lapis lazuli in the world), every day at 17:30 to the sound of Baroque music, the large altarpiece painting mechanically descends into the floor, revealing the silver and gold statue of the Saint."
+        ]
+      },
+      {
+        "title": "2. Largo di Torre Argentina (Where Julius Caesar Fell)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Largo+di+Torre+Argentina+Roma",
+        "story": "Look across the eastern side of the Sacred Area (along Via di San Nicola de' Cesarini, right behind the circular Temple B with its columns): that square plinth of tuff blocks beneath the pine tree was the <strong>Curia of Pompey</strong>, where on 15 March 44 BC Julius Caesar was stabbed 23 times by Brutus and Cassius.",
+        "highlights": []
+      },
+      {
+        "title": "3. Courtyard of Palazzo Spada (Piazza Capo di Ferro)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo+Spada+Piazza+Capo+di+Ferro+Roma",
+        "story": "Step free of charge into the entrance hall and sixteenth-century courtyard of Palazzo Spada (seat of the Council of State), richly adorned with stucco reliefs and statues. Through the glass door on the left side of the courtyard, you can glimpse the famous <strong>Perspective Gallery by Borromini</strong>: a corridor that appears 37 metres long with a life-size statue at the far end, yet measures only <strong>8 metres</strong> in length, with a statue barely <strong>60 centimetres</strong> tall.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Why is Piazza del Gesù always so windy?</strong> Roman legend tells of a day when the Devil and the Wind were strolling together: the Devil told the Wind, <em>\"Wait for me outside a moment while I pop into church\"</em>—and never came back out."
+  },
+  {
+    "id": "tour-39",
+    "slug": "villa-doria-pamphilj-casino-bel-respiro-porta-san-pancrazio",
+    "collection": "ville-natura",
+    "zone": "Monteverde & Janiculum",
+    "transit": "Bus 44 / 75 / 870 to Porta San Pancrazio",
+    "budget": "Free",
+    "duration": "2.5 hours",
+    "featured": false,
+    "title": "The Versailles of Rome and Algardi's Casino",
+    "subtitle": "Villa Doria Pamphilj: Casino del Bel Respiro, Lily Fountain, Arch of the Four Winds and Chapel",
+    "intro": "Spanning 184 hectares, this is Rome's largest historic park (always free admission). In 1644, Pope Innocent X Pamphilj commissioned this grand state residence here, clad in ancient bas-reliefs and surrounded by secret Italianate gardens.",
+    "stops": [
+      {
+        "title": "1. Entrance via Porta San Pancrazio and the Arch of the Four Winds",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arco+dei+Quattro+Venti+Villa+Pamphilj+Roma",
+        "story": "Enter through Porta San Pancrazio (where Goffredo Mameli and the young volunteers of Garibaldi and Mazzini's Roman Republic fought heroically in 1849) and pass beneath the Arch of the Four Winds.",
+        "highlights": []
+      },
+      {
+        "title": "2. The Casino del Bel Respiro (Alessandro Algardi, 1644)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casino+del+Bel+Respiro+Villa+Pamphilj+Roma",
+        "story": "Today an official reception residence of the Prime Minister's Office, its <strong>Italianate Secret Gardens</strong>—featuring clipped hedges sculpted into the shape of a dove holding an olive branch (the Pamphilj coat of arms)—and its exterior facades encrusted with hundreds of Roman statues and sarcophagi are completely open to the public free of charge.",
+        "highlights": []
+      },
+      {
+        "title": "3. Fountain of Venus, Fountain of Cupid and Valley of the Deer",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fontana+del+Giglio+Villa+Pamphilj+Roma",
+        "story": "Follow the cascading waters of the Lily Fountain (Fontana del Giglio) down to the great lake with its tortoises and eighteenth-century navigable canal.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Bonus at Porta San Pancrazio:</strong> Inside Porta San Pancrazio itself is the <strong>Museum of the Roman Republic and Garibaldian Memory</strong>, another of Rome's 8 municipal museums with <strong>100% free admission for all</strong>."
+  },
+  {
+    "id": "tour-40",
+    "slug": "santi-quattro-coronati-basilica-san-clemente",
+    "collection": "segreta",
+    "zone": "Caelian Hill & Lateran",
+    "transit": "Metro B Colosseo · Metro A Manzoni",
+    "budget": "Free",
+    "duration": "2 hours",
+    "featured": false,
+    "title": "The Medieval Fortress of Santi Quattro Coronati and San Clemente",
+    "subtitle": "Complex of Santi Quattro Coronati (Courtyard and Frescoes) and Basilica of San Clemente",
+    "intro": "Between the Colosseum and St John Lateran stands a fortified monastery that looks like an intact thirteenth-century castle, complete with two quiet courtyards, cloistered nuns, and a nearby basilica layered like a mille-feuille of Roman history.",
+    "stops": [
+      {
+        "title": "1. The Fortified Monastery of Santi Quattro Coronati",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+dei+Santi+Quattro+Coronati+Roma",
+        "story": "Walk up the narrow lane and pass beneath the medieval tower into the first and then the second courtyard: both once lay inside the original nave of the church, which was halved in size after Robert Guiscard's Normans set it ablaze in 1084.",
+        "highlights": [
+          "<strong>The Gothic Hall and Oratory of St Sylvester:</strong> Ring at the wooden turn-wheel of the cloistered Augustinian nuns in the courtyard (suggested donation €1–2): they will unlock the Oratory of St Sylvester (1246), completely painted like a medieval comic strip recounting how Emperor Constantine was cured of leprosy and bestowed the Western Empire upon the Pope."
+        ]
+      },
+      {
+        "title": "2. Basilica of San Clemente (The Tree of Life Mosaic)",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Clemente+al+Laterano+Roma",
+        "story": "Walk 100 metres down Via di San Giovanni in Laterano and enter the twelfth-century upper basilica of San Clemente free of charge: the marble choir at the centre of the church belonged to the fourth-century underground basilica, while the gilded apse depicts the Cross as a flourishing tree filled with birds, stags, shepherds and Doctors of the Church.",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>Should you wish to treat yourself to a paid ticket:</strong> The subterranean levels of San Clemente (€10) take you 15 metres underground into the Early Christian basilica (home to the earliest known comic-strip inscription in vernacular Italian: <em>\"Fili de le pute, traite!\"</em>) and deeper still into an underground temple of Mithras with an ancient Roman stream flowing through the dark."
+  },
+  {
+    "id": "tour-41",
+    "slug": "borgo-medievale-ostia-antica-castello-giulio-ii",
+    "collection": "moderna",
+    "zone": "Ostia Antica",
+    "transit": "Roma-Lido Railway (from Piramide) · Ostia Antica stop",
+    "budget": "Free",
+    "duration": "2.5 - 3 hours",
+    "featured": false,
+    "title": "A Day Trip Beyond the Walls (Still Within Rome): The Medieval Village of Ostia Antica",
+    "subtitle": "Renaissance Borgo of Ostia Antica, Castle of Julius II (exterior) and Cathedral of Sant'Aurea",
+    "intro": "For an excursion off the beaten track on a sunny day, take the Roma-Lido commuter train from Porta San Paolo/Piramide (valid with a standard €1.50 metro ticket) to <strong>Ostia Antica</strong>: beyond the Roman excavations lies an <strong>intact, completely free fifteenth-century fortified village</strong> where time has stood still since the Renaissance.",
+    "stops": [
+      {
+        "title": "1. The Borgo of Gregoriopoli and the Castle of Julius II",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Borgo+di+Ostia+Antica+Piazza+della+Rocca+Roma",
+        "story": "Founded in 830 AD to defend the mouth of the Tiber against Saracen pirates and rebuilt in 1483 for the future Pope Julius II Della Rovere to a design by Baccio Pontelli. Until the catastrophic flood of 1557, the River Tiber flowed right beside the castle walls—before the surge shifted the riverbed a kilometre away, leaving the fortress high and dry.",
+        "highlights": []
+      },
+      {
+        "title": "2. The Salt-Workers' Cottages and Sant'Aurea",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Basilica+di+Sant'Aurea+Ostia+Antica+Roma",
+        "story": "Pass through the crenellated archway of the village: stroll along rows of fifteenth-century terraced cottages draped in jasmine, with fragments of Roman marble embedded in their doorways, leading to the pure Renaissance Basilica of <strong>Sant'Aurea</strong> (where St Monica, mother of St Augustine, was buried).",
+        "highlights": []
+      }
+    ],
+    "tip": "<strong>First Sunday of the month:</strong> If you make this trip on the first Sunday of the month, in addition to the free Borgo and the interior of the Castle of Julius II (often open free of charge), you also enjoy <strong>free admission to the vast Archaeological Park of Ostia Antica</strong> (normally €18), a true Pompeii on Rome's doorstep."
+  }
+]

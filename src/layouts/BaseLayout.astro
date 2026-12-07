@@ -1,0 +1,111 @@
+---
+import { SITE, getAlternatePaths, type Lang } from '../config/site';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  lang?: Lang;
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+}
+
+const {
+  lang = 'it',
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  jsonLd,
+} = Astro.props;
+
+const localeCfg = SITE[lang];
+const metaDesc = description || localeCfg.description;
+const fullTitle = title ? `${title} — ${SITE.name}` : `${SITE.name} — ${localeCfg.tagline}`;
+
+const alts = getAlternatePaths(canonicalPath);
+const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
+const itUrl = new URL(alts.it, SITE.url).toString();
+const enUrl = new URL(alts.en, SITE.url).toString();
+
+const defaultWebsiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: lang === 'en' ? enUrl : SITE.url,
+  description: localeCfg.description,
+  inLanguage: localeCfg.inLanguage,
+};
+
+const schemas = jsonLd
+  ? Array.isArray(jsonLd)
+    ? [defaultWebsiteSchema, ...jsonLd]
+    : [defaultWebsiteSchema, jsonLd]
+  : [defaultWebsiteSchema];
+---
+
+<!DOCTYPE html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={metaDesc} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Multilingual SEO (hreflang) -->
+    <link rel="alternate" hreflang="it" href={itUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={itUrl} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={localeCfg.locale} />
+    <meta property="og:locale:alternate" content={localeCfg.altLocale} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={metaDesc} />
+    <meta property="og:url" content={canonicalUrl} />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={metaDesc} />
+
+    <!-- Editorial Typography: Newsreader + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (SEO & AI) -->
+    {schemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body>
+    <Header lang={lang} currentPath={canonicalPath} />
+    <main>
+      <slot />
+    </main>
+    <Footer lang={lang} />
+
+    <script is:inline>
+      (function syncCompletedState() {
+        try {
+          const done = JSON.parse(localStorage.getItem('romamia_done') || '[]');
+          document.querySelectorAll('[data-tour-id]').forEach((el) => {
+            if (done.includes(el.getAttribute('data-tour-id'))) {
+              el.classList.add('is-completed');
+            }
+          });
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>

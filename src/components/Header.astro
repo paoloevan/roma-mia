@@ -1,0 +1,40 @@
+---
+import { SITE, COLLECTIONS, getAlternatePaths, type Lang } from '../config/site';
+
+interface Props {
+  lang: Lang;
+  currentPath: string;
+}
+
+const { lang, currentPath } = Astro.props;
+const alts = getAlternatePaths(currentPath);
+const homeHref = lang === 'en' ? '/en/' : '/';
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href={homeHref} class="brand">
+      <span>{SITE.name}</span>
+    </a>
+
+    <div class="header-right">
+      <nav class="main-nav" aria-label={lang === 'en' ? 'Volumes navigation' : 'Navigazione volumi'}>
+        {COLLECTIONS.map((col) => (
+          <a
+            href={`${homeHref}?col=${col.id}`}
+            class="nav-link"
+            data-nav-col={col.id}
+          >
+            {col.roman}. {col[lang].shortName}
+          </a>
+        ))}
+      </nav>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <a href={alts.it} class:list={[{ current: lang === 'it' }]} hreflang="it">IT</a>
+        <span>/</span>
+        <a href={alts.en} class:list={[{ current: lang === 'en' }]} hreflang="en">EN</a>
+      </div>
+    </div>
+  </div>
+</header>

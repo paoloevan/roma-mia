@@ -77,6 +77,19 @@ const defaultVol = COLLECTIONS[0];
         : 'Nessun itinerario corrisponde alla ricerca. Prova con un’altra parola chiave.'}
     </div>
 
+    <nav class="bottom-vol-pager" id="bottom-vol-pager" aria-label={isEn ? 'Volume navigation' : 'Navigazione volumi'}>
+      <button type="button" id="vol-pager-prev" class="vol-pager-btn vol-pager-prev">
+        <span class="pager-arrow" aria-hidden="true">←</span>
+        <span class="pager-roman" id="vol-prev-roman">Vol. IV</span>
+        <span class="pager-name" id="vol-prev-name">Novecento e Borghi</span>
+      </button>
+      <button type="button" id="vol-pager-next" class="vol-pager-btn vol-pager-next">
+        <span class="pager-roman" id="vol-next-roman">Vol. II</span>
+        <span class="pager-name" id="vol-next-name">Roma Segreta</span>
+        <span class="pager-arrow" aria-hidden="true">→</span>
+      </button>
+    </nav>
+
     <CoffeeBox lang={lang} />
   </section>
 
@@ -105,12 +118,25 @@ const defaultVol = COLLECTIONS[0];
       const headingEl = document.getElementById('volume-heading');
       const descEl = document.getElementById('volume-desc');
 
+      const pagerWrap = document.getElementById('bottom-vol-pager');
+      const prevBtn = document.getElementById('vol-pager-prev');
+      const nextBtn = document.getElementById('vol-pager-next');
+      const prevRoman = document.getElementById('vol-prev-roman');
+      const nextRoman = document.getElementById('vol-next-roman');
+      const prevName = document.getElementById('vol-prev-name');
+      const nextName = document.getElementById('vol-next-name');
+
       const allTitle = isEn ? 'All Itineraries' : 'Tutti gli Itinerari';
       const allDesc = isEn
         ? `${totalCount} walking itineraries across all four volumes.`
         : `${totalCount} itinerari a piedi tra tutti e quattro i volumi.`;
 
       let activeFilter = collectionsMeta[0].id; // Parte sempre da I. Classici!
+
+      function getCurrentVolIndex() {
+        const idx = collectionsMeta.findIndex((c) => c.id === activeFilter);
+        return idx >= 0 ? idx : 0;
+      }
 
       function syncUI() {
         const hasSearch = Boolean(searchInput && searchInput.value.trim());
@@ -140,6 +166,25 @@ const defaultVol = COLLECTIONS[0];
 
         if (resetBtn) {
           resetBtn.style.display = hasSearch ? 'inline-block' : 'none';
+        }
+
+        if (pagerWrap && prevBtn && nextBtn) {
+          if (hasSearch || effectiveFilter === 'all') {
+            pagerWrap.style.display = 'none';
+          } else {
+            pagerWrap.style.display = 'grid';
+            const currIdx = getCurrentVolIndex();
+            const prevIdx = (currIdx - 1 + collectionsMeta.length) % collectionsMeta.length;
+            const nextIdx = (currIdx + 1) % collectionsMeta.length;
+
+            prevRoman.textContent = `Vol. ${collectionsMeta[prevIdx].roman}`;
+            prevName.textContent = collectionsMeta[prevIdx].shortName;
+            prevBtn.dataset.targetCol = collectionsMeta[prevIdx].id;
+
+            nextRoman.textContent = `Vol. ${collectionsMeta[nextIdx].roman}`;
+            nextName.textContent = collectionsMeta[nextIdx].shortName;
+            nextBtn.dataset.targetCol = collectionsMeta[nextIdx].id;
+          }
         }
       }
 
@@ -193,6 +238,17 @@ const defaultVol = COLLECTIONS[0];
           if (searchInput) searchInput.value = '';
           setFilter(link.dataset.navCol, true);
           window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      [prevBtn, nextBtn].forEach((btn) => {
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.targetCol;
+          if (target) {
+            setFilter(target, true);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
         });
       });
 
@@ -291,6 +347,51 @@ const defaultVol = COLLECTIONS[0];
     border-bottom: 1px solid var(--rule);
   }
 
+  .bottom-vol-pager {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 32px;
+  }
+  .vol-pager-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 12px 16px;
+    border: 1px solid var(--accent);
+    background: var(--surface);
+    color: var(--accent);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    text-align: center;
+  }
+  .vol-pager-prev {
+    justify-content: flex-start;
+  }
+  .vol-pager-next {
+    justify-content: flex-end;
+  }
+  .vol-pager-btn:hover,
+  .vol-pager-btn:active {
+    background: var(--accent);
+    color: #FFFFFF;
+  }
+  .pager-name {
+    font-weight: 500;
+    color: var(--ink-muted);
+  }
+  .vol-pager-btn:hover .pager-name,
+  .vol-pager-btn:active .pager-name {
+    color: #F7F5F0;
+  }
+
   @media (max-width: 860px) {
     .cat-header {
       padding: 22px 0 18px;
@@ -300,6 +401,19 @@ const defaultVol = COLLECTIONS[0];
       margin-bottom: 0;
     }
     .tabs-bar {
+      display: none;
+    }
+  }
+  @media (max-width: 640px) {
+    .bottom-vol-pager {
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .vol-pager-btn {
+      padding: 12px 14px;
+      font-size: 0.82rem;
+    }
+    .pager-name {
       display: none;
     }
   }
